@@ -2,7 +2,7 @@
  "1001456460": {
   "id": "1001456460",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -34,7 +34,7 @@
   "total_czk": 9568000,
   "price_czk_per_sqm": 191360,
   "price_old_czk": null,
-  "deal_pct": -7,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 5,
@@ -149,7 +149,7 @@
  "1014509644": {
   "id": "1014509644",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -308,7 +308,7 @@
  "1021059148": {
   "id": "1021059148",
   "first_seen": "2026-09-23T19:43:00Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -349,7 +349,7 @@
   "total_czk": 29900,
   "price_czk_per_sqm": 467,
   "price_old_czk": null,
-  "deal_pct": -1,
+  "deal_pct": -2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -695,7 +695,7 @@
   "id": "1028726860",
   "first_seen": "2026-09-26T19:15:16Z",
   "last_seen": "2026-11-29T01:22:19Z",
-  "gone_at": null,
+  "gone_at": "2026-11-29T22:48:37Z",
   "price_history": [
    {
     "at": "2026-09-26",
@@ -763,7 +763,9 @@
   "area": "vysocany",
   "house_class": "starsi",
   "house_class_source": "typ",
-  "scope": "core"
+  "scope": "core",
+  "gone_last_price_czk": 6300000,
+  "gone_last_total_czk": 6300000
  },
  "1031417932": {
   "id": "1031417932",
@@ -915,7 +917,7 @@
  "1036955724": {
   "id": "1036955724",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -989,7 +991,7 @@
  "1044181068": {
   "id": "1044181068",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1021,7 +1023,7 @@
   "total_czk": 10039000,
   "price_czk_per_sqm": 213596,
   "price_old_czk": null,
-  "deal_pct": 5,
+  "deal_pct": 4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -1223,7 +1225,7 @@
  "1051467852": {
   "id": "1051467852",
   "first_seen": "2026-09-23T19:43:00Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1259,7 +1261,7 @@
   "total_czk": 47405,
   "price_czk_per_sqm": 845,
   "price_old_czk": null,
-  "deal_pct": 32,
+  "deal_pct": 31,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -1375,7 +1377,7 @@
  "1071456332": {
   "id": "1071456332",
   "first_seen": "2026-09-22T19:48:20Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1538,7 +1540,7 @@
  "1081602124": {
   "id": "1081602124",
   "first_seen": "2026-09-09T13:03:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1688,7 +1690,7 @@
  "108929100": {
   "id": "108929100",
   "first_seen": "2026-09-21T15:13:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1765,7 +1767,7 @@
  "1090834508": {
   "id": "1090834508",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1812,7 +1814,7 @@
   "total_czk": 29000,
   "price_czk_per_sqm": 725,
   "price_old_czk": null,
-  "deal_pct": 11,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -1933,7 +1935,7 @@
  "1101971532": {
   "id": "1101971532",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1970,7 +1972,7 @@
   "total_czk": 5990000,
   "price_czk_per_sqm": 181515,
   "price_old_czk": null,
-  "deal_pct": 14,
+  "deal_pct": 18,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -2091,7 +2093,7 @@
  "1106976844": {
   "id": "1106976844",
   "first_seen": "2026-09-16T13:34:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2260,7 +2262,7 @@
  "1116287052": {
   "id": "1116287052",
   "first_seen": "2026-09-02T19:27:42Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2566,7 +2568,7 @@
  "1139938124": {
   "id": "1139938124",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2577,7 +2579,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/1139938124",
   "source": "sreality",
-  "title": "Prodej bytu 2+kk 61 m²",
+  "title": "На продажу квартира 2-комн. студия 61 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 61.0,
@@ -2714,7 +2716,7 @@
  "1143976012": {
   "id": "1143976012",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2746,7 +2748,7 @@
   "total_czk": 7944000,
   "price_czk_per_sqm": 169021,
   "price_old_czk": null,
-  "deal_pct": 0,
+  "deal_pct": -1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -2862,7 +2864,7 @@
  "1161637964": {
   "id": "1161637964",
   "first_seen": "2026-09-07T14:20:54Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2888,7 +2890,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/1161637964",
   "source": "sreality",
-  "title": "На продажу квартира 3-комн. студия 86 m²",
+  "title": "Prodej bytu 3+kk 86 m²",
   "transaction_type": "prodej",
   "disposition": "3+kk",
   "floor_area_sqm": 86.0,
@@ -2908,7 +2910,7 @@
   "total_czk": 13990000,
   "price_czk_per_sqm": 162674,
   "price_old_czk": null,
-  "deal_pct": -14,
+  "deal_pct": -13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -3187,7 +3189,7 @@
  "1165500492": {
   "id": "1165500492",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3223,7 +3225,7 @@
   "total_czk": 39090,
   "price_czk_per_sqm": 698,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -3311,7 +3313,7 @@
  "1172779084": {
   "id": "1172779084",
   "first_seen": "2026-09-12T12:11:47Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3583,7 +3585,7 @@
  "1188069452": {
   "id": "1188069452",
   "first_seen": "2026-09-09T19:25:07Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3624,7 +3626,7 @@
   "total_czk": 19200,
   "price_czk_per_sqm": 582,
   "price_old_czk": null,
-  "deal_pct": -16,
+  "deal_pct": -17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -3670,7 +3672,7 @@
  "1195402060": {
   "id": "1195402060",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3744,7 +3746,7 @@
  "1197617228": {
   "id": "1197617228",
   "first_seen": "2026-09-08T22:36:56Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4097,7 +4099,7 @@
  "1228730444": {
   "id": "1228730444",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4129,7 +4131,7 @@
   "total_czk": 7544000,
   "price_czk_per_sqm": 260138,
   "price_old_czk": null,
-  "deal_pct": 25,
+  "deal_pct": 22,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -4776,7 +4778,7 @@
  "1246179404": {
   "id": "1246179404",
   "first_seen": "2026-09-11T19:13:30Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4807,7 +4809,7 @@
   "total_czk": 12500000,
   "price_czk_per_sqm": 154321,
   "price_old_czk": null,
-  "deal_pct": -19,
+  "deal_pct": -17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -5526,7 +5528,7 @@
  "127672396": {
   "id": "127672396",
   "first_seen": "2026-09-23T22:57:17Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5749,7 +5751,7 @@
  "1284714572": {
   "id": "1284714572",
   "first_seen": "2026-09-10T22:30:19Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6247,7 +6249,7 @@
  "1314922572": {
   "id": "1314922572",
   "first_seen": "2026-09-29T00:25:45Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6294,7 +6296,7 @@
   "total_czk": 8399000,
   "price_czk_per_sqm": 113500,
   "price_old_czk": null,
-  "deal_pct": -12,
+  "deal_pct": -11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -6484,7 +6486,7 @@
  "132264012": {
   "id": "132264012",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6558,7 +6560,7 @@
  "1324032076": {
   "id": "1324032076",
   "first_seen": "2026-09-16T13:34:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6599,7 +6601,7 @@
   "total_czk": 20500,
   "price_czk_per_sqm": 707,
   "price_old_czk": null,
-  "deal_pct": 2,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -6642,7 +6644,7 @@
  "1326891084": {
   "id": "1326891084",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6716,7 +6718,7 @@
  "1331441740": {
   "id": "1331441740",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6752,7 +6754,7 @@
   "electricity_estimated": false,
   "total_czk": 10000000,
   "price_czk_per_sqm": 142857,
-  "deal_pct": 10,
+  "deal_pct": 12,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": false,
@@ -8419,7 +8421,7 @@
  "1396645964": {
   "id": "1396645964",
   "first_seen": "2026-09-21T15:13:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8465,7 +8467,7 @@
   "total_czk": 9180000,
   "price_czk_per_sqm": 161053,
   "price_old_czk": null,
-  "deal_pct": 26,
+  "deal_pct": 23,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -8735,7 +8737,7 @@
  "1409216588": {
   "id": "1409216588",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8772,7 +8774,7 @@
   "total_czk": 7911000,
   "price_czk_per_sqm": 161449,
   "price_old_czk": null,
-  "deal_pct": -4,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -8895,7 +8897,7 @@
  "1412313164": {
   "id": "1412313164",
   "first_seen": "2026-09-04T19:03:49Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9045,7 +9047,7 @@
  "1416699980": {
   "id": "1416699980",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9082,7 +9084,7 @@
   "total_czk": 7900000,
   "price_czk_per_sqm": 164583,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -4,
   "exclude_from_stats": false,
   "building_condition": 1,
   "building_condition_name": "Velmi dobrý",
@@ -9644,7 +9646,7 @@
  "1439892300": {
   "id": "1439892300",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9721,7 +9723,7 @@
  "1441144908": {
   "id": "1441144908",
   "first_seen": "2026-09-30T20:52:26Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9753,7 +9755,7 @@
   "total_czk": 18100000,
   "price_czk_per_sqm": 208046,
   "price_old_czk": null,
-  "deal_pct": 28,
+  "deal_pct": 27,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -9868,7 +9870,7 @@
  "1448550476": {
   "id": "1448550476",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10622,7 +10624,7 @@
  "1493704780": {
   "id": "1493704780",
   "first_seen": "2026-09-18T22:32:13Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11011,7 +11013,7 @@
  "1524154444": {
   "id": "1524154444",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11022,7 +11024,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/1524154444",
   "source": "sreality",
-  "title": "Prodej bytu 2+kk 47 m²",
+  "title": "На продажу квартира 2-комн. студия 47 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 47.0,
@@ -11043,7 +11045,7 @@
   "total_czk": 8248500,
   "price_czk_per_sqm": 175500,
   "price_old_czk": null,
-  "deal_pct": 4,
+  "deal_pct": 3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -11233,7 +11235,7 @@
  "1529729100": {
   "id": "1529729100",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11275,7 +11277,7 @@
   "total_czk": 9450000,
   "price_czk_per_sqm": 192857,
   "price_old_czk": 9995000,
-  "deal_pct": 14,
+  "deal_pct": 13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -11317,7 +11319,7 @@
  "1535320140": {
   "id": "1535320140",
   "first_seen": "2026-09-24T23:14:19Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11358,7 +11360,7 @@
   "total_czk": 8100000,
   "price_czk_per_sqm": 112500,
   "price_old_czk": 8500000,
-  "deal_pct": -12,
+  "deal_pct": -14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -11715,7 +11717,7 @@
  "1551380556": {
   "id": "1551380556",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11869,7 +11871,7 @@
  "1556951116": {
   "id": "1556951116",
   "first_seen": "2026-09-20T18:48:34Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12112,7 +12114,7 @@
  "1581051980": {
   "id": "1581051980",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12424,7 +12426,7 @@
  "1592602700": {
   "id": "1592602700",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12461,7 +12463,7 @@
   "total_czk": 8600000,
   "price_czk_per_sqm": 117808,
   "price_old_czk": null,
-  "deal_pct": -9,
+  "deal_pct": -8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -12503,7 +12505,7 @@
  "1593778252": {
   "id": "1593778252",
   "first_seen": "2026-09-21T15:13:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12549,7 +12551,7 @@
   "total_czk": 7590000,
   "price_czk_per_sqm": 130862,
   "price_old_czk": null,
-  "deal_pct": -22,
+  "deal_pct": -23,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 8,
@@ -12592,7 +12594,7 @@
  "1594699852": {
   "id": "1594699852",
   "first_seen": "2026-09-07T14:20:54Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12763,7 +12765,7 @@
  "1602629708": {
   "id": "1602629708",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12774,7 +12776,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/1602629708",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 38 m²",
+  "title": "For sale apartment 1+kt 38 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 38.0,
@@ -12794,7 +12796,7 @@
   "total_czk": 7700000,
   "price_czk_per_sqm": 202632,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -12837,7 +12839,7 @@
  "1606615884": {
   "id": "1606615884",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13222,7 +13224,7 @@
  "1641619532": {
   "id": "1641619532",
   "first_seen": "2026-09-18T13:05:34Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13685,7 +13687,7 @@
  "1648988236": {
   "id": "1648988236",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13696,7 +13698,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/1648988236",
   "source": "sreality",
-  "title": "Prodej bytu 3+kk 87 m²",
+  "title": "На продажу квартира 3-комн. студия 87 m²",
   "transaction_type": "prodej",
   "disposition": "3+kk",
   "floor_area_sqm": 87.0,
@@ -13759,7 +13761,7 @@
  "1658531916": {
   "id": "1658531916",
   "first_seen": "2026-09-01T13:34:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13838,7 +13840,7 @@
  "166015052": {
   "id": "166015052",
   "first_seen": "2026-09-15T13:34:07Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13874,7 +13876,7 @@
   "total_czk": 9998000,
   "price_czk_per_sqm": 163902,
   "price_old_czk": 10399000,
-  "deal_pct": -14,
+  "deal_pct": -12,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -13920,7 +13922,7 @@
  "1668669516": {
   "id": "1668669516",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13967,7 +13969,7 @@
   "total_czk": 33122,
   "price_czk_per_sqm": 518,
   "price_old_czk": null,
-  "deal_pct": -16,
+  "deal_pct": -14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -14085,7 +14087,7 @@
  "1678516300": {
   "id": "1678516300",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14116,7 +14118,7 @@
   "total_czk": 21500,
   "price_czk_per_sqm": 1075,
   "price_old_czk": null,
-  "deal_pct": 55,
+  "deal_pct": 53,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -14779,7 +14781,7 @@
  "1707127628": {
   "id": "1707127628",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14811,7 +14813,7 @@
   "total_czk": 9900000,
   "price_czk_per_sqm": 167797,
   "price_old_czk": null,
-  "deal_pct": -1,
+  "deal_pct": -2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -15189,7 +15191,7 @@
  "1714303052": {
   "id": "1714303052",
   "first_seen": "2026-09-04T19:03:49Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15220,7 +15222,7 @@
   "total_czk": 11220000,
   "price_czk_per_sqm": 175312,
   "price_old_czk": null,
-  "deal_pct": -11,
+  "deal_pct": -10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -15563,7 +15565,7 @@
  "1747566668": {
   "id": "1747566668",
   "first_seen": "2026-09-03T12:52:13Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15599,7 +15601,7 @@
   "total_czk": 13490000,
   "price_czk_per_sqm": 179867,
   "price_old_czk": null,
-  "deal_pct": 11,
+  "deal_pct": 10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -15962,7 +15964,7 @@
  "1779507276": {
   "id": "1779507276",
   "first_seen": "2026-09-27T15:07:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16418,7 +16420,7 @@
  "1789796428": {
   "id": "1789796428",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16455,7 +16457,7 @@
   "total_czk": 25500,
   "price_czk_per_sqm": 567,
   "price_old_czk": null,
-  "deal_pct": -8,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -16791,7 +16793,7 @@
  "1801986124": {
   "id": "1801986124",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17193,7 +17195,7 @@
  "1809002572": {
   "id": "1809002572",
   "first_seen": "2026-09-08T18:49:57Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17500,7 +17502,7 @@
  "1813946444": {
   "id": "1813946444",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17726,7 +17728,7 @@
  "1820405836": {
   "id": "1820405836",
   "first_seen": "2026-09-11T19:13:30Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17757,7 +17759,7 @@
   "total_czk": 12900000,
   "price_czk_per_sqm": 189706,
   "price_old_czk": null,
-  "deal_pct": 31,
+  "deal_pct": 33,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -18097,7 +18099,7 @@
  "1836654668": {
   "id": "1836654668",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18128,7 +18130,7 @@
   "electricity_estimated": false,
   "total_czk": 6387810,
   "price_czk_per_sqm": 212927,
-  "deal_pct": 2,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": false,
@@ -18483,7 +18485,7 @@
  "185540684": {
   "id": "185540684",
   "first_seen": "2026-09-21T15:13:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18867,7 +18869,7 @@
  "1889439820": {
   "id": "1889439820",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18899,7 +18901,7 @@
   "total_czk": 8900000,
   "price_czk_per_sqm": 171154,
   "price_old_czk": null,
-  "deal_pct": 1,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -19376,7 +19378,7 @@
  "1905426508": {
   "id": "1905426508",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19408,7 +19410,7 @@
   "total_czk": 7910000,
   "price_czk_per_sqm": 175778,
   "price_old_czk": null,
-  "deal_pct": 4,
+  "deal_pct": 3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -19835,7 +19837,7 @@
  "1913856076": {
   "id": "1913856076",
   "first_seen": "2026-09-24T13:39:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19866,7 +19868,7 @@
   "total_czk": 10499000,
   "price_czk_per_sqm": 149986,
   "price_old_czk": null,
-  "deal_pct": -1,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -19985,7 +19987,7 @@
  "1928470604": {
   "id": "1928470604",
   "first_seen": "2026-09-25T13:43:05Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20104,7 +20106,7 @@
  "1933373516": {
   "id": "1933373516",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20136,7 +20138,7 @@
   "total_czk": 7264000,
   "price_czk_per_sqm": 259429,
   "price_old_czk": null,
-  "deal_pct": 25,
+  "deal_pct": 22,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -20801,7 +20803,7 @@
  "1953116236": {
   "id": "1953116236",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20833,7 +20835,7 @@
   "total_czk": 7700000,
   "price_czk_per_sqm": 142593,
   "price_old_czk": null,
-  "deal_pct": -16,
+  "deal_pct": -17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -20875,7 +20877,7 @@
  "1956061260": {
   "id": "1956061260",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20907,7 +20909,7 @@
   "total_czk": 21943,
   "price_czk_per_sqm": 784,
   "price_old_czk": null,
-  "deal_pct": 5,
+  "deal_pct": 7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -21996,7 +21998,7 @@
  "1997611084": {
   "id": "1997611084",
   "first_seen": "2026-09-27T11:55:41Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22453,7 +22455,7 @@
  "2018390092": {
   "id": "2018390092",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22485,7 +22487,7 @@
   "total_czk": 33344,
   "price_czk_per_sqm": 901,
   "price_old_czk": null,
-  "deal_pct": 45,
+  "deal_pct": 50,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -22747,7 +22749,7 @@
  "2028716108": {
   "id": "2028716108",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22779,7 +22781,7 @@
   "total_czk": 25900000,
   "price_czk_per_sqm": 217647,
   "price_old_czk": null,
-  "deal_pct": 15,
+  "deal_pct": 14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -22911,7 +22913,7 @@
  "2049450060": {
   "id": "2049450060",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22947,7 +22949,7 @@
   "total_czk": 11500000,
   "price_czk_per_sqm": 250000,
   "price_old_czk": null,
-  "deal_pct": 27,
+  "deal_pct": 28,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -23147,7 +23149,7 @@
  "2057515084": {
   "id": "2057515084",
   "first_seen": "2026-09-08T18:49:57Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23676,7 +23678,7 @@
  "2080280652": {
   "id": "2080280652",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23829,7 +23831,7 @@
  "209203276": {
   "id": "209203276",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23980,7 +23982,7 @@
  "2097242956": {
   "id": "2097242956",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24012,7 +24014,7 @@
   "total_czk": 36800,
   "price_czk_per_sqm": 708,
   "price_old_czk": null,
-  "deal_pct": -5,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -24054,7 +24056,7 @@
  "2099159116": {
   "id": "2099159116",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24351,7 +24353,7 @@
  "2115936332": {
   "id": "2115936332",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24801,7 +24803,7 @@
  "2141659212": {
   "id": "2141659212",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24833,7 +24835,7 @@
   "total_czk": 10750000,
   "price_czk_per_sqm": 136076,
   "price_old_czk": null,
-  "deal_pct": -6,
+  "deal_pct": -5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -24875,7 +24877,7 @@
  "2142515276": {
   "id": "2142515276",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24907,7 +24909,7 @@
   "total_czk": 6450000,
   "price_czk_per_sqm": 150000,
   "price_old_czk": null,
-  "deal_pct": -6,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -25036,7 +25038,7 @@
  "2144784460": {
   "id": "2144784460",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25271,7 +25273,7 @@
  "2150178892": {
   "id": "2150178892",
   "first_seen": "2026-09-17T22:52:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25287,7 +25289,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/2150178892",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 62 m²",
+  "title": "На продажу квартира 1-комн. студия 62 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 62.0,
@@ -25827,7 +25829,7 @@
  "2177405004": {
   "id": "2177405004",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25864,7 +25866,7 @@
   "total_czk": 31000,
   "price_czk_per_sqm": 534,
   "price_old_czk": null,
-  "deal_pct": -14,
+  "deal_pct": -11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -26418,7 +26420,7 @@
  "2195771468": {
   "id": "2195771468",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26574,7 +26576,7 @@
  "2197192780": {
   "id": "2197192780",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26648,7 +26650,7 @@
  "2206085196": {
   "id": "2206085196",
   "first_seen": "2026-09-04T19:03:49Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26679,7 +26681,7 @@
   "total_czk": 5950000,
   "price_czk_per_sqm": 205172,
   "price_old_czk": null,
-  "deal_pct": 7,
+  "deal_pct": 6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -26956,7 +26958,7 @@
  "221257804": {
   "id": "221257804",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -27409,7 +27411,7 @@
  "2241405004": {
   "id": "2241405004",
   "first_seen": "2026-09-18T13:05:34Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -28184,7 +28186,7 @@
  "2270679116": {
   "id": "2270679116",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -28266,7 +28268,7 @@
  "2274828364": {
   "id": "2274828364",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -28292,7 +28294,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/2274828364",
   "source": "sreality",
-  "title": "Pronájem bytu 1+kk 35 m²",
+  "title": "В аренду квартира 1-комн. студия 35 m²",
   "transaction_type": "pronajem",
   "disposition": "1+kk",
   "floor_area_sqm": 35.0,
@@ -28313,7 +28315,7 @@
   "total_czk": 20876,
   "price_czk_per_sqm": 596,
   "price_old_czk": null,
-  "deal_pct": -20,
+  "deal_pct": -19,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -28355,7 +28357,7 @@
  "2279678028": {
   "id": "2279678028",
   "first_seen": "2026-09-27T16:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -28432,7 +28434,7 @@
  "2281058380": {
   "id": "2281058380",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -28473,7 +28475,7 @@
   "total_czk": 13490000,
   "price_czk_per_sqm": 150895,
   "price_old_czk": 13990000,
-  "deal_pct": -7,
+  "deal_pct": -8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -28671,7 +28673,7 @@
  "2303995980": {
   "id": "2303995980",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -28707,7 +28709,7 @@
   "electricity_estimated": false,
   "total_czk": 14499000,
   "price_czk_per_sqm": 97309,
-  "deal_pct": -34,
+  "deal_pct": -35,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": false,
@@ -28908,7 +28910,7 @@
  "2312249420": {
   "id": "2312249420",
   "first_seen": "2026-09-25T20:04:02Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -29210,7 +29212,7 @@
  "2318479436": {
   "id": "2318479436",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -29257,7 +29259,7 @@
   "total_czk": 6390000,
   "price_czk_per_sqm": 148605,
   "price_old_czk": null,
-  "deal_pct": -6,
+  "deal_pct": -4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -29537,7 +29539,7 @@
  "2331127884": {
   "id": "2331127884",
   "first_seen": "2026-09-09T13:03:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -29573,7 +29575,7 @@
   "total_czk": 32500,
   "price_czk_per_sqm": 722,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -29616,7 +29618,7 @@
  "2332029004": {
   "id": "2332029004",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -29844,7 +29846,7 @@
  "2339971148": {
   "id": "2339971148",
   "first_seen": "2026-09-18T13:05:34Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -29875,7 +29877,7 @@
   "total_czk": 10800000,
   "price_czk_per_sqm": 145946,
   "price_old_czk": null,
-  "deal_pct": -10,
+  "deal_pct": -11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -30083,7 +30085,7 @@
  "2350817356": {
   "id": "2350817356",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -30115,7 +30117,7 @@
   "total_czk": 13412000,
   "price_czk_per_sqm": 311907,
   "price_old_czk": null,
-  "deal_pct": 53,
+  "deal_pct": 52,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -30309,7 +30311,7 @@
  "2357444684": {
   "id": "2357444684",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -30351,7 +30353,7 @@
   "total_czk": 8900000,
   "price_czk_per_sqm": 141270,
   "price_old_czk": null,
-  "deal_pct": -9,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -30626,7 +30628,7 @@
  "2366447692": {
   "id": "2366447692",
   "first_seen": "2026-09-24T13:39:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -30773,7 +30775,7 @@
  "2374496332": {
   "id": "2374496332",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -30847,7 +30849,7 @@
  "2379034700": {
   "id": "2379034700",
   "first_seen": "2026-09-07T14:20:54Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -30893,7 +30895,7 @@
   "total_czk": 27550,
   "price_czk_per_sqm": 467,
   "price_old_czk": null,
-  "deal_pct": -1,
+  "deal_pct": -2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -31017,7 +31019,7 @@
  "2388378444": {
   "id": "2388378444",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -31049,7 +31051,7 @@
   "total_czk": 30100,
   "price_czk_per_sqm": 557,
   "price_old_czk": null,
-  "deal_pct": -10,
+  "deal_pct": -7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -31246,7 +31248,7 @@
  "2397118540": {
   "id": "2397118540",
   "first_seen": "2026-09-27T19:49:00Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -31401,7 +31403,7 @@
  "2402431052": {
   "id": "2402431052",
   "first_seen": "2026-09-09T13:03:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -31432,7 +31434,7 @@
   "total_czk": 14900000,
   "price_czk_per_sqm": 167416,
   "price_old_czk": null,
-  "deal_pct": -12,
+  "deal_pct": -10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -31631,7 +31633,7 @@
  "2403135564": {
   "id": "2403135564",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -31786,7 +31788,7 @@
  "240918604": {
   "id": "240918604",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -31842,7 +31844,7 @@
   "total_czk": 23749,
   "price_czk_per_sqm": 660,
   "price_old_czk": null,
-  "deal_pct": -12,
+  "deal_pct": -10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -31984,7 +31986,7 @@
  "2413830220": {
   "id": "2413830220",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -32000,7 +32002,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/2413830220",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 32 m²",
+  "title": "For sale apartment 1+kt 32 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 32.0,
@@ -32066,7 +32068,7 @@
  "2417291340": {
   "id": "2417291340",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -32098,7 +32100,7 @@
   "total_czk": 10990000,
   "price_czk_per_sqm": 140897,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -32378,7 +32380,7 @@
  "2438406220": {
   "id": "2438406220",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -32452,7 +32454,7 @@
  "2441068620": {
   "id": "2441068620",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -32762,7 +32764,7 @@
  "2459377740": {
   "id": "2459377740",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -32794,7 +32796,7 @@
   "total_czk": 20000,
   "price_czk_per_sqm": 714,
   "price_old_czk": null,
-  "deal_pct": 3,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -32836,7 +32838,7 @@
  "2459488332": {
   "id": "2459488332",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -32873,7 +32875,7 @@
   "total_czk": 8200000,
   "price_czk_per_sqm": 215789,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -33696,7 +33698,7 @@
  "2519674956": {
   "id": "2519674956",
   "first_seen": "2026-09-03T22:33:30Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -34158,7 +34160,7 @@
  "2532712524": {
   "id": "2532712524",
   "first_seen": "2026-09-30T20:52:26Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -34308,7 +34310,7 @@
  "2549559372": {
   "id": "2549559372",
   "first_seen": "2026-09-12T12:11:47Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -34329,7 +34331,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/x/2549559372",
   "source": "sreality",
-  "title": "Prodej bytu 2+1 51 m²",
+  "title": "На продажу квартира 2+1 51 m²",
   "transaction_type": "prodej",
   "disposition": "2+1",
   "floor_area_sqm": 51.0,
@@ -34349,7 +34351,7 @@
   "total_czk": 8250000,
   "price_czk_per_sqm": 161765,
   "price_old_czk": null,
-  "deal_pct": 12,
+  "deal_pct": 13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -34473,7 +34475,7 @@
  "2551963724": {
   "id": "2551963724",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -34505,7 +34507,7 @@
   "total_czk": 9499000,
   "price_czk_per_sqm": 130123,
   "price_old_czk": null,
-  "deal_pct": 0,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -35151,7 +35153,7 @@
  "2580750412": {
   "id": "2580750412",
   "first_seen": "2026-09-24T20:02:31Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -35225,7 +35227,7 @@
  "2581144396": {
   "id": "2581144396",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -35375,7 +35377,7 @@
  "2587684940": {
   "id": "2587684940",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -35407,7 +35409,7 @@
   "total_czk": 15450000,
   "price_czk_per_sqm": 200649,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -35977,7 +35979,7 @@
  "2627674188": {
   "id": "2627674188",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -36364,7 +36366,7 @@
  "2650943564": {
   "id": "2650943564",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -36753,7 +36755,7 @@
  "2682511436": {
   "id": "2682511436",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -36785,7 +36787,7 @@
   "total_czk": 7700000,
   "price_czk_per_sqm": 167391,
   "price_old_czk": null,
-  "deal_pct": 5,
+  "deal_pct": 8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -36827,7 +36829,7 @@
  "2687250508": {
   "id": "2687250508",
   "first_seen": "2026-09-07T19:55:58Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -36858,7 +36860,7 @@
   "total_czk": 26764,
   "price_czk_per_sqm": 478,
   "price_old_czk": null,
-  "deal_pct": 1,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -36901,7 +36903,7 @@
  "2692227148": {
   "id": "2692227148",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -37287,7 +37289,7 @@
  "2701336652": {
   "id": "2701336652",
   "first_seen": "2026-09-24T13:39:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -37328,7 +37330,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/2701336652",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 33 m²",
+  "title": "На продажу квартира 1-комн. студия 33 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 33.0,
@@ -37348,7 +37350,7 @@
   "total_czk": 6390000,
   "price_czk_per_sqm": 193636,
   "price_old_czk": null,
-  "deal_pct": 1,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -37550,7 +37552,7 @@
  "2703892556": {
   "id": "2703892556",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -37624,7 +37626,7 @@
  "2704416844": {
   "id": "2704416844",
   "first_seen": "2026-09-25T13:43:05Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -37675,7 +37677,7 @@
   "total_czk": 38000,
   "price_czk_per_sqm": 481,
   "price_old_czk": null,
-  "deal_pct": 2,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -38029,7 +38031,7 @@
  "2720346188": {
   "id": "2720346188",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -38337,7 +38339,7 @@
  "2738626636": {
   "id": "2738626636",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -38368,7 +38370,7 @@
   "total_czk": 9500000,
   "price_czk_per_sqm": 128378,
   "price_old_czk": null,
-  "deal_pct": -16,
+  "deal_pct": -21,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -39040,7 +39042,7 @@
  "2767200332": {
   "id": "2767200332",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -39419,7 +39421,7 @@
  "2781421644": {
   "id": "2781421644",
   "first_seen": "2026-09-18T13:05:34Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -39575,7 +39577,7 @@
  "2784665676": {
   "id": "2784665676",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -39607,7 +39609,7 @@
   "total_czk": 66500,
   "price_czk_per_sqm": 728,
   "price_old_czk": null,
-  "deal_pct": 42,
+  "deal_pct": 43,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -39993,7 +39995,7 @@
  "2809667660": {
   "id": "2809667660",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -40524,7 +40526,7 @@
  "282861644": {
   "id": "282861644",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -40561,7 +40563,7 @@
   "total_czk": 6998800,
   "price_czk_per_sqm": 162763,
   "price_old_czk": null,
-  "deal_pct": 2,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -40907,7 +40909,7 @@
  "2858950732": {
   "id": "2858950732",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -40938,7 +40940,7 @@
   "electricity_estimated": false,
   "total_czk": 21000000,
   "price_czk_per_sqm": 210000,
-  "deal_pct": 11,
+  "deal_pct": 10,
   "exclude_from_stats": false,
   "garage": false,
   "parking": true,
@@ -40984,7 +40986,7 @@
  "2859085900": {
   "id": "2859085900",
   "first_seen": "2026-09-01T13:34:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -41068,7 +41070,7 @@
  "2859937868": {
   "id": "2859937868",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -41110,7 +41112,7 @@
   "total_czk": 8700000,
   "price_czk_per_sqm": 173469,
   "price_old_czk": null,
-  "deal_pct": 12,
+  "deal_pct": 24,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -41152,7 +41154,7 @@
  "2860589132": {
   "id": "2860589132",
   "first_seen": "2026-09-28T16:52:17Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -41231,7 +41233,7 @@
  "2863804492": {
   "id": "2863804492",
   "first_seen": "2026-09-09T19:25:07Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -41320,7 +41322,7 @@
  "2865635404": {
   "id": "2865635404",
   "first_seen": "2026-09-24T13:39:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -41346,7 +41348,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2865635404",
   "source": "sreality",
-  "title": "Prodej bytu 2+kk 60 m²",
+  "title": "For sale apartment 2+kt 60 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 60.0,
@@ -41366,7 +41368,7 @@
   "total_czk": 10690000,
   "price_czk_per_sqm": 178167,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -41795,7 +41797,7 @@
  "2893557836": {
   "id": "2893557836",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -42106,7 +42108,7 @@
  "2903921484": {
   "id": "2903921484",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -42117,7 +42119,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2903921484",
   "source": "sreality",
-  "title": "Prodej bytu 2+kk 42 m²",
+  "title": "На продажу квартира 2-комн. студия 42 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 42.0,
@@ -42138,7 +42140,7 @@
   "total_czk": 7984000,
   "price_czk_per_sqm": 190095,
   "price_old_czk": null,
-  "deal_pct": 12,
+  "deal_pct": 11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -42257,7 +42259,7 @@
  "2910265420": {
   "id": "2910265420",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -42289,7 +42291,7 @@
   "total_czk": 32500,
   "price_czk_per_sqm": 580,
   "price_old_czk": null,
-  "deal_pct": -9,
+  "deal_pct": -10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -42331,7 +42333,7 @@
  "2916098124": {
   "id": "2916098124",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -42570,7 +42572,7 @@
  "2923634764": {
   "id": "2923634764",
   "first_seen": "2026-09-24T13:39:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -42991,7 +42993,7 @@
  "2941460556": {
   "id": "2941460556",
   "first_seen": "2026-09-24T13:39:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -43002,7 +43004,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/2941460556",
   "source": "sreality",
-  "title": "Prodej bytu 3+kk 70 m²",
+  "title": "For sale apartment 3+kt 70 m²",
   "transaction_type": "prodej",
   "disposition": "3+kk",
   "floor_area_sqm": 70.0,
@@ -43022,7 +43024,7 @@
   "total_czk": 15719379,
   "price_czk_per_sqm": 224563,
   "price_old_czk": null,
-  "deal_pct": 18,
+  "deal_pct": 21,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -43065,7 +43067,7 @@
  "2946641996": {
   "id": "2946641996",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -43611,7 +43613,7 @@
  "2975412300": {
   "id": "2975412300",
   "first_seen": "2026-09-02T12:50:31Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -43764,7 +43766,7 @@
  "2982289484": {
   "id": "2982289484",
   "first_seen": "2026-09-25T13:43:05Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -43843,7 +43845,7 @@
  "2982879308": {
   "id": "2982879308",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -43917,7 +43919,7 @@
  "2986356812": {
   "id": "2986356812",
   "first_seen": "2026-09-11T12:56:46Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -44069,7 +44071,7 @@
  "2994937932": {
   "id": "2994937932",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -44106,7 +44108,7 @@
   "total_czk": 24300,
   "price_czk_per_sqm": 657,
   "price_old_czk": 23000,
-  "deal_pct": -14,
+  "deal_pct": -9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -44232,7 +44234,7 @@
  "301736012": {
   "id": "301736012",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -44830,7 +44832,7 @@
  "3047350348": {
   "id": "3047350348",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -44862,7 +44864,7 @@
   "total_czk": 9100000,
   "price_czk_per_sqm": 175000,
   "price_old_czk": null,
-  "deal_pct": 4,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -45448,7 +45450,7 @@
  "3086331980": {
   "id": "3086331980",
   "first_seen": "2026-09-29T00:25:45Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -45485,7 +45487,7 @@
   "total_czk": 24041100,
   "price_czk_per_sqm": 202026,
   "price_old_czk": null,
-  "deal_pct": 7,
+  "deal_pct": 6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -45527,7 +45529,7 @@
  "3087802444": {
   "id": "3087802444",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -45563,7 +45565,7 @@
   "total_czk": 19700,
   "price_czk_per_sqm": 657,
   "price_old_czk": null,
-  "deal_pct": -5,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -46001,7 +46003,7 @@
  "3104907340": {
   "id": "3104907340",
   "first_seen": "2026-09-27T14:24:59Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -46033,7 +46035,7 @@
   "total_czk": 34000,
   "price_czk_per_sqm": 919,
   "price_old_czk": null,
-  "deal_pct": 32,
+  "deal_pct": 31,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -46461,7 +46463,7 @@
  "3136635724": {
   "id": "3136635724",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -46919,7 +46921,7 @@
  "3149017164": {
   "id": "3149017164",
   "first_seen": "2026-09-09T19:25:07Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -47147,7 +47149,7 @@
  "3156598860": {
   "id": "3156598860",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -47294,7 +47296,7 @@
  "3163758668": {
   "id": "3163758668",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -47336,7 +47338,7 @@
   "total_czk": 10390000,
   "price_czk_per_sqm": 185536,
   "price_old_czk": null,
-  "deal_pct": -2,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -47616,7 +47618,7 @@
  "3178070092": {
   "id": "3178070092",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -47698,7 +47700,7 @@
  "3194761292": {
   "id": "3194761292",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -47730,7 +47732,7 @@
   "total_czk": 9990000,
   "price_czk_per_sqm": 161129,
   "price_old_czk": null,
-  "deal_pct": -5,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -47855,7 +47857,7 @@
  "3212320844": {
   "id": "3212320844",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -48010,7 +48012,7 @@
   "id": "3217109836",
   "first_seen": "2026-09-30T14:59:30Z",
   "last_seen": "2026-11-29T01:22:19Z",
-  "gone_at": null,
+  "gone_at": "2026-11-29T22:48:37Z",
   "price_history": [
    {
     "at": "2026-09-30",
@@ -48702,7 +48704,7 @@
  "3237748812": {
   "id": "3237748812",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -49929,7 +49931,7 @@
  "3287691340": {
   "id": "3287691340",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -49960,7 +49962,7 @@
   "total_czk": 24500,
   "price_czk_per_sqm": 645,
   "price_old_czk": null,
-  "deal_pct": -14,
+  "deal_pct": -12,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -50158,7 +50160,7 @@
  "3297976396": {
   "id": "3297976396",
   "first_seen": "2026-09-24T23:14:19Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -50235,7 +50237,7 @@
  "3300769868": {
   "id": "3300769868",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -50383,7 +50385,7 @@
  "3304661068": {
   "id": "3304661068",
   "first_seen": "2026-09-18T13:05:34Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -50772,7 +50774,7 @@
  "3326484556": {
   "id": "3326484556",
   "first_seen": "2026-09-30T14:59:30Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -50814,7 +50816,7 @@
   "total_czk": 15750000,
   "price_czk_per_sqm": 207237,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -50930,7 +50932,7 @@
  "3335729228": {
   "id": "3335729228",
   "first_seen": "2026-09-08T18:49:57Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -50976,7 +50978,7 @@
   "total_czk": 26535,
   "price_czk_per_sqm": 553,
   "price_old_czk": null,
-  "deal_pct": -13,
+  "deal_pct": -14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -51019,7 +51021,7 @@
  "3340181580": {
   "id": "3340181580",
   "first_seen": "2026-09-29T23:43:53Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -51167,7 +51169,7 @@
  "3351429708": {
   "id": "3351429708",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -51199,7 +51201,7 @@
   "total_czk": 17019400,
   "price_czk_per_sqm": 221031,
   "price_old_czk": null,
-  "deal_pct": 17,
+  "deal_pct": 16,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -51794,7 +51796,7 @@
  "3395756108": {
   "id": "3395756108",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -51836,7 +51838,7 @@
   "total_czk": 7750000,
   "price_czk_per_sqm": 129167,
   "price_old_czk": null,
-  "deal_pct": -17,
+  "deal_pct": -7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -52413,7 +52415,7 @@
  "3421904972": {
   "id": "3421904972",
   "first_seen": "2026-09-30T20:52:26Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -52568,7 +52570,7 @@
  "343744588": {
   "id": "343744588",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -52599,7 +52601,7 @@
   "total_czk": 26490000,
   "price_czk_per_sqm": 315357,
   "price_old_czk": null,
-  "deal_pct": 66,
+  "deal_pct": 69,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -52642,7 +52644,7 @@
  "3445366860": {
   "id": "3445366860",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -52673,7 +52675,7 @@
   "total_czk": 43000,
   "price_czk_per_sqm": 426,
   "price_old_czk": null,
-  "deal_pct": -25,
+  "deal_pct": -26,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -52716,7 +52718,7 @@
  "3455131724": {
   "id": "3455131724",
   "first_seen": "2026-09-27T23:04:05Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -52940,7 +52942,7 @@
  "3474890828": {
   "id": "3474890828",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -54832,7 +54834,7 @@
  "3531087948": {
   "id": "3531087948",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -54863,7 +54865,7 @@
   "electricity_estimated": false,
   "total_czk": 18678000,
   "price_czk_per_sqm": 219741,
-  "deal_pct": 8,
+  "deal_pct": 7,
   "exclude_from_stats": false,
   "garage": false,
   "parking": true,
@@ -55602,7 +55604,7 @@
  "3559534668": {
   "id": "3559534668",
   "first_seen": "2026-09-01T13:34:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -55638,7 +55640,7 @@
   "total_czk": 8690000,
   "price_czk_per_sqm": 155179,
   "price_old_czk": 8990000,
-  "deal_pct": 7,
+  "deal_pct": 9,
   "deal_outlier": false,
   "building_condition": 9,
   "building_condition_name": "Po rekonstrukci",
@@ -56368,7 +56370,7 @@
  "3582001996": {
   "id": "3582001996",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -56489,7 +56491,7 @@
  "3587317836": {
   "id": "3587317836",
   "first_seen": "2026-09-25T13:43:05Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -57332,7 +57334,7 @@
  "3612811340": {
   "id": "3612811340",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -57364,7 +57366,7 @@
   "total_czk": 7700000,
   "price_czk_per_sqm": 157143,
   "price_old_czk": null,
-  "deal_pct": -7,
+  "deal_pct": -10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -57480,7 +57482,7 @@
  "3617726540": {
   "id": "3617726540",
   "first_seen": "2026-09-25T20:04:02Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -57557,7 +57559,7 @@
  "362491980": {
   "id": "362491980",
   "first_seen": "2026-09-01T13:34:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -57704,7 +57706,7 @@
  "3632078924": {
   "id": "3632078924",
   "first_seen": "2026-09-22T13:28:37Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -57735,7 +57737,7 @@
   "total_czk": 5950000,
   "price_czk_per_sqm": 212500,
   "price_old_czk": null,
-  "deal_pct": -4,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -57950,7 +57952,7 @@
  "3641778252": {
   "id": "3641778252",
   "first_seen": "2026-09-27T14:24:59Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -57987,7 +57989,7 @@
   "total_czk": 10499999,
   "price_czk_per_sqm": 154412,
   "price_old_czk": null,
-  "deal_pct": -8,
+  "deal_pct": -9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -58029,7 +58031,7 @@
  "3644706892": {
   "id": "3644706892",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -58113,7 +58115,7 @@
  "3647447116": {
   "id": "3647447116",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -58190,7 +58192,7 @@
  "3653436236": {
   "id": "3653436236",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -58496,7 +58498,7 @@
  "3663601740": {
   "id": "3663601740",
   "first_seen": "2026-09-21T15:13:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -58657,7 +58659,7 @@
  "366813260": {
   "id": "366813260",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -58689,7 +58691,7 @@
   "total_czk": 13950000,
   "price_czk_per_sqm": 174375,
   "price_old_czk": null,
-  "deal_pct": 18,
+  "deal_pct": 17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -58807,7 +58809,7 @@
  "3679502412": {
   "id": "3679502412",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -58864,7 +58866,7 @@
   "total_czk": 7230000,
   "price_czk_per_sqm": 160667,
   "price_old_czk": null,
-  "deal_pct": 1,
+  "deal_pct": 4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -58906,7 +58908,7 @@
  "36839500": {
   "id": "36839500",
   "first_seen": "2026-09-25T13:43:05Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -58917,7 +58919,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/36839500",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 17 m²",
+  "title": "For sale apartment 1+kt 17 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 17.0,
@@ -59144,7 +59146,7 @@
  "3696283724": {
   "id": "3696283724",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -59457,7 +59459,7 @@
  "3712533324": {
   "id": "3712533324",
   "first_seen": "2026-09-17T13:27:06Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -59488,7 +59490,7 @@
   "total_czk": 6499000,
   "price_czk_per_sqm": 147705,
   "price_old_czk": null,
-  "deal_pct": -13,
+  "deal_pct": -15,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -59605,7 +59607,7 @@
  "3715309644": {
   "id": "3715309644",
   "first_seen": "2026-09-24T13:39:09Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -59998,7 +60000,7 @@
  "3736350796": {
   "id": "3736350796",
   "first_seen": "2026-09-15T22:54:19Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -60077,7 +60079,7 @@
  "3736674380": {
   "id": "3736674380",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -60374,7 +60376,7 @@
  "3748549452": {
   "id": "3748549452",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -60406,7 +60408,7 @@
   "total_czk": 8544140,
   "price_czk_per_sqm": 305148,
   "price_old_czk": null,
-  "deal_pct": 47,
+  "deal_pct": 43,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 4,
@@ -61428,7 +61430,7 @@
  "3807785036": {
   "id": "3807785036",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -61460,7 +61462,7 @@
   "total_czk": 25500,
   "price_czk_per_sqm": 1062,
   "price_old_czk": null,
-  "deal_pct": 40,
+  "deal_pct": 47,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -61579,7 +61581,7 @@
  "382066764": {
   "id": "382066764",
   "first_seen": "2026-09-10T19:09:56Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -61619,7 +61621,7 @@
   "electricity_estimated": false,
   "total_czk": 10190000,
   "price_czk_per_sqm": 169833,
-  "deal_pct": 18,
+  "deal_pct": 19,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -61888,7 +61890,7 @@
  "3826171980": {
   "id": "3826171980",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -61924,7 +61926,7 @@
   "electricity_estimated": false,
   "total_czk": 7790000,
   "price_czk_per_sqm": 125645,
-  "deal_pct": -3,
+  "deal_pct": -2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": false,
@@ -62272,7 +62274,7 @@
  "3852890956": {
   "id": "3852890956",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -62309,7 +62311,7 @@
   "total_czk": 8990000,
   "price_czk_per_sqm": 126620,
   "price_old_czk": null,
-  "deal_pct": -25,
+  "deal_pct": -26,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 8,
@@ -62351,7 +62353,7 @@
  "3866632268": {
   "id": "3866632268",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -62382,7 +62384,7 @@
   "total_czk": 13990000,
   "price_czk_per_sqm": 155444,
   "price_old_czk": null,
-  "deal_pct": 13,
+  "deal_pct": 11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -62740,7 +62742,7 @@
  "3877843020": {
   "id": "3877843020",
   "first_seen": "2026-09-08T12:55:53Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -62967,7 +62969,7 @@
  "3887910988": {
   "id": "3887910988",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -63004,7 +63006,7 @@
   "total_czk": 5980000,
   "price_czk_per_sqm": 142381,
   "price_old_czk": 6190000,
-  "deal_pct": -10,
+  "deal_pct": -8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -63120,7 +63122,7 @@
  "3891998796": {
   "id": "3891998796",
   "first_seen": "2026-09-01T13:34:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -63156,7 +63158,7 @@
   "total_czk": 8990000,
   "price_czk_per_sqm": 115256,
   "price_old_czk": null,
-  "deal_pct": -16,
+  "deal_pct": -17,
   "deal_outlier": false,
   "building_condition": 2,
   "building_condition_name": "Dobrý",
@@ -63352,7 +63354,7 @@
  "3899686988": {
   "id": "3899686988",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -63383,7 +63385,7 @@
   "electricity_estimated": false,
   "total_czk": 9290000,
   "price_czk_per_sqm": 120649,
-  "deal_pct": -7,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": false,
@@ -63499,7 +63501,7 @@
  "3908841548": {
   "id": "3908841548",
   "first_seen": "2026-09-07T22:49:30Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -63530,7 +63532,7 @@
   "total_czk": 26500000,
   "price_czk_per_sqm": 261341,
   "price_old_czk": null,
-  "deal_pct": 38,
+  "deal_pct": 40,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -63668,7 +63670,7 @@
  "3913085004": {
   "id": "3913085004",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -63742,7 +63744,7 @@
  "391585868": {
   "id": "391585868",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -63753,7 +63755,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2B1/x/391585868",
   "source": "sreality",
-  "title": "Prodej bytu 1+1 55 m²",
+  "title": "For sale apartment 1+1 55 m²",
   "transaction_type": "prodej",
   "disposition": "1+1",
   "floor_area_sqm": 55.0,
@@ -63774,7 +63776,7 @@
   "total_czk": 8100000,
   "price_czk_per_sqm": 147273,
   "price_old_czk": null,
-  "deal_pct": -13,
+  "deal_pct": -15,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -64345,7 +64347,7 @@
  "3938918476": {
   "id": "3938918476",
   "first_seen": "2026-09-30T14:59:30Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -64519,7 +64521,7 @@
  "394928204": {
   "id": "394928204",
   "first_seen": "2026-09-17T13:27:06Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -64530,7 +64532,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/394928204",
   "source": "sreality",
-  "title": "Pronájem bytu 3+kk 82 m²",
+  "title": "To rent apartment 3+kt 82 m²",
   "transaction_type": "pronajem",
   "disposition": "3+kk",
   "floor_area_sqm": 82.0,
@@ -64550,7 +64552,7 @@
   "total_czk": 64000,
   "price_czk_per_sqm": 780,
   "price_old_czk": null,
-  "deal_pct": 38,
+  "deal_pct": 35,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -64583,7 +64585,7 @@
   "ownership": 1,
   "ownership_name": "Osobní",
   "views": 12801,
-  "edited": "2026-11-28",
+  "edited": "2026-11-29",
   "since": "2026-09-17",
   "area": "vysocany",
   "house_class": "novostavba",
@@ -64596,7 +64598,7 @@
  "3949772876": {
   "id": "3949772876",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -64638,7 +64640,7 @@
   "total_czk": 24800,
   "price_czk_per_sqm": 827,
   "price_old_czk": null,
-  "deal_pct": 11,
+  "deal_pct": 13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -65074,7 +65076,7 @@
  "3972735052": {
   "id": "3972735052",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -65106,7 +65108,7 @@
   "total_czk": 7875096,
   "price_czk_per_sqm": 207239,
   "price_old_czk": null,
-  "deal_pct": 0,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -65432,7 +65434,7 @@
  "3981107276": {
   "id": "3981107276",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -65561,7 +65563,7 @@
  "3985842252": {
   "id": "3985842252",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -65635,7 +65637,7 @@
  "3991126092": {
   "id": "3991126092",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -65719,7 +65721,7 @@
  "3996110924": {
   "id": "3996110924",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -65793,7 +65795,7 @@
  "400027724": {
   "id": "400027724",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -66112,7 +66114,7 @@
  "4007075916": {
   "id": "4007075916",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -66144,7 +66146,7 @@
   "total_czk": 11300000,
   "price_czk_per_sqm": 198246,
   "price_old_czk": null,
-  "deal_pct": 18,
+  "deal_pct": 17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -66415,7 +66417,7 @@
  "4012974156": {
   "id": "4012974156",
   "first_seen": "2026-09-27T11:55:41Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -66489,7 +66491,7 @@
  "4013408332": {
   "id": "4013408332",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -66641,7 +66643,7 @@
  "4025950284": {
   "id": "4025950284",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -66799,7 +66801,7 @@
  "4029952076": {
   "id": "4029952076",
   "first_seen": "2026-09-15T13:34:07Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -66840,7 +66842,7 @@
   "total_czk": 6688000,
   "price_czk_per_sqm": 202667,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -67110,7 +67112,7 @@
  "4042661964": {
   "id": "4042661964",
   "first_seen": "2026-09-30T20:52:26Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -67147,7 +67149,7 @@
   "total_czk": 8790000,
   "price_czk_per_sqm": 129265,
   "price_old_czk": null,
-  "deal_pct": 0,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -67879,7 +67881,7 @@
  "406646860": {
   "id": "406646860",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -68124,7 +68126,7 @@
  "4081131596": {
   "id": "4081131596",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -68211,7 +68213,7 @@
  "4086833228": {
   "id": "4086833228",
   "first_seen": "2026-09-22T04:41:59Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -68524,7 +68526,7 @@
  "4094943308": {
   "id": "4094943308",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -68908,7 +68910,7 @@
  "4106825804": {
   "id": "4106825804",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -68940,7 +68942,7 @@
   "total_czk": 16490000,
   "price_czk_per_sqm": 170000,
   "price_old_czk": null,
-  "deal_pct": 15,
+  "deal_pct": 14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 8,
@@ -69287,7 +69289,7 @@
  "4118790220": {
   "id": "4118790220",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -69324,7 +69326,7 @@
   "total_czk": 12990000,
   "price_czk_per_sqm": 223966,
   "price_old_czk": null,
-  "deal_pct": 45,
+  "deal_pct": 60,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -69670,7 +69672,7 @@
  "4134453324": {
   "id": "4134453324",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -69711,7 +69713,7 @@
   "electricity_estimated": false,
   "total_czk": 10000000,
   "price_czk_per_sqm": 147059,
-  "deal_pct": 13,
+  "deal_pct": 15,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": false,
@@ -70222,7 +70224,7 @@
  "4157207372": {
   "id": "4157207372",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -70296,7 +70298,7 @@
  "4157612108": {
   "id": "4157612108",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -70764,7 +70766,7 @@
  "4179501132": {
   "id": "4179501132",
   "first_seen": "2026-09-21T20:28:13Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -70805,7 +70807,7 @@
   "total_czk": 9689000,
   "price_czk_per_sqm": 132726,
   "price_old_czk": 10289000,
-  "deal_pct": -8,
+  "deal_pct": -7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -70851,7 +70853,7 @@
  "4180488268": {
   "id": "4180488268",
   "first_seen": "2026-09-07T14:20:54Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -70902,7 +70904,7 @@
   "total_czk": 6650000,
   "price_czk_per_sqm": 130392,
   "price_old_czk": 6990000,
-  "deal_pct": -10,
+  "deal_pct": -9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -70945,7 +70947,7 @@
  "4181467212": {
   "id": "4181467212",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -71645,7 +71647,7 @@
  "4222681932": {
   "id": "4222681932",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -71677,7 +71679,7 @@
   "total_czk": 9291000,
   "price_czk_per_sqm": 197681,
   "price_old_czk": null,
-  "deal_pct": -4,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 5,
@@ -71885,7 +71887,7 @@
  "4237762636": {
   "id": "4237762636",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -71901,7 +71903,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/x/4237762636",
   "source": "sreality",
-  "title": "Prodej bytu 2+1 74 m²",
+  "title": "На продажу квартира 2+1 74 m²",
   "transaction_type": "prodej",
   "disposition": "2+1",
   "floor_area_sqm": 74.0,
@@ -71922,7 +71924,7 @@
   "total_czk": 14950000,
   "price_czk_per_sqm": 202027,
   "price_old_czk": null,
-  "deal_pct": 40,
+  "deal_pct": 41,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -71964,7 +71966,7 @@
  "424157260": {
   "id": "424157260",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -72504,7 +72506,7 @@
  "4260438092": {
   "id": "4260438092",
   "first_seen": "2026-09-27T23:04:05Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -72536,7 +72538,7 @@
   "total_czk": 29000,
   "price_czk_per_sqm": 1318,
   "price_old_czk": null,
-  "deal_pct": 90,
+  "deal_pct": 88,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -72581,7 +72583,7 @@
  "4260704332": {
   "id": "4260704332",
   "first_seen": "2026-09-14T20:23:00Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -72733,7 +72735,7 @@
  "4265406540": {
   "id": "4265406540",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -72765,7 +72767,7 @@
   "total_czk": 7170000,
   "price_czk_per_sqm": 247241,
   "price_old_czk": null,
-  "deal_pct": 19,
+  "deal_pct": 16,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -72893,7 +72895,7 @@
  "4271779916": {
   "id": "4271779916",
   "first_seen": "2026-09-06T22:11:14Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -72959,7 +72961,7 @@
   "total_czk": 8300000,
   "price_czk_per_sqm": 116901,
   "price_old_czk": null,
-  "deal_pct": -8,
+  "deal_pct": -10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -73244,7 +73246,7 @@
  "4285603916": {
   "id": "4285603916",
   "first_seen": "2026-09-26T13:04:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -73318,7 +73320,7 @@
  "4289721164": {
   "id": "4289721164",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -73350,7 +73352,7 @@
   "total_czk": 12990000,
   "price_czk_per_sqm": 149310,
   "price_old_czk": null,
-  "deal_pct": 1,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -74010,7 +74012,7 @@
  "450568268": {
   "id": "450568268",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -74042,7 +74044,7 @@
   "total_czk": 32200,
   "price_czk_per_sqm": 644,
   "price_old_czk": null,
-  "deal_pct": -13,
+  "deal_pct": -12,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -74231,7 +74233,7 @@
  "469573708": {
   "id": "469573708",
   "first_seen": "2026-09-22T19:48:20Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -74676,7 +74678,7 @@
  "513880140": {
   "id": "513880140",
   "first_seen": "2026-09-10T12:58:21Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -74760,7 +74762,7 @@
  "514269260": {
   "id": "514269260",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -74923,7 +74925,7 @@
  "524087372": {
   "id": "524087372",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -74955,7 +74957,7 @@
   "total_czk": 7695000,
   "price_czk_per_sqm": 265345,
   "price_old_czk": null,
-  "deal_pct": 28,
+  "deal_pct": 25,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -75781,7 +75783,7 @@
  "556019788": {
   "id": "556019788",
   "first_seen": "2026-09-15T13:34:07Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -75812,7 +75814,7 @@
   "total_czk": 13250000,
   "price_czk_per_sqm": 172078,
   "price_old_czk": null,
-  "deal_pct": -9,
+  "deal_pct": -8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -76242,7 +76244,7 @@
  "565653580": {
   "id": "565653580",
   "first_seen": "2026-09-13T13:24:19Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -76336,7 +76338,7 @@
  "566505548": {
   "id": "566505548",
   "first_seen": "2026-09-15T19:45:26Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -76362,7 +76364,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/x/566505548",
   "source": "sreality",
-  "title": "Prodej bytu 2+1 66 m²",
+  "title": "For sale apartment 2+1 66 m²",
   "transaction_type": "prodej",
   "disposition": "2+1",
   "floor_area_sqm": 66.0,
@@ -77035,7 +77037,7 @@
  "592457804": {
   "id": "592457804",
   "first_seen": "2026-09-10T19:09:56Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -77046,7 +77048,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/592457804",
   "source": "sreality",
-  "title": "На продажу квартира 3-комн. студия 76 m²",
+  "title": "Prodej bytu 3+kk 76 m²",
   "transaction_type": "prodej",
   "disposition": "3+kk",
   "floor_area_sqm": 76.0,
@@ -77600,7 +77602,7 @@
  "610910284": {
   "id": "610910284",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -77637,7 +77639,7 @@
   "total_czk": 9790000,
   "price_czk_per_sqm": 188269,
   "price_old_czk": 10190000,
-  "deal_pct": 11,
+  "deal_pct": 10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -77830,7 +77832,7 @@
  "612888652": {
   "id": "612888652",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -78919,7 +78921,7 @@
  "661528652": {
   "id": "661528652",
   "first_seen": "2026-09-21T15:13:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -79446,7 +79448,7 @@
  "679551052": {
   "id": "679551052",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -79483,7 +79485,7 @@
   "total_czk": 7890000,
   "price_czk_per_sqm": 192439,
   "price_old_czk": null,
-  "deal_pct": -7,
+  "deal_pct": -10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -79525,7 +79527,7 @@
  "687939660": {
   "id": "687939660",
   "first_seen": "2026-09-27T11:55:41Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -80061,7 +80063,7 @@
  "719794252": {
   "id": "719794252",
   "first_seen": "2026-09-12T12:11:47Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -80097,7 +80099,7 @@
   "total_czk": 6970000,
   "price_czk_per_sqm": 126727,
   "price_old_czk": null,
-  "deal_pct": -1,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -80305,7 +80307,7 @@
  "730103884": {
   "id": "730103884",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -80859,7 +80861,7 @@
  "738537548": {
   "id": "738537548",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -80906,7 +80908,7 @@
   "total_czk": 10795000,
   "price_czk_per_sqm": 199907,
   "price_old_czk": 11190000,
-  "deal_pct": -4,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -81040,7 +81042,7 @@
  "757473356": {
   "id": "757473356",
   "first_seen": "2026-09-30T14:59:30Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -81077,7 +81079,7 @@
   "total_czk": 19599,
   "price_czk_per_sqm": 754,
   "price_old_czk": null,
-  "deal_pct": 2,
+  "deal_pct": 3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -81352,7 +81354,7 @@
  "773730380": {
   "id": "773730380",
   "first_seen": "2026-09-05T11:52:32Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -81439,7 +81441,7 @@
  "776413260": {
   "id": "776413260",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -81450,7 +81452,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/776413260",
   "source": "sreality",
-  "title": "Prodej bytu 3+kk 77 m²",
+  "title": "For sale apartment 3+kt 77 m²",
   "transaction_type": "prodej",
   "disposition": "3+kk",
   "floor_area_sqm": 77.0,
@@ -81513,7 +81515,7 @@
  "780939340": {
   "id": "780939340",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -81895,7 +81897,7 @@
  "7872588": {
   "id": "7872588",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -81911,7 +81913,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/7872588",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 34 m²",
+  "title": "На продажу квартира 1-комн. студия 34 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 34.0,
@@ -81931,7 +81933,7 @@
   "total_czk": 5650000,
   "price_czk_per_sqm": 166176,
   "price_old_czk": null,
-  "deal_pct": -13,
+  "deal_pct": -14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -81977,7 +81979,7 @@
  "789524556": {
   "id": "789524556",
   "first_seen": "2026-09-04T12:48:45Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -82008,7 +82010,7 @@
   "total_czk": 8999999,
   "price_czk_per_sqm": 243243,
   "price_old_czk": null,
-  "deal_pct": 27,
+  "deal_pct": 26,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -82051,7 +82053,7 @@
  "791552076": {
   "id": "791552076",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -82083,7 +82085,7 @@
   "total_czk": 14450000,
   "price_czk_per_sqm": 155376,
   "price_old_czk": null,
-  "deal_pct": 5,
+  "deal_pct": 4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -82125,7 +82127,7 @@
  "79306828": {
   "id": "79306828",
   "first_seen": "2026-09-17T13:27:06Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -82161,7 +82163,7 @@
   "total_czk": 10550000,
   "price_czk_per_sqm": 199057,
   "price_old_czk": null,
-  "deal_pct": 1,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -82204,7 +82206,7 @@
  "794700": {
   "id": "794700",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -82283,7 +82285,7 @@
  "804925516": {
   "id": "804925516",
   "first_seen": "2026-09-01T19:23:47Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -82431,7 +82433,7 @@
  "80818252": {
   "id": "80818252",
   "first_seen": "2026-09-10T12:58:21Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -82462,7 +82464,7 @@
   "total_czk": 7290000,
   "price_czk_per_sqm": 165682,
   "price_old_czk": null,
-  "deal_pct": 15,
+  "deal_pct": 16,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -83449,7 +83451,7 @@
  "829300812": {
   "id": "829300812",
   "first_seen": "2026-09-21T15:13:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -83510,7 +83512,7 @@
   "total_czk": 35399,
   "price_czk_per_sqm": 600,
   "price_old_czk": null,
-  "deal_pct": -6,
+  "deal_pct": -7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -83553,7 +83555,7 @@
  "83570764": {
   "id": "83570764",
   "first_seen": "2026-09-01T13:34:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -83584,7 +83586,7 @@
   "total_czk": 26300,
   "price_czk_per_sqm": 939,
   "price_old_czk": null,
-  "deal_pct": 26,
+  "deal_pct": 28,
   "deal_outlier": false,
   "building_condition": 6,
   "building_condition_name": "Novostavba",
@@ -84074,7 +84076,7 @@
  "85577804": {
   "id": "85577804",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -84106,7 +84108,7 @@
   "total_czk": 9990000,
   "price_czk_per_sqm": 142714,
   "price_old_czk": null,
-  "deal_pct": 10,
+  "deal_pct": 12,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -84315,7 +84317,7 @@
  "863010892": {
   "id": "863010892",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -84352,7 +84354,7 @@
   "total_czk": 6550000,
   "price_czk_per_sqm": 148864,
   "price_old_czk": null,
-  "deal_pct": -6,
+  "deal_pct": -4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -84747,7 +84749,7 @@
  "881664076": {
   "id": "881664076",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -84784,7 +84786,7 @@
   "total_czk": 26606,
   "price_czk_per_sqm": 633,
   "price_old_czk": null,
-  "deal_pct": -15,
+  "deal_pct": -14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -84826,7 +84828,7 @@
  "88289356": {
   "id": "88289356",
   "first_seen": "2026-09-08T12:55:53Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -84857,7 +84859,7 @@
   "total_czk": 7450000,
   "price_czk_per_sqm": 173256,
   "price_old_czk": null,
-  "deal_pct": 3,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -84910,7 +84912,7 @@
  "894378060": {
   "id": "894378060",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -84942,7 +84944,7 @@
   "total_czk": 38000,
   "price_czk_per_sqm": 500,
   "price_old_czk": null,
-  "deal_pct": 3,
+  "deal_pct": 4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -85058,7 +85060,7 @@
  "900313164": {
   "id": "900313164",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -85069,7 +85071,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/900313164",
   "source": "sreality",
-  "title": "Prodej bytu 3+kk 86 m²",
+  "title": "На продажу квартира 3-комн. студия 86 m²",
   "transaction_type": "prodej",
   "disposition": "3+kk",
   "floor_area_sqm": 86.0,
@@ -85090,7 +85092,7 @@
   "total_czk": 17700000,
   "price_czk_per_sqm": 205814,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -85442,7 +85444,7 @@
  "911679564": {
   "id": "911679564",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -85474,7 +85476,7 @@
   "total_czk": 7100000,
   "price_czk_per_sqm": 129091,
   "price_old_czk": null,
-  "deal_pct": -23,
+  "deal_pct": -24,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 8,
@@ -85516,7 +85518,7 @@
  "914878540": {
   "id": "914878540",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -85904,7 +85906,7 @@
  "938549324": {
   "id": "938549324",
   "first_seen": "2026-09-27T19:49:00Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -85981,7 +85983,7 @@
  "940646476": {
   "id": "940646476",
   "first_seen": "2026-09-27T15:07:50Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -86013,7 +86015,7 @@
   "total_czk": 25500,
   "price_czk_per_sqm": 1700,
   "price_old_czk": null,
-  "deal_pct": 145,
+  "deal_pct": 143,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -86207,7 +86209,7 @@
  "950874188": {
   "id": "950874188",
   "first_seen": "2026-09-07T14:20:54Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -86248,7 +86250,7 @@
   "total_czk": 9900000,
   "price_czk_per_sqm": 137500,
   "price_old_czk": 10490000,
-  "deal_pct": 8,
+  "deal_pct": 6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -86383,7 +86385,7 @@
  "958672972": {
   "id": "958672972",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -86654,7 +86656,7 @@
  "972435532": {
   "id": "972435532",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -86685,7 +86687,7 @@
   "total_czk": 7200000,
   "price_czk_per_sqm": 146939,
   "price_old_czk": null,
-  "deal_pct": 2,
+  "deal_pct": 3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -87463,7 +87465,7 @@
  "bez-1007170": {
   "id": "bez-1007170",
   "first_seen": "2026-09-29T10:48:39Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -87511,7 +87513,7 @@
  "bez-1013653": {
   "id": "bez-1013653",
   "first_seen": "2026-09-04T19:03:49Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -87541,7 +87543,7 @@
   "electricity_estimated": true,
   "total_czk": 27500,
   "price_czk_per_sqm": 764,
-  "deal_pct": 2,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -88088,7 +88090,7 @@
  "bez-1047938": {
   "id": "bez-1047938",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -90214,7 +90216,7 @@
  "bez-1065034": {
   "id": "bez-1065034",
   "first_seen": "2026-09-09T13:03:50Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -90244,7 +90246,7 @@
   "electricity_estimated": false,
   "total_czk": 15500000,
   "price_czk_per_sqm": 238462,
-  "deal_pct": 36,
+  "deal_pct": 35,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -90561,7 +90563,7 @@
  "bez-1065372": {
   "id": "bez-1065372",
   "first_seen": "2026-09-10T12:58:21Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -90606,7 +90608,7 @@
   "electricity_estimated": false,
   "total_czk": 10970000,
   "price_czk_per_sqm": 176935,
-  "deal_pct": -1,
+  "deal_pct": 3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -91377,7 +91379,7 @@
  "bez-1066804": {
   "id": "bez-1066804",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -92144,7 +92146,7 @@
  "bez-1067637": {
   "id": "bez-1067637",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -93340,7 +93342,7 @@
  "bez-1069491": {
   "id": "bez-1069491",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -94388,7 +94390,7 @@
  "bez-1070706": {
   "id": "bez-1070706",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -94424,7 +94426,7 @@
   "electricity_estimated": false,
   "total_czk": 10550000,
   "price_czk_per_sqm": 202885,
-  "deal_pct": 16,
+  "deal_pct": 15,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -95312,7 +95314,7 @@
  "bez-1072352": {
   "id": "bez-1072352",
   "first_seen": "2026-09-29T18:12:28Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -95363,7 +95365,7 @@
  "bez-1072363": {
   "id": "bez-1072363",
   "first_seen": "2026-09-29T23:43:53Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -96167,7 +96169,7 @@
   "id": "bez-461535",
   "first_seen": "2026-09-21T20:28:13Z",
   "last_seen": "2026-11-29T01:22:19Z",
-  "gone_at": null,
+  "gone_at": "2026-11-29T22:48:37Z",
   "price_history": [
    {
     "at": "2026-09-21",
@@ -97059,7 +97061,7 @@
  "bez-621433": {
   "id": "bez-621433",
   "first_seen": "2026-09-04T12:48:45Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -97512,7 +97514,7 @@
  "bez-695780": {
   "id": "bez-695780",
   "first_seen": "2026-09-16T13:34:23Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -97542,7 +97544,7 @@
   "electricity_estimated": true,
   "total_czk": 41305,
   "price_czk_per_sqm": 421,
-  "deal_pct": -23,
+  "deal_pct": -22,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -97773,7 +97775,7 @@
   "id": "bez-766507",
   "first_seen": "2026-09-29T18:12:28Z",
   "last_seen": "2026-11-29T01:22:19Z",
-  "gone_at": null,
+  "gone_at": "2026-11-29T22:48:37Z",
   "price_history": [
    {
     "at": "2026-09-29",
@@ -97810,7 +97812,9 @@
   "parking": null,
   "house_class": "novostavba",
   "house_class_source": "popis",
-  "scope": "core"
+  "scope": "core",
+  "gone_last_price_czk": 16750,
+  "gone_last_total_czk": 24400
  },
  "bez-766930": {
   "id": "bez-766930",
@@ -98441,7 +98445,7 @@
  "bez-849060": {
   "id": "bez-849060",
   "first_seen": "2026-09-04T12:48:45Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -99874,7 +99878,7 @@
  "bez-960227": {
   "id": "bez-960227",
   "first_seen": "2026-09-08T12:55:53Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100302,7 +100306,7 @@
  "idnes-68975ae7a1141daf510ce404": {
   "id": "idnes-68975ae7a1141daf510ce404",
   "first_seen": "2026-09-04T19:03:49Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100363,7 +100367,7 @@
  "idnes-693b2accb5420011ab0f312e": {
   "id": "idnes-693b2accb5420011ab0f312e",
   "first_seen": "2026-09-27T05:13:44Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100394,7 +100398,7 @@
   "electricity_estimated": false,
   "total_czk": 8999000,
   "price_czk_per_sqm": 128557,
-  "deal_pct": -17,
+  "deal_pct": -8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -100493,7 +100497,7 @@
  "idnes-696a1ebc57d41d29a70312fa": {
   "id": "idnes-696a1ebc57d41d29a70312fa",
   "first_seen": "2026-09-27T05:13:44Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100536,7 +100540,7 @@
  "idnes-696a1ee4f9d5dba9f90e5aa5": {
   "id": "idnes-696a1ee4f9d5dba9f90e5aa5",
   "first_seen": "2026-09-27T05:13:44Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100555,7 +100559,7 @@
   "locality": "Leitzova, Praha 5 - Košíře",
   "city_part": "Košíře",
   "lat": 50.0706939406248,
-  "lon": 14.359640440909198,
+  "lon": 14.3596404409092,
   "dist_km": 1.95,
   "pod_harfou": false,
   "area": "jinonice",
@@ -100579,7 +100583,7 @@
  "idnes-696a1f5cfaa6ed7d2b019146": {
   "id": "idnes-696a1f5cfaa6ed7d2b019146",
   "first_seen": "2026-09-26T22:44:26Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100598,7 +100602,7 @@
   "locality": "Leitzova, Praha 5 - Košíře",
   "city_part": "Košíře",
   "lat": 50.0706939406248,
-  "lon": 14.359640440909198,
+  "lon": 14.3596404409092,
   "dist_km": 1.95,
   "pod_harfou": false,
   "area": "jinonice",
@@ -100610,7 +100614,7 @@
   "electricity_estimated": false,
   "total_czk": 6720000,
   "price_czk_per_sqm": 216774,
-  "deal_pct": 4,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -100667,7 +100671,7 @@
  "idnes-69766a4156c95b974a02d863": {
   "id": "idnes-69766a4156c95b974a02d863",
   "first_seen": "2026-09-14T15:07:15Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100885,7 +100889,7 @@
  "idnes-69c6f55e8171f2fa780e30a6": {
   "id": "idnes-69c6f55e8171f2fa780e30a6",
   "first_seen": "2026-09-02T22:35:41Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -100928,7 +100932,7 @@
  "idnes-69d7a474214f50accf0c52af": {
   "id": "idnes-69d7a474214f50accf0c52af",
   "first_seen": "2026-09-29T23:43:53Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101013,7 +101017,7 @@
  "idnes-69e9cc0bdb45cb80530731fe": {
   "id": "idnes-69e9cc0bdb45cb80530731fe",
   "first_seen": "2026-09-18T22:32:13Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101148,7 +101152,7 @@
  "idnes-6a06d568ec29fa6b5a0c07e8": {
   "id": "idnes-6a06d568ec29fa6b5a0c07e8",
   "first_seen": "2026-09-13T22:23:49Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101178,7 +101182,7 @@
   "electricity_estimated": false,
   "total_czk": 12949000,
   "price_czk_per_sqm": 170382,
-  "deal_pct": -5,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -101191,7 +101195,7 @@
  "idnes-6a06d693c4b472a32e090f55": {
   "id": "idnes-6a06d693c4b472a32e090f55",
   "first_seen": "2026-09-19T04:28:35Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101234,7 +101238,7 @@
  "idnes-6a06d861e9b07872280043b4": {
   "id": "idnes-6a06d861e9b07872280043b4",
   "first_seen": "2026-09-19T04:28:35Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101277,7 +101281,7 @@
  "idnes-6a06dc208c8006f3bd07ff3a": {
   "id": "idnes-6a06dc208c8006f3bd07ff3a",
   "first_seen": "2026-09-13T22:23:49Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101362,7 +101366,7 @@
  "idnes-6a0c5baac70cc640990711b4": {
   "id": "idnes-6a0c5baac70cc640990711b4",
   "first_seen": "2026-09-25T04:47:11Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101722,7 +101726,7 @@
  "idnes-6a313757b4828f37e60460b7": {
   "id": "idnes-6a313757b4828f37e60460b7",
   "first_seen": "2026-09-19T04:28:35Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101740,9 +101744,9 @@
   "street": "Heydukova",
   "locality": "Heydukova, Praha 8 - Libeň",
   "city_part": "Libeň",
-  "lat": 50.10360838335377,
-  "lon": 14.475225365367425,
-  "dist_km": 1.15,
+  "lat": 50.10353855161626,
+  "lon": 14.475248718395166,
+  "dist_km": 1.14,
   "pod_harfou": false,
   "price_czk": 13878000,
   "fees_czk": null,
@@ -101752,7 +101756,7 @@
   "electricity_estimated": false,
   "total_czk": 13878000,
   "price_czk_per_sqm": 190110,
-  "deal_pct": 0,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -101807,7 +101811,7 @@
  "idnes-6a33e4ddd84260c61e0c1186": {
   "id": "idnes-6a33e4ddd84260c61e0c1186",
   "first_seen": "2026-09-26T22:44:26Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -101944,7 +101948,7 @@
  "idnes-6a4cac43c909bc1bd30ad7fb": {
   "id": "idnes-6a4cac43c909bc1bd30ad7fb",
   "first_seen": "2026-09-20T18:48:34Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -102161,7 +102165,7 @@
  "idnes-6a5e8aedf3b178018405c4c0": {
   "id": "idnes-6a5e8aedf3b178018405c4c0",
   "first_seen": "2026-09-10T22:30:19Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -102203,7 +102207,7 @@
  "idnes-6a5f4cc12eff706f7b0cd097": {
   "id": "idnes-6a5f4cc12eff706f7b0cd097",
   "first_seen": "2026-09-11T22:30:28Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -102238,7 +102242,7 @@
   "electricity_estimated": false,
   "total_czk": 10200000,
   "price_czk_per_sqm": 170000,
-  "deal_pct": 20,
+  "deal_pct": 19,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -102299,7 +102303,7 @@
  "idnes-6a63a7eb1a5d1fcc120b4d3a": {
   "id": "idnes-6a63a7eb1a5d1fcc120b4d3a",
   "first_seen": "2026-09-08T12:55:53Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -102395,7 +102399,7 @@
  "idnes-6a6b033d7bfd8ad2a303121e": {
   "id": "idnes-6a6b033d7bfd8ad2a303121e",
   "first_seen": "2026-09-27T15:17:40Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -102431,7 +102435,7 @@
   "electricity_estimated": false,
   "total_czk": 9450000,
   "price_czk_per_sqm": 192857,
-  "deal_pct": 12,
+  "deal_pct": 13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -102486,7 +102490,7 @@
  "idnes-6a6b0f05e738fb8c0c00eb7a": {
   "id": "idnes-6a6b0f05e738fb8c0c00eb7a",
   "first_seen": "2026-09-27T05:13:44Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -103017,7 +103021,7 @@
  "idnes-6a7d5490fb531ea74302a83f": {
   "id": "idnes-6a7d5490fb531ea74302a83f",
   "first_seen": "2026-09-26T22:44:26Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -103048,7 +103052,7 @@
   "electricity_estimated": true,
   "total_czk": 46500,
   "price_czk_per_sqm": 775,
-  "deal_pct": 28,
+  "deal_pct": 29,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -103321,7 +103325,7 @@
  "idnes-6a82fd7899b16cfb3a091012": {
   "id": "idnes-6a82fd7899b16cfb3a091012",
   "first_seen": "2026-09-21T20:28:13Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -103777,7 +103781,7 @@
  "idnes-6a901bed6ae445f16c0c8729": {
   "id": "idnes-6a901bed6ae445f16c0c8729",
   "first_seen": "2026-09-06T22:11:14Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -103869,7 +103873,7 @@
  "idnes-6a9084bb085a6b6f0e0d56a8": {
   "id": "idnes-6a9084bb085a6b6f0e0d56a8",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -104803,7 +104807,7 @@
  "idnes-6a96c3d57ef8593c9606141f": {
   "id": "idnes-6a96c3d57ef8593c9606141f",
   "first_seen": "2026-09-11T19:13:30Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -104833,7 +104837,7 @@
   "electricity_estimated": false,
   "total_czk": 11800000,
   "price_czk_per_sqm": 163889,
-  "deal_pct": -8,
+  "deal_pct": -4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -105640,7 +105644,7 @@
  "idnes-6a99e5ba53dab878fa0b55d5": {
   "id": "idnes-6a99e5ba53dab878fa0b55d5",
   "first_seen": "2026-09-04T12:48:45Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -105788,7 +105792,7 @@
   "id": "idnes-6a9ae67028c034a83802ae36",
   "first_seen": "2026-09-04T19:03:49Z",
   "last_seen": "2026-11-29T01:22:19Z",
-  "gone_at": null,
+  "gone_at": "2026-11-29T22:48:37Z",
   "price_history": [
    {
     "at": "2026-09-04",
@@ -105824,7 +105828,9 @@
   "parking": null,
   "house_class": "novostavba",
   "house_class_source": "popis",
-  "scope": "core"
+  "scope": "core",
+  "gone_last_price_czk": 10480000,
+  "gone_last_total_czk": 10480000
  },
  "idnes-6a9aefe290980fb8a50ebcdd": {
   "id": "idnes-6a9aefe290980fb8a50ebcdd",
@@ -106192,7 +106198,7 @@
  "idnes-6a9e8b71476b64ba4c0cb926": {
   "id": "idnes-6a9e8b71476b64ba4c0cb926",
   "first_seen": "2026-09-07T14:20:54Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -106283,7 +106289,7 @@
  "idnes-6a9e9d8369cfd4dffa0c7856": {
   "id": "idnes-6a9e9d8369cfd4dffa0c7856",
   "first_seen": "2026-09-07T14:20:54Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -106323,7 +106329,7 @@
   "electricity_estimated": false,
   "total_czk": 9900000,
   "price_czk_per_sqm": 135616,
-  "deal_pct": 1,
+  "deal_pct": -1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -106465,7 +106471,7 @@
  "idnes-6a9ed0549975c3a62606c7de": {
   "id": "idnes-6a9ed0549975c3a62606c7de",
   "first_seen": "2026-09-07T19:55:58Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -107091,7 +107097,7 @@
  "idnes-6aa0847b2cf410ce190438ca": {
   "id": "idnes-6aa0847b2cf410ce190438ca",
   "first_seen": "2026-09-24T23:14:19Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -107126,7 +107132,7 @@
   "electricity_estimated": false,
   "total_czk": 9650000,
   "price_czk_per_sqm": 160833,
-  "deal_pct": -17,
+  "deal_pct": -18,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -108504,7 +108510,7 @@
  "idnes-6aa7a5c9a8eb3eb70904b0d8": {
   "id": "idnes-6aa7a5c9a8eb3eb70904b0d8",
   "first_seen": "2026-09-15T13:34:07Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -108872,7 +108878,7 @@
  "idnes-6aa9255dc9891a93eb017416": {
   "id": "idnes-6aa9255dc9891a93eb017416",
   "first_seen": "2026-09-15T13:34:07Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -109624,7 +109630,7 @@
  "idnes-6aac357054f6ae407b036410": {
   "id": "idnes-6aac357054f6ae407b036410",
   "first_seen": "2026-09-17T19:48:32Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -109935,7 +109941,7 @@
  "idnes-6aad1595886b3ff66e03fca2": {
   "id": "idnes-6aad1595886b3ff66e03fca2",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -110105,7 +110111,7 @@
  "idnes-6aad371f88f6f84874098c0d": {
   "id": "idnes-6aad371f88f6f84874098c0d",
   "first_seen": "2026-09-18T19:05:24Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -110140,7 +110146,7 @@
   "electricity_estimated": true,
   "total_czk": 33490,
   "price_czk_per_sqm": 588,
-  "deal_pct": -8,
+  "deal_pct": -9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -110685,7 +110691,7 @@
  "idnes-6ab11f591f6837625f0172e0": {
   "id": "idnes-6ab11f591f6837625f0172e0",
   "first_seen": "2026-09-23T22:57:17Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -110771,7 +110777,7 @@
  "idnes-6ab138651bec1476de0a5212": {
   "id": "idnes-6ab138651bec1476de0a5212",
   "first_seen": "2026-09-24T23:14:19Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -110801,7 +110807,7 @@
   "electricity_estimated": false,
   "total_czk": 7500000,
   "price_czk_per_sqm": 241935,
-  "deal_pct": 15,
+  "deal_pct": 14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -111301,7 +111307,7 @@
  "idnes-6ab2badcb3c14367db015fa0": {
   "id": "idnes-6ab2badcb3c14367db015fa0",
   "first_seen": "2026-09-22T19:48:20Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -111319,9 +111325,9 @@
   "street": "Křižíkova",
   "locality": "Křižíkova, Praha 8 - Karlín",
   "city_part": "Karlín",
-  "lat": 50.09238680592027,
-  "lon": 14.450615592483844,
-  "dist_km": 2.92,
+  "lat": 50.09240846716818,
+  "lon": 14.450683593584047,
+  "dist_km": 2.91,
   "pod_harfou": false,
   "price_czk": 28000,
   "fees_czk": null,
@@ -111331,7 +111337,7 @@
   "electricity_estimated": true,
   "total_czk": 29500,
   "price_czk_per_sqm": 468,
-  "deal_pct": -13,
+  "deal_pct": -14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -111387,7 +111393,7 @@
  "idnes-6ab368994c52750713035455": {
   "id": "idnes-6ab368994c52750713035455",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T13:22:35Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -111435,7 +111441,7 @@
  "idnes-6ab3ba25bc36496a12016aa1": {
   "id": "idnes-6ab3ba25bc36496a12016aa1",
   "first_seen": "2026-09-23T13:40:09Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -111954,7 +111960,7 @@
  "idnes-6ab58e637109cd645208b3d4": {
   "id": "idnes-6ab58e637109cd645208b3d4",
   "first_seen": "2026-09-24T23:14:19Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -111997,7 +112003,7 @@
  "idnes-6ab5f6053914f40206004955": {
   "id": "idnes-6ab5f6053914f40206004955",
   "first_seen": "2026-09-26T20:38:36Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -112435,7 +112441,7 @@
  "idnes-6abc1ce3760b422c980da819": {
   "id": "idnes-6abc1ce3760b422c980da819",
   "first_seen": "2026-09-29T23:43:53Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -112466,7 +112472,7 @@
   "electricity_estimated": false,
   "total_czk": 7700000,
   "price_czk_per_sqm": 233333,
-  "deal_pct": 11,
+  "deal_pct": 10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
@@ -112478,7 +112484,7 @@
  "idnes-6abcd50fa2520abfa209a6c7": {
   "id": "idnes-6abcd50fa2520abfa209a6c7",
   "first_seen": "2026-09-30T11:20:23Z",
-  "last_seen": "2026-11-29T01:22:19Z",
+  "last_seen": "2026-11-29T22:48:37Z",
   "gone_at": null,
   "price_history": [
    {
@@ -112509,7 +112515,7 @@
   "electricity_estimated": false,
   "total_czk": 22000,
   "price_czk_per_sqm": 667,
-  "deal_pct": -7,
+  "deal_pct": -9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "garage": null,
