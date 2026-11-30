@@ -11,8 +11,8 @@
  "gone_means": "rezervováno/prodáno (web prodané z ceníku vyřazuje)",
  "access_note": "robots.txt neexistuje (404); podmínky zakazují jen zásah do obsahu webu",
  "baseline_at": "2026-09-27T14:56:46Z",
- "fetched_at": "2026-11-26T15:35:53Z",
- "last_ok_at": "2026-11-26T15:35:53Z",
+ "fetched_at": "2026-11-30T17:17:22Z",
+ "last_ok_at": "2026-11-30T17:17:22Z",
  "units": {
   "F10.001": {
    "id": "F10.001",
@@ -1455,7 +1455,5 @@
    "last_price_at": "2026-09-27T14:56:46Z",
    "baseline": true
   }
- },
- "last_error": "HTTPError: 503 Server Error: Service Unavailable for url: https://novawaltrovka.cz/cenik/",
- "last_error_at": "2026-11-29T14:28:32Z"
+ }
 }
