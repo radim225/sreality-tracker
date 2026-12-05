@@ -10,8 +10,8 @@
  "location_note": "U Komína (OSM „Semerínka“)",
  "access_note": "robots.txt: prázdné Disallow",
  "baseline_at": "2026-09-27T14:56:46Z",
- "fetched_at": "2026-12-04T06:14:12Z",
- "last_ok_at": "2026-12-04T06:14:12Z",
+ "fetched_at": "2026-12-05T14:38:07Z",
+ "last_ok_at": "2026-12-05T14:38:07Z",
  "units": {
   "01.01.01": {
    "id": "01.01.01",
@@ -1403,14 +1403,14 @@
    "disposition": "3+kk",
    "area_sqm": 90.3,
    "terrace_sqm": 4.9,
-   "price_czk": 14645000,
-   "status": "volny",
-   "status_raw": "Volný (0)",
+   "status": "predrezervace",
+   "status_raw": "Předrezervace (1)",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-05T14:38:07Z",
    "last_price_czk": 14645000,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-05T14:38:07Z"
   },
   "03.02.05": {
    "id": "03.02.05",
