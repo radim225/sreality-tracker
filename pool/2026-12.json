@@ -2,7 +2,7 @@
  "1018388556": {
   "id": "1018388556",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -76,7 +76,7 @@
  "1024614476": {
   "id": "1024614476",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -109,7 +109,7 @@
   "total_czk": 67000,
   "price_czk_per_sqm": 609,
   "price_old_czk": null,
-  "deal_pct": 7,
+  "deal_pct": -1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -150,7 +150,7 @@
  "1027825740": {
   "id": "1027825740",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -224,7 +224,7 @@
  "1053712460": {
   "id": "1053712460",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -298,7 +298,7 @@
  "1069637708": {
   "id": "1069637708",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -372,7 +372,7 @@
  "1087135820": {
   "id": "1087135820",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -443,10 +443,84 @@
   "edited": "2026-12-03",
   "since": "2026-12-03"
  },
+ "1097883724": {
+  "id": "1097883724",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 22000,
+    "total_czk": 29500
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1097883724",
+  "source": "sreality",
+  "title": "Pronájem bytu 2+kk 58 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+kk",
+  "floor_area_sqm": 58.0,
+  "street": "Kabešova",
+  "locality": "Kabešova, Vysočany, Praha",
+  "city_part": "Vysočany",
+  "lat": 50.103178195236,
+  "lon": 14.5082605235965,
+  "dist_km": 1.37,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 22000,
+  "fees_czk": 6000,
+  "fees_missing": false,
+  "fees_source": "text",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 29500,
+  "price_czk_per_sqm": 509,
+  "price_old_czk": null,
+  "deal_pct": -9,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 1,
+  "building_condition_name": "Velmi dobrý",
+  "is_new_building": false,
+  "building_type": 7,
+  "building_type_name": "Smíšená",
+  "energy_rating": null,
+  "furnished": null,
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": null,
+  "no_commission": true,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": true,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "unpriced",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": true,
+  "loggia_area_sqm": 4,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 2,
+  "floors_total": 6,
+  "elevator": null,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "1104961612": {
   "id": "1104961612",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -520,7 +594,7 @@
  "1106075724": {
   "id": "1106075724",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -553,7 +627,7 @@
   "total_czk": 11490000,
   "price_czk_per_sqm": 155270,
   "price_old_czk": null,
-  "deal_pct": -19,
+  "deal_pct": -18,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -604,7 +678,7 @@
  "1107451980": {
   "id": "1107451980",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -678,7 +752,7 @@
  "112418892": {
   "id": "112418892",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -711,7 +785,7 @@
   "total_czk": 21990000,
   "price_czk_per_sqm": 239022,
   "price_old_czk": null,
-  "deal_pct": 25,
+  "deal_pct": 26,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -752,8 +826,8 @@
  "1168924748": {
   "id": "1168924748",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-06T22:56:25Z",
-  "gone_at": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
   "price_history": [
    {
     "at": "2026-12-03",
@@ -770,9 +844,9 @@
   "street": "Novovysočanská",
   "locality": "Novovysočanská, Vysočany, Praha",
   "city_part": "Vysočany",
-  "lat": 50.1099395559229,
-  "lon": 14.4998400839415,
-  "dist_km": 1.36,
+  "lat": 50.1006219968657,
+  "lon": 14.4894817036819,
+  "dist_km": 0.13,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -819,16 +893,17 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 360,
-  "edited": "2026-12-04",
+  "views": 855,
+  "edited": "2026-12-07",
   "since": "2026-12-03",
   "gone_last_price_czk": 6949800,
-  "gone_last_total_czk": 6949800
+  "gone_last_total_czk": 6949800,
+  "resurrected_at": "2026-12-08T11:01:52Z"
  },
  "1169317964": {
   "id": "1169317964",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -902,7 +977,7 @@
  "1181900876": {
   "id": "1181900876",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -976,7 +1051,7 @@
  "1208115276": {
   "id": "1208115276",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1050,7 +1125,7 @@
  "1215520844": {
   "id": "1215520844",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1124,7 +1199,7 @@
  "1226989644": {
   "id": "1226989644",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1157,7 +1232,7 @@
   "total_czk": 27200,
   "price_czk_per_sqm": 555,
   "price_old_czk": null,
-  "deal_pct": -2,
+  "deal_pct": -3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -1198,7 +1273,7 @@
  "1273913420": {
   "id": "1273913420",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1274,10 +1349,84 @@
   "edited": "2026-12-07",
   "since": "2026-12-01"
  },
+ "1279287372": {
+  "id": "1279287372",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 18500,
+    "total_czk": 21500
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/1%2B1/x/1279287372",
+  "source": "sreality",
+  "title": "Pronájem bytu 1+1 49 m²",
+  "transaction_type": "pronajem",
+  "disposition": "1+1",
+  "floor_area_sqm": 49.0,
+  "street": "Žerotínova",
+  "locality": "Žerotínova, Žižkov, Praha",
+  "city_part": "Žižkov",
+  "lat": 50.0887414772,
+  "lon": 14.4663433716,
+  "dist_km": 2.07,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 18500,
+  "fees_czk": 1500,
+  "fees_missing": false,
+  "fees_source": "note",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 21500,
+  "price_czk_per_sqm": 439,
+  "price_old_czk": null,
+  "deal_pct": -30,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 2,
+  "building_condition_name": "Dobrý",
+  "is_new_building": false,
+  "building_type": 2,
+  "building_type_name": "Cihlová",
+  "energy_rating": "G",
+  "furnished": "ne",
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": false,
+  "no_commission": true,
+  "cellar": true,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 5,
+  "floors_total": 7,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "1292984396": {
   "id": "1292984396",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1351,7 +1500,7 @@
  "1305632844": {
   "id": "1305632844",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1495,7 +1644,7 @@
  "1337942092": {
   "id": "1337942092",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1569,7 +1718,7 @@
  "1367498828": {
   "id": "1367498828",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1602,7 +1751,7 @@
   "total_czk": 34500,
   "price_czk_per_sqm": 750,
   "price_old_czk": null,
-  "deal_pct": 50,
+  "deal_pct": 51,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -1643,7 +1792,7 @@
  "138305612": {
   "id": "138305612",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1710,14 +1859,14 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 1128,
-  "edited": "2026-12-04",
+  "views": 1262,
+  "edited": "2026-12-08",
   "since": "2026-12-01"
  },
  "1391353932": {
   "id": "1391353932",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1792,7 +1941,7 @@
  "1413636172": {
   "id": "1413636172",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1863,10 +2012,84 @@
   "edited": "2026-12-05",
   "since": "2026-12-05"
  },
+ "1433428044": {
+  "id": "1433428044",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 12499999,
+    "total_czk": 12499999
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/1433428044",
+  "source": "sreality",
+  "title": "Prodej bytu 3+kk 70 m²",
+  "transaction_type": "prodej",
+  "disposition": "3+kk",
+  "floor_area_sqm": 70.0,
+  "street": "Molákova",
+  "locality": "Molákova, Karlín, Praha",
+  "city_part": "Karlín",
+  "lat": 50.0948192075965,
+  "lon": 14.4641170802964,
+  "dist_km": 1.92,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 12499999,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 12499999,
+  "price_czk_per_sqm": 178571,
+  "price_old_czk": null,
+  "deal_pct": 12,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 2,
+  "building_condition_name": "Dobrý",
+  "is_new_building": false,
+  "building_type": 5,
+  "building_type_name": "Panelová",
+  "energy_rating": "C",
+  "furnished": null,
+  "house_class": "panel",
+  "house_class_source": "typ",
+  "commission_czk": null,
+  "tenant_not_pay_commission": null,
+  "no_commission": null,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 5,
+  "floors_total": 8,
+  "elevator": null,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "1457283148": {
   "id": "1457283148",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1877,7 +2100,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1457283148",
   "source": "sreality",
-  "title": "Pronájem bytu 2+kk 52 m²",
+  "title": "В аренду квартира 2-комн. студия 52 m²",
   "transaction_type": "pronajem",
   "disposition": "2+kk",
   "floor_area_sqm": 52.0,
@@ -1940,7 +2163,7 @@
  "1498570828": {
   "id": "1498570828",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -1973,7 +2196,7 @@
   "total_czk": 39972,
   "price_czk_per_sqm": 769,
   "price_old_czk": null,
-  "deal_pct": 20,
+  "deal_pct": 19,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -2014,7 +2237,7 @@
  "1511219276": {
   "id": "1511219276",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2088,8 +2311,8 @@
  "1524392012": {
   "id": "1524392012",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-06T22:56:25Z",
-  "gone_at": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
   "price_history": [
    {
     "at": "2026-12-03",
@@ -2106,9 +2329,9 @@
   "street": "Novovysočanská",
   "locality": "Novovysočanská, Vysočany, Praha",
   "city_part": "Vysočany",
-  "lat": 50.1099395559229,
-  "lon": 14.4998400839415,
-  "dist_km": 1.36,
+  "lat": 50.1006219968657,
+  "lon": 14.4894817036819,
+  "dist_km": 0.13,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -2121,7 +2344,7 @@
   "total_czk": 6025800,
   "price_czk_per_sqm": 334767,
   "price_old_czk": null,
-  "deal_pct": 98,
+  "deal_pct": 99,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -2155,16 +2378,91 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 338,
-  "edited": "2026-12-04",
+  "views": 856,
+  "edited": "2026-12-07",
   "since": "2026-12-03",
   "gone_last_price_czk": 6025800,
-  "gone_last_total_czk": 6025800
+  "gone_last_total_czk": 6025800,
+  "resurrected_at": "2026-12-08T11:01:52Z"
+ },
+ "1539465292": {
+  "id": "1539465292",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 10500000,
+    "total_czk": 10500000
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/1539465292",
+  "source": "sreality",
+  "title": "Prodej bytu 3+kk 71 m²",
+  "transaction_type": "prodej",
+  "disposition": "3+kk",
+  "floor_area_sqm": 71.0,
+  "street": "náměstí Dr. Václava Holého",
+  "locality": "náměstí Dr. Václava Holého, Libeň, Praha",
+  "city_part": "Libeň",
+  "lat": 50.106846165270426,
+  "lon": 14.475188342998218,
+  "dist_km": 1.34,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 10500000,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 10500000,
+  "price_czk_per_sqm": 147887,
+  "price_old_czk": null,
+  "deal_pct": -8,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 2,
+  "building_condition_name": "Dobrý",
+  "is_new_building": false,
+  "building_type": 2,
+  "building_type_name": "Cihlová",
+  "energy_rating": null,
+  "furnished": null,
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": null,
+  "tenant_not_pay_commission": null,
+  "no_commission": null,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 5,
+  "floors_total": null,
+  "elevator": true,
+  "ownership": 2,
+  "ownership_name": "Družstevní",
+  "views": 2,
+  "edited": "2026-12-08",
+  "since": "2026-12-07"
  },
  "1544773708": {
   "id": "1544773708",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2238,7 +2536,7 @@
  "1556308044": {
   "id": "1556308044",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2312,7 +2610,7 @@
  "1571971148": {
   "id": "1571971148",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2386,7 +2684,7 @@
  "1579049036": {
   "id": "1579049036",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2419,7 +2717,7 @@
   "total_czk": 12200000,
   "price_czk_per_sqm": 182090,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -2460,7 +2758,7 @@
  "1581015116": {
   "id": "1581015116",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2471,7 +2769,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/1581015116",
   "source": "sreality",
-  "title": "Pronájem bytu 3+kk 83 m²",
+  "title": "В аренду квартира 3-комн. студия 83 m²",
   "transaction_type": "pronajem",
   "disposition": "3+kk",
   "floor_area_sqm": 83.0,
@@ -2527,14 +2825,14 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 750,
+  "views": 882,
   "edited": "2026-12-03",
   "since": "2026-12-03"
  },
  "1587372108": {
   "id": "1587372108",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2572,7 +2870,7 @@
   "total_czk": 7450000,
   "price_czk_per_sqm": 186250,
   "price_old_czk": null,
-  "deal_pct": 11,
+  "deal_pct": 10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -2613,7 +2911,7 @@
  "1635999820": {
   "id": "1635999820",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2680,14 +2978,14 @@
   "elevator": null,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 583,
+  "views": 730,
   "edited": "2026-12-07",
   "since": "2026-12-04"
  },
  "16605260": {
   "id": "16605260",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2698,7 +2996,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/16605260",
   "source": "sreality",
-  "title": "To rent apartment 1+kt 42 m²",
+  "title": "Pronájem bytu 1+kk 42 m²",
   "transaction_type": "pronajem",
   "disposition": "1+kk",
   "floor_area_sqm": 42.0,
@@ -2761,7 +3059,7 @@
  "1674731596": {
   "id": "1674731596",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2794,7 +3092,7 @@
   "total_czk": 6242000,
   "price_czk_per_sqm": 135696,
   "price_old_czk": null,
-  "deal_pct": -4,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -2832,10 +3130,84 @@
   "edited": "2026-12-07",
   "since": "2026-12-07"
  },
+ "1687248972": {
+  "id": "1687248972",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 25000,
+    "total_czk": 26500
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/1687248972",
+  "source": "sreality",
+  "title": "Pronájem bytu 2+1 80 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+1",
+  "floor_area_sqm": 80.0,
+  "street": "náměstí Jiřího z Lobkovic",
+  "locality": "náměstí Jiřího z Lobkovic, Vinohrady, Praha",
+  "city_part": "Vinohrady",
+  "lat": 50.077132323017494,
+  "lon": 14.467043408516524,
+  "dist_km": 2.98,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "fringe",
+  "price_czk": 25000,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 26500,
+  "price_czk_per_sqm": 331,
+  "price_old_czk": null,
+  "deal_pct": null,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 1,
+  "building_condition_name": "Velmi dobrý",
+  "is_new_building": false,
+  "building_type": 2,
+  "building_type_name": "Cihlová",
+  "energy_rating": "D",
+  "furnished": "castecne",
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": 25000,
+  "tenant_not_pay_commission": false,
+  "no_commission": false,
+  "cellar": true,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 1,
+  "floors_total": null,
+  "elevator": null,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "1688297548": {
   "id": "1688297548",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2902,14 +3274,14 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 0,
+  "views": 243,
   "edited": "2026-12-07",
   "since": "2026-12-07"
  },
  "1690198092": {
   "id": "1690198092",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2942,7 +3314,7 @@
   "total_czk": 16900,
   "price_czk_per_sqm": 650,
   "price_old_czk": null,
-  "deal_pct": -12,
+  "deal_pct": -11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -2983,7 +3355,7 @@
  "1696424012": {
   "id": "1696424012",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3057,7 +3429,7 @@
  "1697472588": {
   "id": "1697472588",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3131,7 +3503,7 @@
  "1734238284": {
   "id": "1734238284",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3205,7 +3577,7 @@
  "1737252940": {
   "id": "1737252940",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3286,10 +3658,84 @@
    "listed_since": "2026-11-29T13:22:35Z"
   }
  },
+ "1754357836": {
+  "id": "1754357836",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 25000,
+    "total_czk": 30500
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1754357836",
+  "source": "sreality",
+  "title": "В аренду квартира 2-комн. студия 45 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+kk",
+  "floor_area_sqm": 45.0,
+  "street": "Nademlejnská",
+  "locality": "Nademlejnská, Hloubětín, Praha",
+  "city_part": "Hloubětín",
+  "lat": 50.101567934965686,
+  "lon": 14.52769184634357,
+  "dist_km": 2.7,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 25000,
+  "fees_czk": 4000,
+  "fees_missing": false,
+  "fees_source": "field",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 30500,
+  "price_czk_per_sqm": 678,
+  "price_old_czk": null,
+  "deal_pct": 6,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 6,
+  "building_condition_name": "Novostavba",
+  "is_new_building": true,
+  "building_type": 7,
+  "building_type_name": "Smíšená",
+  "energy_rating": null,
+  "furnished": null,
+  "house_class": "novostavba",
+  "house_class_source": "stav",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": false,
+  "no_commission": true,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": true,
+  "parking_state": "unpriced",
+  "parking_price_czk": null,
+  "parking_lots": true,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 5,
+  "floors_total": null,
+  "elevator": null,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "1757306956": {
   "id": "1757306956",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3363,7 +3809,7 @@
  "17588300": {
   "id": "17588300",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3511,7 +3957,7 @@
  "1806917708": {
   "id": "1806917708",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3585,7 +4031,7 @@
  "1845751884": {
   "id": "1845751884",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3659,7 +4105,7 @@
  "185753676": {
   "id": "185753676",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3734,7 +4180,7 @@
  "1878089804": {
   "id": "1878089804",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3808,7 +4254,7 @@
  "188506188": {
   "id": "188506188",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3882,7 +4328,7 @@
  "1906466892": {
   "id": "1906466892",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3893,7 +4339,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/1906466892",
   "source": "sreality",
-  "title": "Pronájem bytu 2+1 53 m²",
+  "title": "В аренду квартира 2+1 53 m²",
   "transaction_type": "pronajem",
   "disposition": "2+1",
   "floor_area_sqm": 53.0,
@@ -3956,7 +4402,7 @@
  "193159244": {
   "id": "193159244",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3989,7 +4435,7 @@
   "total_czk": 33149,
   "price_czk_per_sqm": 474,
   "price_old_czk": null,
-  "deal_pct": -16,
+  "deal_pct": -17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -4026,6 +4472,80 @@
   "views": 200,
   "edited": "2026-12-05",
   "since": "2026-12-05"
+ },
+ "1954635852": {
+  "id": "1954635852",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 18500,
+    "total_czk": 20000
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/1954635852",
+  "source": "sreality",
+  "title": "Pronájem bytu 1+kk 38 m²",
+  "transaction_type": "pronajem",
+  "disposition": "1+kk",
+  "floor_area_sqm": 38.0,
+  "street": "Ke Kapslovně",
+  "locality": "Ke Kapslovně, Žižkov, Praha",
+  "city_part": "Žižkov",
+  "lat": 50.086009,
+  "lon": 14.469324,
+  "dist_km": 2.1,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 18500,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 20000,
+  "price_czk_per_sqm": 526,
+  "price_old_czk": null,
+  "deal_pct": -28,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 2,
+  "building_condition_name": "Dobrý",
+  "is_new_building": false,
+  "building_type": 7,
+  "building_type_name": "Smíšená",
+  "energy_rating": "C",
+  "furnished": "ano",
+  "house_class": "starsi",
+  "house_class_source": "kolaudace",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": false,
+  "no_commission": true,
+  "cellar": true,
+  "cellar_area_sqm": 6,
+  "garage": false,
+  "garage_count": null,
+  "parking": true,
+  "parking_state": "priced",
+  "parking_price_czk": 15000,
+  "parking_lots": true,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": true,
+  "terrace_area_sqm": 19,
+  "floor_number": 10,
+  "floors_total": 15,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 215,
+  "edited": "2026-12-07",
+  "since": "2026-12-07"
  },
  "1969053772": {
   "id": "1969053772",
@@ -4104,7 +4624,7 @@
  "1973182540": {
   "id": "1973182540",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4137,7 +4657,7 @@
   "total_czk": 8139000,
   "price_czk_per_sqm": 232543,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -4178,7 +4698,7 @@
  "1975672908": {
   "id": "1975672908",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4252,7 +4772,7 @@
  "1981702220": {
   "id": "1981702220",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4268,7 +4788,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/1981702220",
   "source": "sreality",
-  "title": "Pronájem bytu 2+1 75 m²",
+  "title": "В аренду квартира 2+1 75 m²",
   "transaction_type": "pronajem",
   "disposition": "2+1",
   "floor_area_sqm": 75.0,
@@ -4378,7 +4898,7 @@
  "1986093132": {
   "id": "1986093132",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4452,7 +4972,7 @@
  "1986879564": {
   "id": "1986879564",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4536,7 +5056,7 @@
  "2020827212": {
   "id": "2020827212",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4569,7 +5089,7 @@
   "total_czk": 8200000,
   "price_czk_per_sqm": 170833,
   "price_old_czk": null,
-  "deal_pct": 2,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 8,
@@ -4610,8 +5130,8 @@
  "2027708492": {
   "id": "2027708492",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-06T22:56:25Z",
-  "gone_at": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
   "price_history": [
    {
     "at": "2026-12-03",
@@ -4628,9 +5148,9 @@
   "street": "Novovysočanská",
   "locality": "Novovysočanská, Vysočany, Praha",
   "city_part": "Vysočany",
-  "lat": 50.1099395559229,
-  "lon": 14.4998400839415,
-  "dist_km": 1.36,
+  "lat": 50.1006219968657,
+  "lon": 14.4894817036819,
+  "dist_km": 0.13,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -4643,7 +5163,7 @@
   "total_czk": 7781400,
   "price_czk_per_sqm": 338322,
   "price_old_czk": null,
-  "deal_pct": 100,
+  "deal_pct": 101,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -4677,16 +5197,17 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 331,
-  "edited": "2026-12-04",
+  "views": 790,
+  "edited": "2026-12-07",
   "since": "2026-12-03",
   "gone_last_price_czk": 7781400,
-  "gone_last_total_czk": 7781400
+  "gone_last_total_czk": 7781400,
+  "resurrected_at": "2026-12-08T11:01:52Z"
  },
  "2038653004": {
   "id": "2038653004",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4760,7 +5281,7 @@
  "2049859660": {
   "id": "2049859660",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4771,7 +5292,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2B1/x/2049859660",
   "source": "sreality",
-  "title": "Pronájem bytu 3+1 65 m²",
+  "title": "В аренду квартира 3+1 65 m²",
   "transaction_type": "pronajem",
   "disposition": "3+1",
   "floor_area_sqm": 65.0,
@@ -4834,7 +5355,7 @@
  "2079547468": {
   "id": "2079547468",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4908,7 +5429,7 @@
  "2103205964": {
   "id": "2103205964",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4941,7 +5462,7 @@
   "total_czk": 6750000,
   "price_czk_per_sqm": 150000,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -4982,7 +5503,7 @@
  "2106810444": {
   "id": "2106810444",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5056,7 +5577,7 @@
  "2124636236": {
   "id": "2124636236",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5089,7 +5610,7 @@
   "total_czk": 18490000,
   "price_czk_per_sqm": 155378,
   "price_old_czk": null,
-  "deal_pct": -19,
+  "deal_pct": -18,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -5130,7 +5651,7 @@
  "2136105036": {
   "id": "2136105036",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5201,10 +5722,84 @@
   "edited": "2026-12-06",
   "since": "2026-12-06"
  },
+ "2161205324": {
+  "id": "2161205324",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 6656100,
+    "total_czk": 6656100
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2161205324",
+  "source": "sreality",
+  "title": "Prodej bytu 2+kk 20 m²",
+  "transaction_type": "prodej",
+  "disposition": "2+kk",
+  "floor_area_sqm": 20.0,
+  "street": "Novovysočanská",
+  "locality": "Novovysočanská, Vysočany, Praha",
+  "city_part": "Vysočany",
+  "lat": 50.1006219968657,
+  "lon": 14.4894817036819,
+  "dist_km": 0.13,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 6656100,
+  "fees_czk": 2500,
+  "fees_missing": false,
+  "fees_source": "text",
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 6656100,
+  "price_czk_per_sqm": 332805,
+  "price_old_czk": null,
+  "deal_pct": 97,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 9,
+  "building_condition_name": "Po rekonstrukci",
+  "is_new_building": false,
+  "building_type": 2,
+  "building_type_name": "Cihlová",
+  "energy_rating": null,
+  "furnished": "ano",
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": null,
+  "tenant_not_pay_commission": null,
+  "no_commission": null,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 2,
+  "floors_total": 5,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-07",
+  "since": "2026-12-07"
+ },
  "2163040332": {
   "id": "2163040332",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5278,7 +5873,7 @@
  "218980428": {
   "id": "218980428",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5311,7 +5906,7 @@
   "total_czk": 26100,
   "price_czk_per_sqm": 466,
   "price_old_czk": null,
-  "deal_pct": -27,
+  "deal_pct": -28,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -5352,7 +5947,7 @@
  "2191614028": {
   "id": "2191614028",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5426,7 +6021,7 @@
  "2197577804": {
   "id": "2197577804",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5500,7 +6095,7 @@
  "2208522316": {
   "id": "2208522316",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5574,7 +6169,7 @@
  "2228445260": {
   "id": "2228445260",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5648,7 +6243,7 @@
  "2239586380": {
   "id": "2239586380",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5681,7 +6276,7 @@
   "total_czk": 15750000,
   "price_czk_per_sqm": 218750,
   "price_old_czk": null,
-  "deal_pct": 11,
+  "deal_pct": 10,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -5722,7 +6317,7 @@
  "2247909452": {
   "id": "2247909452",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5796,7 +6391,7 @@
  "2248368204": {
   "id": "2248368204",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5870,7 +6465,7 @@
  "2270322764": {
   "id": "2270322764",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5954,7 +6549,7 @@
  "2271109196": {
   "id": "2271109196",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6028,7 +6623,7 @@
  "2288083020": {
   "id": "2288083020",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6102,7 +6697,7 @@
  "2305581132": {
   "id": "2305581132",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6113,7 +6708,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2305581132",
   "source": "sreality",
-  "title": "На продажу квартира 2-комн. студия 53 m²",
+  "title": "Prodej bytu 2+kk 53 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 53.0,
@@ -6135,7 +6730,7 @@
   "total_czk": 8990000,
   "price_czk_per_sqm": 169623,
   "price_old_czk": null,
-  "deal_pct": 2,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -6173,10 +6768,78 @@
   "edited": "2026-12-03",
   "since": "2026-12-03"
  },
+ "23093324": {
+  "id": "23093324",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [],
+  "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/x/23093324",
+  "source": "sreality",
+  "title": "Prodej bytu 3+1 70 m²",
+  "transaction_type": "prodej",
+  "disposition": "3+1",
+  "floor_area_sqm": 70.0,
+  "street": "Husníkova",
+  "locality": "Husníkova, Stodůlky, Praha",
+  "city_part": "Stodůlky",
+  "lat": 50.047579191660084,
+  "lon": 14.341559377293747,
+  "dist_km": 2.02,
+  "pod_harfou": false,
+  "area": "jinonice",
+  "scope": "core",
+  "price_czk": null,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": null,
+  "price_czk_per_sqm": null,
+  "price_old_czk": null,
+  "deal_pct": null,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 8,
+  "building_condition_name": "Před rekonstrukcí",
+  "is_new_building": false,
+  "building_type": 5,
+  "building_type_name": "Panelová",
+  "energy_rating": "C",
+  "furnished": null,
+  "house_class": "panel",
+  "house_class_source": "typ",
+  "commission_czk": null,
+  "tenant_not_pay_commission": null,
+  "no_commission": null,
+  "cellar": true,
+  "cellar_area_sqm": 3,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": true,
+  "loggia_area_sqm": 7,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 4,
+  "floors_total": null,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "2310889548": {
   "id": "2310889548",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6219,7 +6882,7 @@
   "total_czk": 19250000,
   "price_czk_per_sqm": 179907,
   "price_old_czk": null,
-  "deal_pct": -6,
+  "deal_pct": -5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -6260,7 +6923,7 @@
  "2313052236": {
   "id": "2313052236",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6334,7 +6997,7 @@
  "231956556": {
   "id": "231956556",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6406,10 +7069,84 @@
   "edited": "2026-12-04",
   "since": "2026-12-04"
  },
+ "2339397708": {
+  "id": "2339397708",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 6072000,
+    "total_czk": 6072000
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2339397708",
+  "source": "sreality",
+  "title": "Prodej bytu 2+kk 18 m²",
+  "transaction_type": "prodej",
+  "disposition": "2+kk",
+  "floor_area_sqm": 18.0,
+  "street": "Novovysočanská",
+  "locality": "Novovysočanská, Vysočany, Praha",
+  "city_part": "Vysočany",
+  "lat": 50.1006219968657,
+  "lon": 14.4894817036819,
+  "dist_km": 0.13,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 6072000,
+  "fees_czk": 2500,
+  "fees_missing": false,
+  "fees_source": "text",
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 6072000,
+  "price_czk_per_sqm": 337333,
+  "price_old_czk": null,
+  "deal_pct": 100,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 9,
+  "building_condition_name": "Po rekonstrukci",
+  "is_new_building": false,
+  "building_type": 2,
+  "building_type_name": "Cihlová",
+  "energy_rating": null,
+  "furnished": "ano",
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": null,
+  "tenant_not_pay_commission": null,
+  "no_commission": null,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 2,
+  "floors_total": 5,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "2341232716": {
   "id": "2341232716",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6442,7 +7179,7 @@
   "total_czk": 26500,
   "price_czk_per_sqm": 616,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -6480,10 +7217,84 @@
   "edited": "2026-12-03",
   "since": "2026-12-03"
  },
+ "2360434764": {
+  "id": "2360434764",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 30000,
+    "total_czk": 35000
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/2360434764",
+  "source": "sreality",
+  "title": "Pronájem bytu 2+kk 61 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+kk",
+  "floor_area_sqm": 61.0,
+  "street": "Korybutova",
+  "locality": "Korybutova, Karlín, Praha",
+  "city_part": "Karlín",
+  "lat": 50.0921987111026,
+  "lon": 14.4589757515673,
+  "dist_km": 2.36,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 30000,
+  "fees_czk": 3500,
+  "fees_missing": false,
+  "fees_source": "text",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 35000,
+  "price_czk_per_sqm": 574,
+  "price_old_czk": null,
+  "deal_pct": 3,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 1,
+  "building_condition_name": "Velmi dobrý",
+  "is_new_building": false,
+  "building_type": 6,
+  "building_type_name": "Skeletová",
+  "energy_rating": "G",
+  "furnished": "ne",
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": 36300,
+  "tenant_not_pay_commission": false,
+  "no_commission": false,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": true,
+  "terrace_area_sqm": 59,
+  "floor_number": 3,
+  "floors_total": 6,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 235,
+  "edited": "2026-12-07",
+  "since": "2026-12-07"
+ },
  "236871756": {
   "id": "236871756",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6516,7 +7327,7 @@
   "total_czk": 10750000,
   "price_czk_per_sqm": 188596,
   "price_old_czk": null,
-  "deal_pct": -4,
+  "deal_pct": -5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -6631,7 +7442,7 @@
  "2406637644": {
   "id": "2406637644",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6705,7 +7516,7 @@
  "2423689292": {
   "id": "2423689292",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6750,7 +7561,7 @@
  "2424463436": {
   "id": "2424463436",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6783,7 +7594,7 @@
   "total_czk": 6072000,
   "price_czk_per_sqm": 319579,
   "price_old_czk": null,
-  "deal_pct": 62,
+  "deal_pct": 61,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -6824,7 +7635,7 @@
  "2438881356": {
   "id": "2438881356",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6898,7 +7709,7 @@
  "2466144332": {
   "id": "2466144332",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6931,7 +7742,7 @@
   "total_czk": 32500,
   "price_czk_per_sqm": 542,
   "price_old_czk": null,
-  "deal_pct": 23,
+  "deal_pct": 20,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -6972,7 +7783,7 @@
  "2478989388": {
   "id": "2478989388",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7005,7 +7816,7 @@
   "total_czk": 41500,
   "price_czk_per_sqm": 692,
   "price_old_czk": null,
-  "deal_pct": 8,
+  "deal_pct": 7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -7046,7 +7857,7 @@
  "2489475148": {
   "id": "2489475148",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7120,7 +7931,7 @@
  "2497081420": {
   "id": "2497081420",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7194,7 +8005,7 @@
  "2505924684": {
   "id": "2505924684",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7342,7 +8153,7 @@
  "2531483724": {
   "id": "2531483724",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7375,7 +8186,7 @@
   "total_czk": 38649,
   "price_czk_per_sqm": 595,
   "price_old_czk": null,
-  "deal_pct": 3,
+  "deal_pct": 2,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -7416,7 +8227,7 @@
  "2549899340": {
   "id": "2549899340",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7427,7 +8238,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/2549899340",
   "source": "sreality",
-  "title": "For sale apartment 3+kt 56 m²",
+  "title": "Prodej bytu 3+kk 56 m²",
   "transaction_type": "prodej",
   "disposition": "3+kk",
   "floor_area_sqm": 56.0,
@@ -7490,7 +8301,7 @@
  "2558287948": {
   "id": "2558287948",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7523,7 +8334,7 @@
   "total_czk": 25500000,
   "price_czk_per_sqm": 155488,
   "price_old_czk": null,
-  "deal_pct": 3,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -7564,7 +8375,7 @@
  "2559336524": {
   "id": "2559336524",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7638,7 +8449,7 @@
  "2563858508": {
   "id": "2563858508",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7712,8 +8523,8 @@
  "2564579404": {
   "id": "2564579404",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-06T22:56:25Z",
-  "gone_at": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
   "price_history": [
    {
     "at": "2026-12-03",
@@ -7730,9 +8541,9 @@
   "street": "Novovysočanská",
   "locality": "Novovysočanská, Vysočany, Praha",
   "city_part": "Vysočany",
-  "lat": 50.1099395559229,
-  "lon": 14.4998400839415,
-  "dist_km": 1.36,
+  "lat": 50.1006219968657,
+  "lon": 14.4894817036819,
+  "dist_km": 0.13,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -7779,16 +8590,17 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 358,
-  "edited": "2026-12-04",
+  "views": 813,
+  "edited": "2026-12-07",
   "since": "2026-12-03",
   "gone_last_price_czk": 6128100,
-  "gone_last_total_czk": 6128100
+  "gone_last_total_czk": 6128100,
+  "resurrected_at": "2026-12-08T11:01:52Z"
  },
  "2568904780": {
   "id": "2568904780",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7862,7 +8674,7 @@
  "262365260": {
   "id": "262365260",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7946,7 +8758,7 @@
  "2627493964": {
   "id": "2627493964",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8020,7 +8832,7 @@
  "264331340": {
   "id": "264331340",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8053,7 +8865,7 @@
   "total_czk": 7450000,
   "price_czk_per_sqm": 143269,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -8094,7 +8906,7 @@
  "2647810124": {
   "id": "2647810124",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8168,7 +8980,7 @@
  "2653773900": {
   "id": "2653773900",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8201,7 +9013,7 @@
   "total_czk": 26500,
   "price_czk_per_sqm": 500,
   "price_old_czk": null,
-  "deal_pct": -11,
+  "deal_pct": -13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -8242,7 +9054,7 @@
  "2673762380": {
   "id": "2673762380",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8275,7 +9087,7 @@
   "total_czk": 6700000,
   "price_czk_per_sqm": 148889,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -8316,7 +9128,7 @@
  "2679332940": {
   "id": "2679332940",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8349,7 +9161,7 @@
   "total_czk": 45900,
   "price_czk_per_sqm": 353,
   "price_old_czk": null,
-  "deal_pct": -17,
+  "deal_pct": -34,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -8390,7 +9202,7 @@
  "2713804876": {
   "id": "2713804876",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8464,7 +9276,7 @@
  "2718130252": {
   "id": "2718130252",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8548,7 +9360,7 @@
  "2727239756": {
   "id": "2727239756",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8622,7 +9434,7 @@
  "2730582092": {
   "id": "2730582092",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8696,7 +9508,7 @@
  "2734841932": {
   "id": "2734841932",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8770,7 +9582,7 @@
  "2737004620": {
   "id": "2737004620",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8786,7 +9598,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2737004620",
   "source": "sreality",
-  "title": "На продажу квартира 2-комн. студия 61 m²",
+  "title": "Prodej bytu 2+kk 61 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 53.0,
@@ -8849,7 +9661,7 @@
  "27484236": {
   "id": "27484236",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8923,7 +9735,7 @@
  "2758565964": {
   "id": "2758565964",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9007,7 +9819,7 @@
  "2782683212": {
   "id": "2782683212",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9040,7 +9852,7 @@
   "total_czk": 11990000,
   "price_czk_per_sqm": 157763,
   "price_old_czk": null,
-  "deal_pct": -12,
+  "deal_pct": -11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -9081,7 +9893,7 @@
  "2794283084": {
   "id": "2794283084",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9114,7 +9926,7 @@
   "total_czk": 12890000,
   "price_czk_per_sqm": 159136,
   "price_old_czk": null,
-  "deal_pct": -2,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -9155,7 +9967,7 @@
  "2808176716": {
   "id": "2808176716",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9229,7 +10041,7 @@
  "2810077260": {
   "id": "2810077260",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9303,7 +10115,7 @@
  "2810404940": {
   "id": "2810404940",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9377,7 +10189,7 @@
  "2825674828": {
   "id": "2825674828",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9458,10 +10270,84 @@
    "listed_since": "2026-12-02T14:02:20Z"
   }
  },
+ "2860605516": {
+  "id": "2860605516",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 23000,
+    "total_czk": 25300
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/2860605516",
+  "source": "sreality",
+  "title": "Pronájem bytu 2+kk 71 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+kk",
+  "floor_area_sqm": 71.0,
+  "street": "Jeseniova",
+  "locality": "Jeseniova, Žižkov, Praha",
+  "city_part": "Žižkov",
+  "lat": 50.088076,
+  "lon": 14.466647,
+  "dist_km": 2.09,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 23000,
+  "fees_czk": 800,
+  "fees_missing": false,
+  "fees_source": "note",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 25300,
+  "price_czk_per_sqm": 356,
+  "price_old_czk": null,
+  "deal_pct": -36,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 9,
+  "building_condition_name": "Po rekonstrukci",
+  "is_new_building": false,
+  "building_type": 2,
+  "building_type_name": "Cihlová",
+  "energy_rating": "D",
+  "furnished": "castecne",
+  "house_class": "starsi",
+  "house_class_source": "typ",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": null,
+  "no_commission": true,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": -1,
+  "floors_total": 4,
+  "elevator": false,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "2861326412": {
   "id": "2861326412",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9540,7 +10426,7 @@
  "2864930892": {
   "id": "2864930892",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9573,7 +10459,7 @@
   "total_czk": 7190000,
   "price_czk_per_sqm": 167209,
   "price_old_czk": null,
-  "deal_pct": 0,
+  "deal_pct": -1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -9624,7 +10510,7 @@
  "2895274060": {
   "id": "2895274060",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9698,7 +10584,7 @@
  "2917359692": {
   "id": "2917359692",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9782,7 +10668,7 @@
  "2926731340": {
   "id": "2926731340",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9815,7 +10701,7 @@
   "total_czk": 29000,
   "price_czk_per_sqm": 446,
   "price_old_czk": null,
-  "deal_pct": -21,
+  "deal_pct": -22,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -9856,7 +10742,7 @@
  "2935775308": {
   "id": "2935775308",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9867,7 +10753,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/2935775308",
   "source": "sreality",
-  "title": "Pronájem bytu 2+kk 44 m²",
+  "title": "В аренду квартира 2-комн. студия 44 m²",
   "transaction_type": "pronajem",
   "disposition": "2+kk",
   "floor_area_sqm": 44.0,
@@ -9940,7 +10826,7 @@
  "2939314252": {
   "id": "2939314252",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9951,7 +10837,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/x/2939314252",
   "source": "sreality",
-  "title": "For sale apartment 2+1 50 m²",
+  "title": "Prodej bytu 2+1 50 m²",
   "transaction_type": "prodej",
   "disposition": "2+1",
   "floor_area_sqm": 50.0,
@@ -9973,7 +10859,7 @@
   "total_czk": 8900000,
   "price_czk_per_sqm": 178000,
   "price_old_czk": null,
-  "deal_pct": 26,
+  "deal_pct": 23,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -10014,7 +10900,7 @@
  "2944557132": {
   "id": "2944557132",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10047,7 +10933,7 @@
   "total_czk": 8490000,
   "price_czk_per_sqm": 184565,
   "price_old_czk": null,
-  "deal_pct": 10,
+  "deal_pct": 9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -10088,7 +10974,7 @@
  "2945343564": {
   "id": "2945343564",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10243,8 +11129,8 @@
  "2995740748": {
   "id": "2995740748",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-06T22:56:25Z",
-  "gone_at": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
   "price_history": [
    {
     "at": "2026-12-01",
@@ -10310,16 +11196,17 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 806,
-  "edited": "2026-12-04",
+  "views": 1077,
+  "edited": "2026-12-07",
   "since": "2026-12-01",
   "gone_last_price_czk": 25000,
-  "gone_last_total_czk": 31800
+  "gone_last_total_czk": 31800,
+  "resurrected_at": "2026-12-08T11:01:52Z"
  },
  "2996658252": {
   "id": "2996658252",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10393,7 +11280,7 @@
  "3004260428": {
   "id": "3004260428",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10404,7 +11291,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/3004260428",
   "source": "sreality",
-  "title": "На продажу квартира 2-комн. студия 57 m²",
+  "title": "For sale apartment 2+kt 57 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 57.0,
@@ -10467,7 +11354,7 @@
  "3030147148": {
   "id": "3030147148",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10541,7 +11428,7 @@
  "3077464140": {
   "id": "3077464140",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10574,7 +11461,7 @@
   "total_czk": 6999900,
   "price_czk_per_sqm": 129628,
   "price_old_czk": null,
-  "deal_pct": -1,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -10699,7 +11586,7 @@
  "3113115724": {
   "id": "3113115724",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10732,7 +11619,7 @@
   "total_czk": 31200,
   "price_czk_per_sqm": 547,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -10773,7 +11660,7 @@
  "3147980876": {
   "id": "3147980876",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10847,7 +11734,7 @@
  "3148767308": {
   "id": "3148767308",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -10858,7 +11745,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/3148767308",
   "source": "sreality",
-  "title": "Pronájem bytu 1+kk 25 m²",
+  "title": "В аренду квартира 1-комн. студия 25 m²",
   "transaction_type": "pronajem",
   "disposition": "1+kk",
   "floor_area_sqm": 25.0,
@@ -10921,7 +11808,7 @@
  "3163775052": {
   "id": "3163775052",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11084,7 +11971,7 @@
  "3202179148": {
   "id": "3202179148",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11117,7 +12004,7 @@
   "total_czk": 34500,
   "price_czk_per_sqm": 651,
   "price_old_czk": null,
-  "deal_pct": 17,
+  "deal_pct": 16,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -11158,7 +12045,7 @@
  "3206438988": {
   "id": "3206438988",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11191,7 +12078,7 @@
   "total_czk": 36490,
   "price_czk_per_sqm": 652,
   "price_old_czk": null,
-  "deal_pct": 16,
+  "deal_pct": 14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -11308,7 +12195,7 @@
  "3235078220": {
   "id": "3235078220",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11341,7 +12228,7 @@
   "total_czk": 7490000,
   "price_czk_per_sqm": 141321,
   "price_old_czk": null,
-  "deal_pct": -6,
+  "deal_pct": -1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -11379,11 +12266,85 @@
   "edited": "2026-12-04",
   "since": "2026-12-04"
  },
+ "3244318796": {
+  "id": "3244318796",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 27500,
+    "total_czk": 35000
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/3244318796",
+  "source": "sreality",
+  "title": "Pronájem bytu 3+kk 76 m²",
+  "transaction_type": "pronajem",
+  "disposition": "3+kk",
+  "floor_area_sqm": 76.0,
+  "street": "Běhounkova",
+  "locality": "Běhounkova, Stodůlky, Praha",
+  "city_part": "Stodůlky",
+  "lat": 50.0538379983879,
+  "lon": 14.3408993087379,
+  "dist_km": 1.93,
+  "pod_harfou": false,
+  "area": "jinonice",
+  "scope": "core",
+  "price_czk": 27500,
+  "fees_czk": 6000,
+  "fees_missing": false,
+  "fees_source": "text",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 35000,
+  "price_czk_per_sqm": 461,
+  "price_old_czk": null,
+  "deal_pct": 2,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 9,
+  "building_condition_name": "Po rekonstrukci",
+  "is_new_building": false,
+  "building_type": 5,
+  "building_type_name": "Panelová",
+  "energy_rating": "C",
+  "furnished": "castecne",
+  "house_class": "panel",
+  "house_class_source": "kolaudace",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": false,
+  "no_commission": true,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": true,
+  "loggia_area_sqm": 6,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 2,
+  "floors_total": 8,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "3306053708": {
   "id": "3306053708",
   "first_seen": "2026-12-01T16:00:46Z",
   "last_seen": "2026-12-07T08:00:13Z",
-  "gone_at": null,
+  "gone_at": "2026-12-08T11:01:52Z",
   "price_history": [
    {
     "at": "2026-12-01",
@@ -11451,7 +12412,9 @@
   "ownership_name": "Osobní",
   "views": 0,
   "edited": "2026-12-01",
-  "since": "2026-12-01"
+  "since": "2026-12-01",
+  "gone_last_price_czk": 5999000,
+  "gone_last_total_czk": 5999000
  },
  "3315036236": {
   "id": "3315036236",
@@ -11501,7 +12464,7 @@
  "3316539468": {
   "id": "3316539468",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11575,7 +12538,7 @@
  "3318833228": {
   "id": "3318833228",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11649,7 +12612,7 @@
  "3332862028": {
   "id": "3332862028",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11660,7 +12623,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/3332862028",
   "source": "sreality",
-  "title": "Pronájem bytu 2+kk 47 m²",
+  "title": "В аренду квартира 2-комн. студия 47 m²",
   "transaction_type": "pronajem",
   "disposition": "2+kk",
   "floor_area_sqm": 47.0,
@@ -11723,7 +12686,7 @@
  "3341275212": {
   "id": "3341275212",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11734,7 +12697,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/4%2B1/x/3341275212",
   "source": "sreality",
-  "title": "For sale apartment 4+1 122 m²",
+  "title": "Prodej bytu 4+1 122 m²",
   "transaction_type": "prodej",
   "disposition": "4+1",
   "floor_area_sqm": 84.16,
@@ -11797,7 +12760,7 @@
  "3352191052": {
   "id": "3352191052",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11808,7 +12771,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/x/3352191052",
   "source": "sreality",
-  "title": "Prodej bytu 2+1 51 m²",
+  "title": "На продажу квартира 2+1 51 m²",
   "transaction_type": "prodej",
   "disposition": "2+1",
   "floor_area_sqm": 51.0,
@@ -11840,7 +12803,7 @@
   "total_czk": 7798000,
   "price_czk_per_sqm": 152902,
   "price_old_czk": null,
-  "deal_pct": 8,
+  "deal_pct": 6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -11881,7 +12844,7 @@
  "3352518732": {
   "id": "3352518732",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11914,7 +12877,7 @@
   "total_czk": 7290000,
   "price_czk_per_sqm": 145800,
   "price_old_czk": null,
-  "deal_pct": 3,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -11955,7 +12918,7 @@
  "3377619020": {
   "id": "3377619020",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11988,7 +12951,7 @@
   "total_czk": 9490000,
   "price_czk_per_sqm": 155574,
   "price_old_czk": null,
-  "deal_pct": -7,
+  "deal_pct": -8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -12039,7 +13002,7 @@
  "3395444812": {
   "id": "3395444812",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12113,7 +13076,7 @@
  "3407765580": {
   "id": "3407765580",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12187,7 +13150,7 @@
  "3410190412": {
   "id": "3410190412",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12261,7 +13224,7 @@
  "3417464908": {
   "id": "3417464908",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12294,7 +13257,7 @@
   "total_czk": 7025700,
   "price_czk_per_sqm": 334557,
   "price_old_czk": null,
-  "deal_pct": 100,
+  "deal_pct": 98,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -12335,7 +13298,7 @@
  "3424411724": {
   "id": "3424411724",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12409,7 +13372,7 @@
  "3468845132": {
   "id": "3468845132",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12483,7 +13446,7 @@
  "3471925324": {
   "id": "3471925324",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12557,7 +13520,7 @@
  "3498860620": {
   "id": "3498860620",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12631,7 +13594,7 @@
  "3508691020": {
   "id": "3508691020",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12664,7 +13627,7 @@
   "total_czk": 7150000,
   "price_czk_per_sqm": 174390,
   "price_old_czk": null,
-  "deal_pct": 5,
+  "deal_pct": 6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -12715,7 +13678,7 @@
  "3526582348": {
   "id": "3526582348",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12789,7 +13752,7 @@
  "3536740428": {
   "id": "3536740428",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12863,7 +13826,7 @@
  "3567018060": {
   "id": "3567018060",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -12896,7 +13859,7 @@
   "total_czk": 12990000,
   "price_czk_per_sqm": 206190,
   "price_old_czk": null,
-  "deal_pct": 8,
+  "deal_pct": 9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -12937,7 +13900,7 @@
  "3569246284": {
   "id": "3569246284",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13011,7 +13974,7 @@
  "3569508428": {
   "id": "3569508428",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13095,7 +14058,7 @@
  "3589169228": {
   "id": "3589169228",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13128,7 +14091,7 @@
   "total_czk": 24800,
   "price_czk_per_sqm": 539,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -13169,7 +14132,7 @@
  "3601858636": {
   "id": "3601858636",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13214,7 +14177,7 @@
  "360865868": {
   "id": "360865868",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13288,7 +14251,7 @@
  "3617480780": {
   "id": "3617480780",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13321,7 +14284,7 @@
   "total_czk": 36200,
   "price_czk_per_sqm": 658,
   "price_old_czk": null,
-  "deal_pct": 3,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -13362,7 +14325,7 @@
  "3621544012": {
   "id": "3621544012",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13436,7 +14399,7 @@
  "3623772236": {
   "id": "3623772236",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13510,7 +14473,7 @@
  "3634192460": {
   "id": "3634192460",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13543,7 +14506,7 @@
   "total_czk": 3874316,
   "price_czk_per_sqm": 86096,
   "price_old_czk": null,
-  "deal_pct": -56,
+  "deal_pct": -57,
   "deal_outlier": true,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -13584,7 +14547,7 @@
  "3642581068": {
   "id": "3642581068",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13658,7 +14621,7 @@
  "364994636": {
   "id": "364994636",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13691,7 +14654,7 @@
   "total_czk": 25500,
   "price_czk_per_sqm": 464,
   "price_old_czk": null,
-  "deal_pct": -27,
+  "deal_pct": -28,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -13732,7 +14695,7 @@
  "3655491660": {
   "id": "3655491660",
   "first_seen": "2026-12-07T08:00:13Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13806,7 +14769,7 @@
  "3667091532": {
   "id": "3667091532",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13880,7 +14843,7 @@
  "367157324": {
   "id": "367157324",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13923,7 +14886,7 @@
   "total_czk": 7150000,
   "price_czk_per_sqm": 140196,
   "price_old_czk": null,
-  "deal_pct": -16,
+  "deal_pct": -17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -13964,7 +14927,7 @@
  "371023948": {
   "id": "371023948",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14031,14 +14994,14 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 895,
-  "edited": "2026-12-04",
+  "views": 1019,
+  "edited": "2026-12-08",
   "since": "2026-12-02"
  },
  "3712049228": {
   "id": "3712049228",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14107,12 +15070,22 @@
   "ownership_name": "Osobní",
   "views": 0,
   "edited": "2026-12-07",
-  "since": "2026-12-07"
+  "since": "2026-12-07",
+  "relist_of": {
+   "id": 4025970764,
+   "verdict": "same",
+   "text_similarity": 1.0,
+   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/4025970764",
+   "first_seen": "2026-11-20T17:07:35Z",
+   "gone_at": "2026-12-08T11:04:16Z",
+   "price_czk": 14990,
+   "listed_since": "2026-10-09T15:29:00Z"
+  }
  },
  "3732103244": {
   "id": "3732103244",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14145,7 +15118,7 @@
   "total_czk": 29500,
   "price_czk_per_sqm": 590,
   "price_old_czk": null,
-  "deal_pct": null,
+  "deal_pct": -9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -14186,7 +15159,7 @@
  "3747700812": {
   "id": "3747700812",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14260,7 +15233,7 @@
  "3748814924": {
   "id": "3748814924",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14344,7 +15317,7 @@
  "3757858892": {
   "id": "3757858892",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14418,7 +15391,7 @@
  "3761070156": {
   "id": "3761070156",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14451,7 +15424,7 @@
   "total_czk": 7800000,
   "price_czk_per_sqm": 162500,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -14493,7 +15466,7 @@
   "id": "3763232844",
   "first_seen": "2026-12-01T16:00:46Z",
   "last_seen": "2026-12-07T08:00:13Z",
-  "gone_at": null,
+  "gone_at": "2026-12-08T11:01:52Z",
   "price_history": [
    {
     "at": "2026-12-01",
@@ -14561,7 +15534,9 @@
   "ownership_name": "Osobní",
   "views": 641,
   "edited": "2026-12-01",
-  "since": "2026-12-01"
+  "since": "2026-12-01",
+  "gone_last_price_czk": 18500,
+  "gone_last_total_czk": 24800
  },
  "3766800460": {
   "id": "3766800460",
@@ -14611,7 +15586,7 @@
  "3775029324": {
   "id": "3775029324",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14685,7 +15660,7 @@
  "3806158924": {
   "id": "3806158924",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14718,7 +15693,7 @@
   "total_czk": 8500000,
   "price_czk_per_sqm": 173469,
   "price_old_czk": null,
-  "deal_pct": 4,
+  "deal_pct": 3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -14759,7 +15734,7 @@
  "3810680908": {
   "id": "3810680908",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14833,7 +15808,7 @@
  "381378636": {
   "id": "381378636",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14922,7 +15897,7 @@
  "381771852": {
   "id": "381771852",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14996,7 +15971,7 @@
  "3839975500": {
   "id": "3839975500",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15029,7 +16004,7 @@
   "total_czk": 11500000,
   "price_czk_per_sqm": 149351,
   "price_old_czk": null,
-  "deal_pct": -8,
+  "deal_pct": -7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -15065,13 +16040,23 @@
   "ownership_name": "Osobní",
   "views": 0,
   "edited": "2026-12-07",
-  "since": "2026-12-07"
+  "since": "2026-12-07",
+  "relist_of": {
+   "id": 3024355404,
+   "verdict": "same",
+   "text_similarity": 1.0,
+   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/3024355404",
+   "first_seen": "2026-11-05T12:20:22Z",
+   "gone_at": "2026-12-08T11:04:16Z",
+   "price_czk": 11820000,
+   "listed_since": "2026-08-23T19:10:36Z"
+  }
  },
  "384393292": {
   "id": "384393292",
   "first_seen": "2026-12-04T10:29:24Z",
   "last_seen": "2026-12-07T08:00:13Z",
-  "gone_at": null,
+  "gone_at": "2026-12-08T11:01:52Z",
   "price_history": [
    {
     "at": "2026-12-04",
@@ -15139,12 +16124,14 @@
   "ownership_name": "Osobní",
   "views": 1531,
   "edited": "2026-12-03",
-  "since": "2026-11-27"
+  "since": "2026-11-27",
+  "gone_last_price_czk": 21000,
+  "gone_last_total_czk": 23700
  },
  "3854458956": {
   "id": "3854458956",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15177,7 +16164,7 @@
   "total_czk": 67000,
   "price_czk_per_sqm": 609,
   "price_old_czk": null,
-  "deal_pct": 28,
+  "deal_pct": 15,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -15228,7 +16215,7 @@
  "3871236172": {
   "id": "3871236172",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15302,7 +16289,7 @@
  "3871498316": {
   "id": "3871498316",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15313,7 +16300,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/3871498316",
   "source": "sreality",
-  "title": "Pronájem bytu 2+kk 45 m²",
+  "title": "В аренду квартира 2-комн. студия 45 m²",
   "transaction_type": "pronajem",
   "disposition": "2+kk",
   "floor_area_sqm": 45.0,
@@ -15376,7 +16363,7 @@
  "3881001036": {
   "id": "3881001036",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15450,7 +16437,7 @@
  "3911344204": {
   "id": "3911344204",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15483,7 +16470,7 @@
   "total_czk": 27200,
   "price_czk_per_sqm": 544,
   "price_old_czk": null,
-  "deal_pct": -3,
+  "deal_pct": -5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -15524,7 +16511,7 @@
  "3919339596": {
   "id": "3919339596",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15557,7 +16544,7 @@
   "total_czk": 6990000,
   "price_czk_per_sqm": 179231,
   "price_old_czk": null,
-  "deal_pct": -7,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -15598,7 +16585,7 @@
  "3936444492": {
   "id": "3936444492",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15669,10 +16656,84 @@
   "edited": "2026-12-07",
   "since": "2026-12-07"
  },
+ "3968950348": {
+  "id": "3968950348",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 30000,
+    "total_czk": 35500
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/4%2Bkk/x/3968950348",
+  "source": "sreality",
+  "title": "Pronájem bytu 4+kk 101 m²",
+  "transaction_type": "pronajem",
+  "disposition": "4+kk",
+  "floor_area_sqm": 101.0,
+  "street": "Suchý vršek",
+  "locality": "Suchý vršek, Stodůlky, Praha",
+  "city_part": "Stodůlky",
+  "lat": 50.0475268269116,
+  "lon": 14.3457442154366,
+  "dist_km": 1.74,
+  "pod_harfou": false,
+  "area": "jinonice",
+  "scope": "core",
+  "price_czk": 30000,
+  "fees_czk": 4000,
+  "fees_missing": false,
+  "fees_source": "text",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 35500,
+  "price_czk_per_sqm": 351,
+  "price_old_czk": null,
+  "deal_pct": -19,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 1,
+  "building_condition_name": "Velmi dobrý",
+  "is_new_building": false,
+  "building_type": 5,
+  "building_type_name": "Panelová",
+  "energy_rating": "C",
+  "furnished": null,
+  "house_class": "panel",
+  "house_class_source": "kolaudace",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": false,
+  "no_commission": true,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 8,
+  "floors_total": 9,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "3974324300": {
   "id": "3974324300",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15705,7 +16766,7 @@
   "total_czk": 8995000,
   "price_czk_per_sqm": 191383,
   "price_old_czk": null,
-  "deal_pct": 15,
+  "deal_pct": 13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -15757,7 +16818,7 @@
   "id": "3975962700",
   "first_seen": "2026-12-03T18:22:19Z",
   "last_seen": "2026-12-07T08:00:13Z",
-  "gone_at": null,
+  "gone_at": "2026-12-08T11:01:52Z",
   "price_history": [
    {
     "at": "2026-12-03",
@@ -15825,12 +16886,14 @@
   "ownership_name": "Osobní",
   "views": 0,
   "edited": "2026-12-03",
-  "since": "2026-12-03"
+  "since": "2026-12-03",
+  "gone_last_price_czk": 25000,
+  "gone_last_total_czk": 31570
  },
  "3994116172": {
   "id": "3994116172",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [],
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/3994116172",
@@ -15898,7 +16961,7 @@
  "4007813196": {
   "id": "4007813196",
   "first_seen": "2026-12-07T08:00:13Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16048,7 +17111,7 @@
  "4041433164": {
   "id": "4041433164",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16059,7 +17122,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/4041433164",
   "source": "sreality",
-  "title": "Pronájem bytu 3+kk 86 m²",
+  "title": "В аренду квартира 3-комн. студия 86 m²",
   "transaction_type": "pronajem",
   "disposition": "3+kk",
   "floor_area_sqm": 86.0,
@@ -16122,7 +17185,7 @@
  "4042350668": {
   "id": "4042350668",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16196,7 +17259,7 @@
  "4043137100": {
   "id": "4043137100",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16275,7 +17338,7 @@
  "4054016076": {
   "id": "4054016076",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16349,7 +17412,7 @@
  "4058144844": {
   "id": "4058144844",
   "first_seen": "2026-12-07T08:00:13Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16423,7 +17486,7 @@
  "4073545804": {
   "id": "4073545804",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16497,7 +17560,7 @@
  "4080885836": {
   "id": "4080885836",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16530,7 +17593,7 @@
   "total_czk": 15500000,
   "price_czk_per_sqm": 258333,
   "price_old_czk": null,
-  "deal_pct": 31,
+  "deal_pct": 30,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -16571,7 +17634,7 @@
  "4089405516": {
   "id": "4089405516",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16645,7 +17708,7 @@
  "4099104844": {
   "id": "4099104844",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16719,7 +17782,7 @@
  "4120797260": {
   "id": "4120797260",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16752,7 +17815,7 @@
   "total_czk": 36320,
   "price_czk_per_sqm": 626,
   "price_old_czk": null,
-  "deal_pct": 11,
+  "deal_pct": 9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -16790,10 +17853,84 @@
   "edited": "2026-12-02",
   "since": "2026-12-02"
  },
+ "4153499724": {
+  "id": "4153499724",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 19000,
+    "total_czk": 25500
+   }
+  ],
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/4153499724",
+  "source": "sreality",
+  "title": "Pronájem bytu 2+1 59 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+1",
+  "floor_area_sqm": 59.0,
+  "street": "Přistoupimská",
+  "locality": "Přistoupimská, Malešice, Praha",
+  "city_part": "Malešice",
+  "lat": 50.0813465371502,
+  "lon": 14.5028560224822,
+  "dist_km": 2.22,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 19000,
+  "fees_czk": 5000,
+  "fees_missing": false,
+  "fees_source": "note",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 25500,
+  "price_czk_per_sqm": 432,
+  "price_old_czk": null,
+  "deal_pct": -13,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "building_condition": 9,
+  "building_condition_name": "Po rekonstrukci",
+  "is_new_building": false,
+  "building_type": 5,
+  "building_type_name": "Panelová",
+  "energy_rating": "G",
+  "furnished": "ne",
+  "house_class": "panel",
+  "house_class_source": "typ",
+  "commission_czk": 0,
+  "tenant_not_pay_commission": null,
+  "no_commission": true,
+  "cellar": false,
+  "cellar_area_sqm": null,
+  "garage": false,
+  "garage_count": null,
+  "parking": false,
+  "parking_state": "none",
+  "parking_price_czk": null,
+  "parking_lots": false,
+  "balcony": false,
+  "balcony_area_sqm": null,
+  "loggia": false,
+  "loggia_area_sqm": null,
+  "terrace": false,
+  "terrace_area_sqm": null,
+  "floor_number": 2,
+  "floors_total": 6,
+  "elevator": true,
+  "ownership": 1,
+  "ownership_name": "Osobní",
+  "views": 0,
+  "edited": "2026-12-08",
+  "since": "2026-12-08"
+ },
  "4158873676": {
   "id": "4158873676",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16943,7 +18080,7 @@
  "4169293900": {
   "id": "4169293900",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -16976,7 +18113,7 @@
   "total_czk": 40700,
   "price_czk_per_sqm": 727,
   "price_old_czk": null,
-  "deal_pct": 14,
+  "deal_pct": 12,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -17017,7 +18154,7 @@
  "418472012": {
   "id": "418472012",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17091,7 +18228,7 @@
  "4214120524": {
   "id": "4214120524",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17102,7 +18239,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/4214120524",
   "source": "sreality",
-  "title": "Pronájem bytu 2+kk 51 m²",
+  "title": "В аренду квартира 2-комн. студия 51 m²",
   "transaction_type": "pronajem",
   "disposition": "2+kk",
   "floor_area_sqm": 51.0,
@@ -17165,7 +18302,7 @@
  "4219691084": {
   "id": "4219691084",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17208,7 +18345,7 @@
   "total_czk": 47500,
   "price_czk_per_sqm": 601,
   "price_old_czk": null,
-  "deal_pct": 4,
+  "deal_pct": 3,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 6,
@@ -17242,14 +18379,14 @@
   "elevator": null,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 638,
+  "views": 808,
   "edited": "2026-12-05",
   "since": "2026-12-04"
  },
  "4222443596": {
   "id": "4222443596",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17260,7 +18397,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/4222443596",
   "source": "sreality",
-  "title": "Pronájem bytu 3+kk 60 m²",
+  "title": "В аренду квартира 3-комн. студия 60 m²",
   "transaction_type": "pronajem",
   "disposition": "3+kk",
   "floor_area_sqm": 60.0,
@@ -17333,13 +18470,18 @@
  "4222771276": {
   "id": "4222771276",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
     "at": "2026-12-07",
     "price_czk": 3400000,
     "total_czk": 3400000
+   },
+   {
+    "at": "2026-12-08",
+    "price_czk": 6964738,
+    "total_czk": 6964738
    }
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/4222771276",
@@ -17357,14 +18499,14 @@
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "fringe",
-  "price_czk": 3400000,
+  "price_czk": 6964738,
   "fees_czk": null,
   "fees_missing": true,
   "fees_source": null,
   "electricity_czk": null,
   "electricity_estimated": false,
-  "total_czk": 3400000,
-  "price_czk_per_sqm": 125926,
+  "total_czk": 6964738,
+  "price_czk_per_sqm": 257953,
   "price_old_czk": null,
   "deal_pct": null,
   "deal_outlier": false,
@@ -17374,7 +18516,7 @@
   "is_new_building": true,
   "building_type": 2,
   "building_type_name": "Cihlová",
-  "energy_rating": "G",
+  "energy_rating": "B",
   "furnished": "ne",
   "house_class": "novostavba",
   "house_class_source": "stav",
@@ -17396,18 +18538,18 @@
   "terrace": false,
   "terrace_area_sqm": null,
   "floor_number": 3,
-  "floors_total": 8,
+  "floors_total": 7,
   "elevator": true,
   "ownership": 2,
   "ownership_name": "Družstevní",
-  "views": 0,
-  "edited": "2026-12-07",
+  "views": 349,
+  "edited": "2026-12-08",
   "since": "2026-12-07"
  },
  "4230176844": {
   "id": "4230176844",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17481,7 +18623,7 @@
  "4252131404": {
   "id": "4252131404",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17556,7 +18698,7 @@
  "4276314188": {
   "id": "4276314188",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17589,7 +18731,7 @@
   "total_czk": 7990000,
   "price_czk_per_sqm": 153654,
   "price_old_czk": null,
-  "deal_pct": -8,
+  "deal_pct": -9,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -17630,7 +18772,7 @@
  "43999308": {
   "id": "43999308",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17704,7 +18846,7 @@
  "450781260": {
   "id": "450781260",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17778,7 +18920,7 @@
  "462577740": {
   "id": "462577740",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17852,7 +18994,7 @@
  "471687244": {
   "id": "471687244",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17926,7 +19068,7 @@
  "499081292": {
   "id": "499081292",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -17937,7 +19079,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/499081292",
   "source": "sreality",
-  "title": "Pronájem bytu 1+kk 35 m²",
+  "title": "В аренду квартира 1-комн. студия 35 m²",
   "transaction_type": "pronajem",
   "disposition": "1+kk",
   "floor_area_sqm": 35.0,
@@ -18000,7 +19142,7 @@
  "527589452": {
   "id": "527589452",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18074,7 +19216,7 @@
  "530407500": {
   "id": "530407500",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18148,7 +19290,7 @@
  "542467148": {
   "id": "542467148",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18181,7 +19323,7 @@
   "total_czk": 35780,
   "price_czk_per_sqm": 596,
   "price_old_czk": null,
-  "deal_pct": 6,
+  "deal_pct": 4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -18222,7 +19364,7 @@
  "545087564": {
   "id": "545087564",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18255,8 +19397,8 @@
   "total_czk": 47500,
   "price_czk_per_sqm": 202,
   "price_old_czk": null,
-  "deal_pct": null,
-  "deal_outlier": false,
+  "deal_pct": -53,
+  "deal_outlier": true,
   "exclude_from_stats": false,
   "building_condition": 1,
   "building_condition_name": "Velmi dobrý",
@@ -18296,7 +19438,7 @@
  "554590284": {
   "id": "554590284",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18370,7 +19512,7 @@
  "571695180": {
   "id": "571695180",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18444,7 +19586,7 @@
  "585982028": {
   "id": "585982028",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18528,7 +19670,7 @@
  "604135500": {
   "id": "604135500",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18678,7 +19820,7 @@
  "621961292": {
   "id": "621961292",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18711,7 +19853,7 @@
   "total_czk": 11490000,
   "price_czk_per_sqm": 171493,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 8,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -18752,7 +19894,7 @@
  "623009868": {
   "id": "623009868",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18826,7 +19968,7 @@
  "673144908": {
   "id": "673144908",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18900,7 +20042,7 @@
  "677535820": {
   "id": "677535820",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -18933,7 +20075,7 @@
   "total_czk": 9200000,
   "price_czk_per_sqm": 153333,
   "price_old_czk": null,
-  "deal_pct": 9,
+  "deal_pct": 6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 2,
@@ -18984,7 +20126,7 @@
  "67919948": {
   "id": "67919948",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-05T17:13:29Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19051,20 +20193,25 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 244,
+  "views": 497,
   "edited": "2026-12-03",
   "since": "2026-12-03"
  },
  "712138828": {
   "id": "712138828",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
     "at": "2026-12-06",
     "price_czk": 27000,
     "total_czk": 32061
+   },
+   {
+    "at": "2026-12-08",
+    "price_czk": 26500,
+    "total_czk": 31561
    }
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/712138828",
@@ -19082,16 +20229,16 @@
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
-  "price_czk": 27000,
+  "price_czk": 26500,
   "fees_czk": 3561,
   "fees_missing": false,
   "fees_source": "text",
   "electricity_czk": 1500,
   "electricity_estimated": true,
-  "total_czk": 32061,
-  "price_czk_per_sqm": 802,
+  "total_czk": 31561,
+  "price_czk_per_sqm": 789,
   "price_old_czk": null,
-  "deal_pct": 26,
+  "deal_pct": 24,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -19125,14 +20272,14 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 0,
-  "edited": "2026-12-05",
+  "views": 614,
+  "edited": "2026-12-08",
   "since": "2026-12-05"
  },
  "719544396": {
   "id": "719544396",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19165,7 +20312,7 @@
   "total_czk": 7990000,
   "price_czk_per_sqm": 159800,
   "price_old_czk": null,
-  "deal_pct": -4,
+  "deal_pct": -5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 9,
@@ -19216,7 +20363,7 @@
  "721248332": {
   "id": "721248332",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19249,7 +20396,7 @@
   "total_czk": 20170,
   "price_czk_per_sqm": 469,
   "price_old_czk": null,
-  "deal_pct": -17,
+  "deal_pct": -18,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -19290,7 +20437,7 @@
  "764633164": {
   "id": "764633164",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19374,7 +20521,7 @@
  "772890700": {
   "id": "772890700",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19448,7 +20595,7 @@
  "781410380": {
   "id": "781410380",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19481,7 +20628,7 @@
   "total_czk": 35410,
   "price_czk_per_sqm": 377,
   "price_old_czk": null,
-  "deal_pct": -15,
+  "deal_pct": -17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -19522,7 +20669,7 @@
  "794714188": {
   "id": "794714188",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19555,7 +20702,7 @@
   "total_czk": 13990000,
   "price_czk_per_sqm": 168554,
   "price_old_czk": null,
-  "deal_pct": 4,
+  "deal_pct": 5,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "building_condition": 1,
@@ -19596,7 +20743,7 @@
  "799957068": {
   "id": "799957068",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19670,7 +20817,7 @@
  "801071180": {
   "id": "801071180",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19818,7 +20965,7 @@
  "832790604": {
   "id": "832790604",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -19976,7 +21123,7 @@
  "847405132": {
   "id": "847405132",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20050,7 +21197,7 @@
  "873226316": {
   "id": "873226316",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20124,7 +21271,7 @@
  "91447372": {
   "id": "91447372",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20198,7 +21345,7 @@
  "939352140": {
   "id": "939352140",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20277,7 +21424,7 @@
  "952197196": {
   "id": "952197196",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20351,7 +21498,7 @@
  "978477132": {
   "id": "978477132",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20425,7 +21572,7 @@
  "987848780": {
   "id": "987848780",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20499,7 +21646,7 @@
  "bez-1042801": {
   "id": "bez-1042801",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20542,7 +21689,7 @@
  "bez-1044810": {
   "id": "bez-1044810",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20595,7 +21742,7 @@
  "bez-1072782": {
   "id": "bez-1072782",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20638,7 +21785,7 @@
  "bez-1086148": {
   "id": "bez-1086148",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20724,7 +21871,7 @@
  "bez-1091605": {
   "id": "bez-1091605",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20756,7 +21903,7 @@
   "electricity_estimated": false,
   "total_czk": 8490000,
   "price_czk_per_sqm": 139180,
-  "deal_pct": -23,
+  "deal_pct": -21,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -20767,7 +21914,7 @@
  "bez-1093658": {
   "id": "bez-1093658",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20799,7 +21946,7 @@
   "electricity_estimated": false,
   "total_czk": 7950000,
   "price_czk_per_sqm": 130328,
-  "deal_pct": -22,
+  "deal_pct": -23,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": "starsi",
@@ -20810,7 +21957,7 @@
  "bez-1093659": {
   "id": "bez-1093659",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -20842,7 +21989,7 @@
   "electricity_estimated": false,
   "total_czk": 10490000,
   "price_czk_per_sqm": 145694,
-  "deal_pct": -13,
+  "deal_pct": -14,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": "starsi",
@@ -20939,7 +22086,7 @@
  "bez-1095298": {
   "id": "bez-1095298",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21156,7 +22303,7 @@
  "bez-1095688": {
   "id": "bez-1095688",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21199,7 +22346,7 @@
  "bez-1095720": {
   "id": "bez-1095720",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21371,7 +22518,7 @@
  "bez-1096064": {
   "id": "bez-1096064",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21408,7 +22555,7 @@
   "electricity_estimated": true,
   "total_czk": 22930,
   "price_czk_per_sqm": 764,
-  "deal_pct": 2,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -21462,7 +22609,7 @@
  "bez-1096087": {
   "id": "bez-1096087",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21505,7 +22652,7 @@
  "bez-1096120": {
   "id": "bez-1096120",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21548,7 +22695,7 @@
  "bez-1096477": {
   "id": "bez-1096477",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21591,7 +22738,7 @@
  "bez-1096479": {
   "id": "bez-1096479",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21634,7 +22781,7 @@
  "bez-1096497": {
   "id": "bez-1096497",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21677,7 +22824,7 @@
  "bez-1096499": {
   "id": "bez-1096499",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21720,7 +22867,7 @@
  "bez-1096869": {
   "id": "bez-1096869",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21764,7 +22911,7 @@
  "bez-1097048": {
   "id": "bez-1097048",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -21796,7 +22943,7 @@
   "electricity_estimated": false,
   "total_czk": 12300000,
   "price_czk_per_sqm": 246000,
-  "deal_pct": 37,
+  "deal_pct": 38,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -21807,7 +22954,7 @@
  "bez-1097072": {
   "id": "bez-1097072",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22022,7 +23169,7 @@
  "bez-1097095": {
   "id": "bez-1097095",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22065,7 +23212,7 @@
  "bez-1097102": {
   "id": "bez-1097102",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22097,7 +23244,7 @@
   "electricity_estimated": true,
   "total_czk": 19900,
   "price_czk_per_sqm": 865,
-  "deal_pct": 15,
+  "deal_pct": 13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -22108,7 +23255,7 @@
  "bez-1097111": {
   "id": "bez-1097111",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22161,7 +23308,7 @@
  "bez-1097326": {
   "id": "bez-1097326",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22204,7 +23351,7 @@
  "bez-1097356": {
   "id": "bez-1097356",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22247,7 +23394,7 @@
  "bez-1097364": {
   "id": "bez-1097364",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22290,7 +23437,7 @@
  "bez-1097370": {
   "id": "bez-1097370",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22322,18 +23469,28 @@
   "electricity_estimated": true,
   "total_czk": 18800,
   "price_czk_per_sqm": 627,
-  "deal_pct": -16,
+  "deal_pct": -18,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
   "house_class_source": null,
   "garage": null,
-  "parking": null
+  "parking": null,
+  "relist_of": {
+   "id": "bez-1091652",
+   "verdict": "same",
+   "text_similarity": 0.84,
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1091652-nabidka-pronajem-bytu-vrchlickeho-praha",
+   "first_seen": "2026-11-20T17:07:35Z",
+   "gone_at": "2026-12-08T11:04:16Z",
+   "price_czk": 14500,
+   "listed_since": "2026-11-20T17:07:35Z"
+  }
  },
  "bez-1097372": {
   "id": "bez-1097372",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22376,7 +23533,7 @@
  "bez-1097387": {
   "id": "bez-1097387",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22408,11 +23565,54 @@
   "electricity_estimated": true,
   "total_czk": 31400,
   "price_czk_per_sqm": 541,
-  "deal_pct": -15,
+  "deal_pct": -17,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": "novostavba",
   "house_class_source": "popis",
+  "garage": null,
+  "parking": null
+ },
+ "bez-1097721": {
+  "id": "bez-1097721",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 20000000,
+    "total_czk": 20000000
+   }
+  ],
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1097721-nabidka-prodej-bytu-ucnovska-praha",
+  "source": "bezrealitky",
+  "title": "Prodej bytu 3+kk 106 m²",
+  "transaction_type": "prodej",
+  "disposition": "3+kk",
+  "floor_area_sqm": 106,
+  "street": null,
+  "locality": null,
+  "city_part": null,
+  "lat": 50.0936068,
+  "lon": 14.506178,
+  "dist_km": 1.33,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 20000000,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 20000000,
+  "price_czk_per_sqm": 188679,
+  "deal_pct": 9,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": null,
+  "house_class_source": null,
   "garage": null,
   "parking": null
  },
@@ -22459,10 +23659,53 @@
   "garage": null,
   "parking": null
  },
+ "bez-403634": {
+  "id": "bez-403634",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 25000,
+    "total_czk": 30500
+   }
+  ],
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/403634-nabidka-pronajem-bytu-nademlejnska-praha",
+  "source": "bezrealitky",
+  "title": "Pronájem bytu 2+kk 45 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+kk",
+  "floor_area_sqm": 45,
+  "street": null,
+  "locality": null,
+  "city_part": null,
+  "lat": 50.1031915,
+  "lon": 14.5289295,
+  "dist_km": 2.81,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 25000,
+  "fees_czk": 4000,
+  "fees_missing": false,
+  "fees_source": "field",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 30500,
+  "price_czk_per_sqm": 678,
+  "deal_pct": 15,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": null,
+  "house_class_source": null,
+  "garage": null,
+  "parking": null
+ },
  "bez-415871": {
   "id": "bez-415871",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22549,7 +23792,7 @@
  "bez-572278": {
   "id": "bez-572278",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22636,7 +23879,7 @@
  "bez-595157": {
   "id": "bez-595157",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22894,7 +24137,7 @@
  "bez-818659": {
   "id": "bez-818659",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22926,7 +24169,7 @@
   "electricity_estimated": true,
   "total_czk": 21500,
   "price_czk_per_sqm": 717,
-  "deal_pct": -4,
+  "deal_pct": -6,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -22937,7 +24180,7 @@
  "bez-859483": {
   "id": "bez-859483",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -22969,7 +24212,7 @@
   "electricity_estimated": true,
   "total_czk": 17490,
   "price_czk_per_sqm": 648,
-  "deal_pct": -13,
+  "deal_pct": -15,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -22980,7 +24223,7 @@
  "bez-867254": {
   "id": "bez-867254",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23023,7 +24266,7 @@
  "bez-878161": {
   "id": "bez-878161",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23055,7 +24298,7 @@
   "electricity_estimated": true,
   "total_czk": 22500,
   "price_czk_per_sqm": 479,
-  "deal_pct": -20,
+  "deal_pct": -24,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -23109,7 +24352,7 @@
  "bez-886566": {
   "id": "bez-886566",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23152,7 +24395,7 @@
  "bez-914544": {
   "id": "bez-914544",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23195,7 +24438,7 @@
  "bez-916912": {
   "id": "bez-916912",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23238,7 +24481,7 @@
  "bez-971883": {
   "id": "bez-971883",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23270,7 +24513,7 @@
   "electricity_estimated": true,
   "total_czk": 38100,
   "price_czk_per_sqm": 635,
-  "deal_pct": 18,
+  "deal_pct": 13,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -23324,7 +24567,7 @@
  "idnes-6a209262769a9bc8f808d08c": {
   "id": "idnes-6a209262769a9bc8f808d08c",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23367,7 +24610,7 @@
  "idnes-6a2c0f6621a09410290bc46c": {
   "id": "idnes-6a2c0f6621a09410290bc46c",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23385,8 +24628,8 @@
   "street": "Moravcových",
   "locality": "Moravcových, Praha 9 - Vysočany",
   "city_part": "Vysočany",
-  "lat": 50.11163522297023,
-  "lon": 14.515792885122593,
+  "lat": 50.11167841315237,
+  "lon": 14.515757126596148,
   "dist_km": 2.28,
   "pod_harfou": false,
   "area": "vysocany",
@@ -23499,7 +24742,7 @@
  "idnes-6aaa4d8d7d909af294001466": {
   "id": "idnes-6aaa4d8d7d909af294001466",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23531,7 +24774,7 @@
   "electricity_estimated": false,
   "total_czk": 14950000,
   "price_czk_per_sqm": 128879,
-  "deal_pct": -27,
+  "deal_pct": -28,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -23671,7 +24914,7 @@
  "idnes-6ac53e38b3ab5ed992020c50": {
   "id": "idnes-6ac53e38b3ab5ed992020c50",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23757,7 +25000,7 @@
  "idnes-6acce4cb64bec4750f0dbca4": {
   "id": "idnes-6acce4cb64bec4750f0dbca4",
   "first_seen": "2026-12-05T07:35:50Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -23928,10 +25171,53 @@
   "garage": null,
   "parking": null
  },
+ "idnes-6ad5d87c975479d6d30a9cb2": {
+  "id": "idnes-6ad5d87c975479d6d30a9cb2",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 45000,
+    "total_czk": 46500
+   }
+  ],
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-3-jeseniova/6ad5d87c975479d6d30a9cb2/",
+  "source": "idnes",
+  "title": "Pronájem bytu 3+kk 100 m²",
+  "transaction_type": "pronajem",
+  "disposition": "3+kk",
+  "floor_area_sqm": 100.0,
+  "street": "Jeseniova",
+  "locality": "Jeseniova, Praha 3 - Žižkov",
+  "city_part": "Žižkov",
+  "lat": 50.08844466689944,
+  "lon": 14.469338112548606,
+  "dist_km": 1.92,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 45000,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 46500,
+  "price_czk_per_sqm": 465,
+  "deal_pct": -18,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": null,
+  "house_class_source": null,
+  "garage": null,
+  "parking": null
+ },
  "idnes-6ad61064c7467b523305b6ac": {
   "id": "idnes-6ad61064c7467b523305b6ac",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24060,7 +25346,7 @@
  "idnes-6ad90c8d01ddd1df0e0c20bc": {
   "id": "idnes-6ad90c8d01ddd1df0e0c20bc",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24092,7 +25378,7 @@
   "electricity_estimated": false,
   "total_czk": 8500000,
   "price_czk_per_sqm": 125000,
-  "deal_pct": -3,
+  "deal_pct": -4,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -24103,7 +25389,7 @@
  "idnes-6ae2fbc04bad71bdd2094e89": {
   "id": "idnes-6ae2fbc04bad71bdd2094e89",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24189,7 +25475,7 @@
  "idnes-6aeaf0d1d2451426c60e33e4": {
   "id": "idnes-6aeaf0d1d2451426c60e33e4",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24232,7 +25518,7 @@
  "idnes-6aec410ae70dc2799f045f7c": {
   "id": "idnes-6aec410ae70dc2799f045f7c",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24250,9 +25536,9 @@
   "street": "Zenklova",
   "locality": "Zenklova, Praha 8 - Libeň",
   "city_part": "Libeň",
-  "lat": 50.11395985464236,
-  "lon": 14.470936576221034,
-  "dist_km": 2.11,
+  "lat": 50.113927610170315,
+  "lon": 14.471144776236443,
+  "dist_km": 2.09,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -24319,7 +25605,7 @@
  "idnes-6aec42089cb4d5cceb005c72": {
   "id": "idnes-6aec42089cb4d5cceb005c72",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24337,9 +25623,9 @@
   "street": "Zenklova",
   "locality": "Zenklova, Praha 8 - Libeň",
   "city_part": "Libeň",
-  "lat": 50.11395985464236,
-  "lon": 14.470936576221034,
-  "dist_km": 2.11,
+  "lat": 50.113927610170315,
+  "lon": 14.471144776236443,
+  "dist_km": 2.09,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -24363,7 +25649,7 @@
   "id": "idnes-6af2d32c5065f1601e069f34",
   "first_seen": "2026-12-02T14:02:20Z",
   "last_seen": "2026-12-07T08:00:13Z",
-  "gone_at": null,
+  "gone_at": "2026-12-08T11:01:52Z",
   "price_history": [
    {
     "at": "2026-12-02",
@@ -24400,7 +25686,9 @@
   "house_class": null,
   "house_class_source": null,
   "garage": null,
-  "parking": null
+  "parking": null,
+  "gone_last_price_czk": 23000,
+  "gone_last_total_czk": 25200
  },
  "idnes-6afaeab581c6215bee07d7a5": {
   "id": "idnes-6afaeab581c6215bee07d7a5",
@@ -24448,7 +25736,7 @@
  "idnes-6afe2a4c85f26f357f0aab25": {
   "id": "idnes-6afe2a4c85f26f357f0aab25",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24544,7 +25832,7 @@
  "idnes-6b0557e5889bf48fe903c1da": {
   "id": "idnes-6b0557e5889bf48fe903c1da",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24576,7 +25864,7 @@
   "electricity_estimated": false,
   "total_czk": 9605792,
   "price_czk_per_sqm": 240145,
-  "deal_pct": 35,
+  "deal_pct": 34,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -24632,7 +25920,7 @@
  "idnes-6b0706c154853b8f570cfb71": {
   "id": "idnes-6b0706c154853b8f570cfb71",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24664,7 +25952,50 @@
   "electricity_estimated": false,
   "total_czk": 15250000,
   "price_czk_per_sqm": 262931,
-  "deal_pct": 86,
+  "deal_pct": 87,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": null,
+  "house_class_source": null,
+  "garage": null,
+  "parking": null
+ },
+ "idnes-6b07c848662955760c0db1d7": {
+  "id": "idnes-6b07c848662955760c0db1d7",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 6570000,
+    "total_czk": 6570000
+   }
+  ],
+  "url": "https://reality.idnes.cz/detail/prodej/byt/praha-9-nad-kolcavkou/6b07c848662955760c0db1d7/",
+  "source": "idnes",
+  "title": "Prodej bytu 1+1 35 m²",
+  "transaction_type": "prodej",
+  "disposition": "1+1",
+  "floor_area_sqm": 35.0,
+  "street": "Nad Kolčavkou",
+  "locality": "Nad Kolčavkou, Praha 9 - Libeň",
+  "city_part": "Libeň",
+  "lat": 50.10765940665083,
+  "lon": 14.482465064294,
+  "dist_km": 1.05,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 6570000,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 6570000,
+  "price_czk_per_sqm": 187714,
+  "deal_pct": 11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -24761,7 +26092,7 @@
  "idnes-6b0d94621b1c5f789702e35c": {
   "id": "idnes-6b0d94621b1c5f789702e35c",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24793,7 +26124,7 @@
   "electricity_estimated": false,
   "total_czk": 4600000,
   "price_czk_per_sqm": 170370,
-  "deal_pct": 3,
+  "deal_pct": 1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -24804,7 +26135,7 @@
  "idnes-6b0db0fb86de8ccc360ac48f": {
   "id": "idnes-6b0db0fb86de8ccc360ac48f",
   "first_seen": "2026-12-06T13:25:23Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -24857,7 +26188,7 @@
  "idnes-6b0e7fb73e06a6d97306adc9": {
   "id": "idnes-6b0e7fb73e06a6d97306adc9",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25162,7 +26493,7 @@
  "idnes-6b0eedac4a1aab0882007863": {
   "id": "idnes-6b0eedac4a1aab0882007863",
   "first_seen": "2026-12-01T16:00:46Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25215,7 +26546,7 @@
  "idnes-6b0f048179685015df0525ea": {
   "id": "idnes-6b0f048179685015df0525ea",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25233,9 +26564,9 @@
   "street": "Sokolovská",
   "locality": "Sokolovská, Praha 8 - Karlín",
   "city_part": "Karlín",
-  "lat": 50.10122264178561,
-  "lon": 14.47325629130717,
-  "dist_km": 1.21,
+  "lat": 50.10129913785054,
+  "lon": 14.473416738263793,
+  "dist_km": 1.2,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -25344,7 +26675,7 @@
  "idnes-6b1018bb898487ad7b04df6e": {
   "id": "idnes-6b1018bb898487ad7b04df6e",
   "first_seen": "2026-12-02T14:02:20Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25387,7 +26718,7 @@
  "idnes-6b1020c6425900c89203e5e8": {
   "id": "idnes-6b1020c6425900c89203e5e8",
   "first_seen": "2026-12-04T20:57:10Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25405,9 +26736,9 @@
   "street": "Jeseniova",
   "locality": "Jeseniova, Praha 3 - Žižkov",
   "city_part": "Žižkov",
-  "lat": 50.088460695895066,
-  "lon": 14.469455117442024,
-  "dist_km": 1.91,
+  "lat": 50.08844466689944,
+  "lon": 14.469338112548606,
+  "dist_km": 1.92,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -25419,7 +26750,7 @@
   "electricity_estimated": false,
   "total_czk": 11490000,
   "price_czk_per_sqm": 198103,
-  "deal_pct": 10,
+  "deal_pct": 11,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -25473,7 +26804,7 @@
  "idnes-6b103a888b5b54c50702447a": {
   "id": "idnes-6b103a888b5b54c50702447a",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25491,9 +26822,9 @@
   "street": "Křižíkova",
   "locality": "Křižíkova, Praha 8 - Karlín",
   "city_part": "Karlín",
-  "lat": 50.09236599920928,
-  "lon": 14.45049234368081,
-  "dist_km": 2.93,
+  "lat": 50.092319418816544,
+  "lon": 14.450292396414955,
+  "dist_km": 2.94,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -25516,7 +26847,7 @@
  "idnes-6b1124c6b4ec5dcbd501567c": {
   "id": "idnes-6b1124c6b4ec5dcbd501567c",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25548,7 +26879,7 @@
   "electricity_estimated": false,
   "total_czk": 25500000,
   "price_czk_per_sqm": 154545,
-  "deal_pct": -1,
+  "deal_pct": 0,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -25559,7 +26890,7 @@
  "idnes-6b116fd653c992a0dd07db8c": {
   "id": "idnes-6b116fd653c992a0dd07db8c",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25645,7 +26976,7 @@
  "idnes-6b1181a32a1058b87c07eeae": {
   "id": "idnes-6b1181a32a1058b87c07eeae",
   "first_seen": "2026-12-03T18:22:19Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25677,7 +27008,7 @@
   "electricity_estimated": true,
   "total_czk": 30900,
   "price_czk_per_sqm": 454,
-  "deal_pct": -29,
+  "deal_pct": -30,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": "novostavba",
@@ -25868,7 +27199,7 @@
  "idnes-6b11cbc106c03099a4069040": {
   "id": "idnes-6b11cbc106c03099a4069040",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -25954,7 +27285,7 @@
  "idnes-6b11df6675e6b2515206fd0d": {
   "id": "idnes-6b11df6675e6b2515206fd0d",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26126,7 +27457,7 @@
  "idnes-6b128378b732cebee00b1afe": {
   "id": "idnes-6b128378b732cebee00b1afe",
   "first_seen": "2026-12-04T10:29:24Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26144,9 +27475,9 @@
   "street": "Novovysočanská",
   "locality": "Novovysočanská, Praha 9 - Vysočany",
   "city_part": "Vysočany",
-  "lat": 50.09957805454133,
-  "lon": 14.48500050300041,
-  "dist_km": 0.36,
+  "lat": 50.09983904012242,
+  "lon": 14.486120803170785,
+  "dist_km": 0.28,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -26158,7 +27489,7 @@
   "electricity_estimated": false,
   "total_czk": 6553800,
   "price_czk_per_sqm": 327690,
-  "deal_pct": 55,
+  "deal_pct": 54,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -26212,7 +27543,7 @@
  "idnes-6b14013ba45c4afc7d0252e2": {
   "id": "idnes-6b14013ba45c4afc7d0252e2",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26255,7 +27586,7 @@
  "idnes-6b141b427e666f51930ba124": {
   "id": "idnes-6b141b427e666f51930ba124",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T08:00:13Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26298,7 +27629,7 @@
  "idnes-6b142b9fe0ba59083a071e16": {
   "id": "idnes-6b142b9fe0ba59083a071e16",
   "first_seen": "2026-12-05T17:13:29Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26316,8 +27647,8 @@
   "street": "Biskupcova",
   "locality": "Biskupcova, Praha 3 - Žižkov",
   "city_part": "Žižkov",
-  "lat": 50.09057886418707,
-  "lon": 14.475206595749565,
+  "lat": 50.09056793040851,
+  "lon": 14.475126892083034,
   "dist_km": 1.45,
   "pod_harfou": false,
   "area": "vysocany",
@@ -26351,7 +27682,7 @@
  "idnes-6b14a5921593a1b6760aaf67": {
   "id": "idnes-6b14a5921593a1b6760aaf67",
   "first_seen": "2026-12-06T01:46:46Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26369,9 +27700,9 @@
   "street": "Žerotínova",
   "locality": "Žerotínova, Praha 3 - Žižkov",
   "city_part": "Žižkov",
-  "lat": 50.088539423219444,
-  "lon": 14.465865049715436,
-  "dist_km": 2.11,
+  "lat": 50.08857309888287,
+  "lon": 14.46594477002953,
+  "dist_km": 2.1,
   "pod_harfou": false,
   "area": "vysocany",
   "scope": "core",
@@ -26383,7 +27714,7 @@
   "electricity_estimated": false,
   "total_czk": 7300000,
   "price_czk_per_sqm": 143137,
-  "deal_pct": -13,
+  "deal_pct": -15,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -26394,7 +27725,7 @@
  "idnes-6b158ddc4b7d08c4740bc0c0": {
   "id": "idnes-6b158ddc4b7d08c4740bc0c0",
   "first_seen": "2026-12-06T22:56:25Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26437,7 +27768,7 @@
  "idnes-6b166806d20db6be24042e66": {
   "id": "idnes-6b166806d20db6be24042e66",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26469,7 +27800,93 @@
   "electricity_estimated": true,
   "total_czk": 20100,
   "price_czk_per_sqm": 609,
-  "deal_pct": -19,
+  "deal_pct": -20,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": null,
+  "house_class_source": null,
+  "garage": null,
+  "parking": null
+ },
+ "idnes-6b167c93a1550655200eac0f": {
+  "id": "idnes-6b167c93a1550655200eac0f",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 20400,
+    "total_czk": 27500
+   }
+  ],
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-3-hartigova/6b167c93a1550655200eac0f/",
+  "source": "idnes",
+  "title": "Pronájem bytu 2+1 54 m²",
+  "transaction_type": "pronajem",
+  "disposition": "2+1",
+  "floor_area_sqm": 54.0,
+  "street": "Hartigova",
+  "locality": "Hartigova, Praha 3 - Žižkov",
+  "city_part": "Žižkov",
+  "lat": 50.09056716329295,
+  "lon": 14.472188726800692,
+  "dist_km": 1.61,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 20400,
+  "fees_czk": 5600,
+  "fees_missing": false,
+  "fees_source": "field",
+  "electricity_czk": 1500,
+  "electricity_estimated": true,
+  "total_czk": 27500,
+  "price_czk_per_sqm": 509,
+  "deal_pct": 0,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": null,
+  "house_class_source": null,
+  "garage": null,
+  "parking": null
+ },
+ "idnes-6b1688e868f15e7f29029413": {
+  "id": "idnes-6b1688e868f15e7f29029413",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 7025700,
+    "total_czk": 7025700
+   }
+  ],
+  "url": "https://reality.idnes.cz/detail/prodej/byt/praha-9-novovysocanska/6b1688e868f15e7f29029413/",
+  "source": "idnes",
+  "title": "Prodej bytu 2+kk 21 m²",
+  "transaction_type": "prodej",
+  "disposition": "2+kk",
+  "floor_area_sqm": 21.0,
+  "street": "Novovysočanská",
+  "locality": "Novovysočanská, Praha 9 - Vysočany",
+  "city_part": "Vysočany",
+  "lat": 50.09983904012242,
+  "lon": 14.486120803170785,
+  "dist_km": 0.28,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 7025700,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 7025700,
+  "price_czk_per_sqm": 334557,
+  "deal_pct": 87,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -26480,7 +27897,7 @@
  "idnes-6b16a46fc601fdabbf0e71d6": {
   "id": "idnes-6b16a46fc601fdabbf0e71d6",
   "first_seen": "2026-12-07T21:56:31Z",
-  "last_seen": "2026-12-07T21:56:31Z",
+  "last_seen": "2026-12-08T11:01:52Z",
   "gone_at": null,
   "price_history": [
    {
@@ -26512,7 +27929,7 @@
   "electricity_estimated": true,
   "total_czk": 16000,
   "price_czk_per_sqm": 615,
-  "deal_pct": -18,
+  "deal_pct": -20,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
@@ -26728,6 +28145,139 @@
   "total_czk": 31500,
   "price_czk_per_sqm": 516,
   "deal_pct": -13,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": null,
+  "house_class_source": null,
+  "garage": null,
+  "parking": null
+ },
+ "idnes-6b17b536ddd7e0261b00f389": {
+  "id": "idnes-6b17b536ddd7e0261b00f389",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 12550000,
+    "total_czk": 12550000
+   }
+  ],
+  "url": "https://reality.idnes.cz/detail/prodej/byt/praha/6b17b536ddd7e0261b00f389/",
+  "source": "idnes",
+  "title": "Prodej bytu 3+kk 80 m²",
+  "transaction_type": "prodej",
+  "disposition": "3+kk",
+  "floor_area_sqm": 80.0,
+  "street": null,
+  "locality": "Praha 3 - Vysočany",
+  "city_part": "Vysočany",
+  "lat": null,
+  "lon": null,
+  "dist_km": null,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "price_czk": 12550000,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 12550000,
+  "price_czk_per_sqm": 156875,
+  "deal_pct": -16,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": "novostavba",
+  "house_class_source": "popis",
+  "garage": null,
+  "parking": null
+ },
+ "idnes-6b17c5209304d708630027ea": {
+  "id": "idnes-6b17c5209304d708630027ea",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [],
+  "url": "https://reality.idnes.cz/detail/prodej/byt/praha-13-husnikova/6b17c5209304d708630027ea/",
+  "source": "idnes",
+  "title": "Prodej bytu 3+1 70 m²",
+  "transaction_type": "prodej",
+  "disposition": "3+1",
+  "floor_area_sqm": 70.0,
+  "street": "Husníkova",
+  "locality": "Husníkova, Praha 5 - Stodůlky",
+  "city_part": "Stodůlky",
+  "lat": 50.04798472173826,
+  "lon": 14.341718814666251,
+  "dist_km": 1.99,
+  "pod_harfou": false,
+  "area": "jinonice",
+  "scope": "core",
+  "price_czk": null,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": null,
+  "price_czk_per_sqm": null,
+  "deal_pct": null,
+  "deal_outlier": false,
+  "exclude_from_stats": false,
+  "house_class": "panel",
+  "house_class_source": "popis",
+  "garage": null,
+  "parking": null
+ },
+ "idnes-6b17e09acd9ce88bd407282b": {
+  "id": "idnes-6b17e09acd9ce88bd407282b",
+  "first_seen": "2026-12-08T11:01:52Z",
+  "last_seen": "2026-12-08T11:01:52Z",
+  "gone_at": null,
+  "price_history": [
+   {
+    "at": "2026-12-08",
+    "price_czk": 5908000,
+    "total_czk": 5908000
+   }
+  ],
+  "url": "https://reality.idnes.cz/detail/prodej/byt/praha-8-na-kopecku/6b17e09acd9ce88bd407282b/",
+  "source": "idnes",
+  "title": "Prodej bytu 1+kk 28 m²",
+  "transaction_type": "prodej",
+  "disposition": "1+kk",
+  "floor_area_sqm": 28.0,
+  "street": "Na kopečku",
+  "locality": "Na kopečku, Praha 8 - Libeň",
+  "city_part": "Libeň",
+  "lat": 50.099693,
+  "lon": 14.471509999999999,
+  "dist_km": 1.32,
+  "pod_harfou": false,
+  "area": "vysocany",
+  "scope": "core",
+  "relist_of": {
+   "id": 926249036,
+   "verdict": "same",
+   "text_similarity": 0.94,
+   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/926249036",
+   "first_seen": "2026-11-23T14:35:10Z",
+   "gone_at": "2026-12-01T16:02:23Z",
+   "price_czk": 5908000,
+   "listed_since": "2026-11-23T14:35:10Z"
+  },
+  "price_czk": 5908000,
+  "fees_czk": null,
+  "fees_missing": true,
+  "fees_source": null,
+  "electricity_czk": null,
+  "electricity_estimated": false,
+  "total_czk": 5908000,
+  "price_czk_per_sqm": 211000,
+  "deal_pct": -1,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": null,
