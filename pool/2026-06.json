@@ -2,7 +2,7 @@
  "1022903116": {
   "id": "1022903116",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T03:04:32Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2558,7 +2558,7 @@
  "1570738252": {
   "id": "1570738252",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2598,7 +2598,7 @@
   "fees_source": null,
   "source": "sreality",
   "dist_km": 1.31,
-  "deal_pct": -10,
+  "deal_pct": -9,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 6,
@@ -2756,7 +2756,7 @@
  "1656258636": {
   "id": "1656258636",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2847,7 +2847,7 @@
   "id": "1660416076",
   "first_seen": "2026-06-28T20:00:38Z",
   "last_seen": "2026-12-10T03:04:32Z",
-  "gone_at": null,
+  "gone_at": "2026-12-11T10:25:49Z",
   "price_history": [
    {
     "at": "2026-06-28",
@@ -2929,8 +2929,8 @@
   "edited": "2026-12-06",
   "since": "2026-06-26",
   "area": "vysocany",
-  "gone_last_price_czk": 12000000,
-  "gone_last_total_czk": 12000000,
+  "gone_last_price_czk": 11650000,
+  "gone_last_total_czk": 11650000,
   "resurrected_at": "2026-11-29T22:48:37Z",
   "house_class": "novostavba",
   "house_class_source": "stav",
@@ -2979,7 +2979,7 @@
  "1711312972": {
   "id": "1711312972",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T03:04:32Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -3991,7 +3991,7 @@
  "2062331980": {
   "id": "2062331980",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4836,13 +4836,18 @@
  "2295116620": {
   "id": "2295116620",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
     "at": "2026-06-28",
     "price_czk": 9790000,
     "total_czk": null
+   },
+   {
+    "at": "2026-12-11",
+    "price_czk": 9290000,
+    "total_czk": 9290000
    }
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2295116620",
@@ -4854,8 +4859,8 @@
   "locality": "Za Krejcárkem, Vysočany, Praha",
   "city_part": "Vysočany",
   "pod_harfou": false,
-  "price_czk": 9790000,
-  "price_czk_per_sqm": 141884,
+  "price_czk": 9290000,
+  "price_czk_per_sqm": 134638,
   "backfilled": true,
   "lat": 50.09711975495891,
   "lon": 14.480230869168489,
@@ -4865,15 +4870,15 @@
   "fees_missing": false,
   "electricity_czk": null,
   "electricity_estimated": false,
-  "total_czk": 9790000,
+  "total_czk": 9290000,
   "garage": false,
   "parking": false,
   "fees_source": "field",
   "source": "sreality",
   "dist_km": 0.75,
-  "deal_pct": -28,
+  "deal_pct": -31,
   "deal_outlier": false,
-  "price_old_czk": null,
+  "price_old_czk": 9790000,
   "building_condition": 1,
   "building_condition_name": "Velmi dobrý",
   "is_new_building": false,
@@ -4897,15 +4902,15 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 31633,
-  "edited": "2026-08-10",
+  "views": 43934,
+  "edited": "2026-12-11",
   "since": "2025-06-03",
   "parking_state": "none",
   "parking_price_czk": null,
   "exclude_from_stats": false,
   "area": "vysocany",
   "house_class": "novostavba",
-  "house_class_source": "popis",
+  "house_class_source": "kolaudace",
   "scope": "core"
  },
  "2303853388": {
@@ -5673,7 +5678,7 @@
  "2498511692": {
   "id": "2498511692",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -5708,7 +5713,7 @@
   "fees_source": "text",
   "source": "sreality",
   "dist_km": 1.27,
-  "deal_pct": 11,
+  "deal_pct": 9,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 1,
@@ -6775,7 +6780,7 @@
  "2864615500": {
   "id": "2864615500",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7004,7 +7009,7 @@
  "290865996": {
   "id": "290865996",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7039,7 +7044,7 @@
   "fees_source": null,
   "source": "sreality",
   "dist_km": 1.47,
-  "deal_pct": -10,
+  "deal_pct": -9,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 2,
@@ -7137,7 +7142,7 @@
  "2960737100": {
   "id": "2960737100",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7226,7 +7231,7 @@
  "299324236": {
   "id": "299324236",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/299324236",
@@ -7628,7 +7633,7 @@
  "3173163084": {
   "id": "3173163084",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7668,7 +7673,7 @@
   "fees_source": null,
   "source": "sreality",
   "dist_km": 1.88,
-  "deal_pct": 7,
+  "deal_pct": 8,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 4,
@@ -8250,7 +8255,7 @@
  "3327627340": {
   "id": "3327627340",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8592,7 +8597,7 @@
  "3448762444": {
   "id": "3448762444",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -8627,7 +8632,7 @@
   "fees_source": "note",
   "source": "sreality",
   "dist_km": 1.11,
-  "deal_pct": -8,
+  "deal_pct": -9,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 2,
@@ -9372,7 +9377,7 @@
  "3791143756": {
   "id": "3791143756",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9461,7 +9466,7 @@
  "3807547468": {
   "id": "3807547468",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9501,7 +9506,7 @@
   "fees_source": null,
   "source": "sreality",
   "dist_km": 1.61,
-  "deal_pct": 30,
+  "deal_pct": 31,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 1,
@@ -11372,7 +11377,7 @@
  "4265243212": {
   "id": "4265243212",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11690,7 +11695,7 @@
  "472662860": {
   "id": "472662860",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T03:04:32Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11767,7 +11772,7 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 21955,
+  "views": 22467,
   "edited": "2026-10-21",
   "since": "2026-03-25",
   "scope": "fringe"
@@ -12451,7 +12456,7 @@
  "67654476": {
   "id": "67654476",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13378,7 +13383,7 @@
  "934019660": {
   "id": "934019660",
   "first_seen": "2026-06-28T20:00:38Z",
-  "last_seen": "2026-12-10T03:04:32Z",
+  "last_seen": "2026-12-11T10:25:49Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13439,7 +13444,7 @@
   "elevator": null,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 102128,
+  "views": 102443,
   "edited": "2026-10-31",
   "since": "2025-03-04",
   "parking_state": "none",
