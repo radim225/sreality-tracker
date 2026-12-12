@@ -42,7 +42,7 @@
  "1028513868": {
   "id": "1028513868",
   "first_seen": "2026-07-09T17:49:12Z",
-  "last_seen": "2026-12-11T10:25:49Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -68,7 +68,7 @@
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/1028513868",
   "source": "sreality",
-  "title": "Pronájem bytu 1+kk 38 m²",
+  "title": "To rent apartment 1+kt 38 m²",
   "transaction_type": "pronajem",
   "disposition": "1+kk",
   "floor_area_sqm": 38.0,
@@ -330,7 +330,7 @@
  "1089462348": {
   "id": "1089462348",
   "first_seen": "2026-07-08T10:06:28Z",
-  "last_seen": "2026-12-11T10:25:49Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -375,7 +375,7 @@
   "floors_total": null,
   "backfilled": true,
   "dist_km": 2.12,
-  "deal_pct": -12,
+  "deal_pct": -13,
   "deal_outlier": false,
   "price_old_czk": 6399000,
   "building_condition": 6,
@@ -2750,7 +2750,7 @@
  "2665009228": {
   "id": "2665009228",
   "first_seen": "2026-07-27T17:29:31Z",
-  "last_seen": "2026-12-11T10:25:49Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2766,7 +2766,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/2665009228",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 35 m²",
+  "title": "For sale apartment 1+kt 35 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 35.0,
@@ -2871,7 +2871,7 @@
   "id": "2696716364",
   "first_seen": "2026-07-07T10:47:34Z",
   "last_seen": "2026-12-10T19:44:39Z",
-  "gone_at": null,
+  "gone_at": "2026-12-12T06:03:27Z",
   "price_history": [
    {
     "at": "2026-07-07",
@@ -4004,7 +4004,7 @@
  "3311853644": {
   "id": "3311853644",
   "first_seen": "2026-07-22T10:13:56Z",
-  "last_seen": "2026-12-11T10:25:49Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -6063,7 +6063,7 @@
  "45146188": {
   "id": "45146188",
   "first_seen": "2026-07-16T17:02:42Z",
-  "last_seen": "2026-12-11T10:25:49Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7233,7 +7233,7 @@
  "960421964": {
   "id": "960421964",
   "first_seen": "2026-07-09T10:47:27Z",
-  "last_seen": "2026-12-11T10:25:49Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7254,7 +7254,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/960421964",
   "source": "sreality",
-  "title": "Prodej bytu 1+kk 36 m²",
+  "title": "For sale apartment 1+kt 36 m²",
   "transaction_type": "prodej",
   "disposition": "1+kk",
   "floor_area_sqm": 36.0,
@@ -9381,7 +9381,7 @@
  "bez-1046325": {
   "id": "bez-1046325",
   "first_seen": "2026-07-17T14:55:13Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -9886,7 +9886,7 @@
  "bez-349115": {
   "id": "bez-349115",
   "first_seen": "2026-07-17T09:46:26Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11300,7 +11300,7 @@
  "bez-981957": {
   "id": "bez-981957",
   "first_seen": "2026-07-21T10:14:29Z",
-  "last_seen": "2026-12-10T19:44:39Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11317,6 +11317,11 @@
     "at": "2026-11-02",
     "price_czk": 6100000,
     "total_czk": 6100000
+   },
+   {
+    "at": "2026-12-12",
+    "price_czk": 6400000,
+    "total_czk": 6400000
    }
   ],
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/981957-nabidka-prodej-bytu-podebradska-praha",
@@ -11331,19 +11336,19 @@
   "lat": 50.1026895,
   "lon": 14.508437,
   "pod_harfou": false,
-  "price_czk": 6100000,
+  "price_czk": 6400000,
   "fees_czk": null,
   "fees_missing": true,
   "fees_source": null,
   "electricity_czk": null,
   "electricity_estimated": false,
-  "total_czk": 6100000,
-  "price_czk_per_sqm": 135556,
+  "total_czk": 6400000,
+  "price_czk_per_sqm": 142222,
   "garage": null,
   "parking": null,
   "backfilled": true,
   "dist_km": 1.36,
-  "deal_pct": -29,
+  "deal_pct": -26,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "house_class": "starsi",
@@ -14838,7 +14843,7 @@
  "idnes-6a2aca7dae30040b1a04a726": {
   "id": "idnes-6a2aca7dae30040b1a04a726",
   "first_seen": "2026-07-05T19:17:38Z",
-  "last_seen": "2026-12-11T10:25:49Z",
+  "last_seen": "2026-12-12T06:03:27Z",
   "gone_at": null,
   "price_history": [
    {
@@ -14861,8 +14866,8 @@
   "street": "Kolbenova",
   "locality": "Kolbenova, Praha 9 - Vysočany",
   "city_part": "Vysočany",
-  "lat": 50.1110459014537,
-  "lon": 14.512832017330823,
+  "lat": 50.111026297692725,
+  "lon": 14.512658767380113,
   "pod_harfou": false,
   "price_czk": 10762500,
   "fees_czk": null,
@@ -14875,7 +14880,7 @@
   "garage": null,
   "parking": null,
   "backfilled": true,
-  "dist_km": 2.07,
+  "dist_km": 2.06,
   "deal_pct": -2,
   "deal_outlier": false,
   "exclude_from_stats": false,
