@@ -4614,6 +4614,7 @@
   "lon": 14.370340590542202,
   "price_czk": 26490,
   "price_czk_per_sqm": 702,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Martina Tomášová",
   "source": "sreality",
   "street": "Jinonická",
@@ -5277,6 +5278,7 @@
    "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/x/72949836",
    "verdict": "same"
   },
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Václav Bureš",
   "source": "sreality",
   "street": "náměstí Dr. Václava Holého",
@@ -6491,6 +6493,48 @@
   "total_czk": 7950000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/1169240140"
+ },
+ "1169317964": {
+  "address": {
+   "distance_m": 14,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (14 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Drahobejlova 1215/28, Prosek"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Libeň",
+  "description": "K dlouhodobému pronájmu nabízím zcela nový, dosud neobývaný byt o dispozici 2+kk (62 m²) s prostorným balkonem, situovaný ve 3. nadzemním podlaží prémiového projektu MiDO Harfa v ulici Drahobejlova, Praha 9 – Libeň.\nByt je připraven k okamžitému nastěhování a je ideální pro jednotlivce nebo pár hledající komfortní bydlení v novostavbě.\n\nVybavení bytu:\nModerní kuchyňská linka se všemi spotřebiči (lednice, trouba, mikrovlnná trouba, myčka). Koupelna s pračkou.\nLokalita:\nProjekt se nachází ve vyhledávané lokalitě s vynikající dopravní dostupností a veškerou občanskou vybaveností v okolí. Pouhé 3 minuty pěšky na metro Českomoravská. \n\n\nMěsíční náklady:\nNájemné: 25 000 Kč\nZálohy na poplatky: 4 000 Kč + elektřina (převod na nájemce)\nParkování a sklep: 2 000 Kč (volitelné)\nVratná kauce: 40 000 Kč\npřímý majitel - provize se zde nehradí\nV případě zájmu o prohlídku nebo další informace mě neváhejte kontaktovat.",
+  "disposition": "2+kk",
+  "fees_czk": 4000,
+  "first_seen": "2026-12-07T21:56:31Z",
+  "floor_area_sqm": 62.0,
+  "floor_number": 3,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 1169317964,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtSTuIkTTxM/fc6a.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsR6aIkTUSv/6b08.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIQu9IkTUuO/a9a6.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCeXV2RtWIkTVG4/e7cf.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhPkmIkTVOm/ed7c.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": true,
+  "last_price_czk": 25000,
+  "lat": 50.10558079677805,
+  "locality": "Drahobejlova, Libeň, Praha",
+  "lon": 14.489385470247601,
+  "price_czk": 25000,
+  "price_czk_per_sqm": 492,
+  "source": "sreality",
+  "street": "Drahobejlova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtSTuIkTTxM/fc6a.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 2+kk 62 m²",
+  "total_czk": 30500,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1169317964"
  },
  "1169715276": {
   "address": {
@@ -8074,6 +8118,48 @@
   "total_czk": 15300,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/1206743116"
+ },
+ "1208115276": {
+  "address": {
+   "note": "Sreality uvádí jen ulici, číslo domu neznámé",
+   "precision": "street",
+   "source": "sreality-ulice",
+   "text": "Peroutkova"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "",
+  "description": "Bydlení, které nabízí mnohem více než jen vlastní byt.\n\nPředstavte si místo, kde si můžete ráno zacvičit ve fitness centru přímo v domě, během dne pracovat v příjemném lounge a večer relaxovat na zahradě s grilem. To vše v klidné části Prahy 5 s výbornou dostupností centra.\n\nNabízíme přímo od majitele k dlouhodobému pronájmu moderní, kompletně zařízené a prakticky řešené 1+kk o výměře 22,8 m² s vlastní sklepní kójí o velikosti 1,2 m² v oblíbeném rezidenčním komplexu V Bloku v ulici Peroutkova, Praha 5 – Jinonice, v lokalitě Malvazinky.\n\nJednotka se nachází ve zvýšeném přízemí nad úrovní terénu, s okny orientovanými na sever. Je čerstvě vymalovaná a připravená k okamžitému nastěhování.\n\nPromyšlený interiér – stačí si přinést osobní věci\n\nVelkou předností bytu je kvalitní nábytek vyrobený na míru, který maximálně využívá prostor a nabízí nadstandardní množství úložných prostor.\n\nKuchyňský kout: varná deska, lednice s mrazničkou, mikrovlnná trouba, osvětlení pracovní plochy, dostatek úložných prostor a praktický mobilní jídelní stolek.\n\nObytná a spánková část: postel s úložným prostorem a rozsáhlá sestava vestavěných skříní na míru.\n\nProstorná koupelna: sprchový kout, toaleta, umyvadl",
+  "disposition": "1+kk",
+  "fees_czk": 2500,
+  "first_seen": "2026-12-06T22:56:25Z",
+  "floor_area_sqm": 23.0,
+  "floor_number": 1,
+  "furnished": "ano",
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 1208115276,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLJqLIj6tiy/79f5.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapB6X1JJnBIj6tiy/5a06.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIOCNIj6ti4/3d59.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDnGE9Kg1Ij6ti7/b6b8.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtN3uIj6ti7/976d.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 15900,
+  "lat": 50.06082666649444,
+  "locality": "Peroutkova, Praha",
+  "lon": 14.381430501173112,
+  "price_czk": 15900,
+  "price_czk_per_sqm": 865,
+  "source": "sreality",
+  "street": "Peroutkova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLJqLIj6tiy/79f5.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 1+kk 23 m²",
+  "total_czk": 19900,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/1208115276"
  },
  "1208254540": {
   "address": {
@@ -12978,6 +13064,51 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/1321930828"
  },
+ "1324576844": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Pechlátova 334/1a, Radlice"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Radlice",
+  "description": "Hledáte klidné, světlé a komfortní bydlení s dobrou dostupností a přírodou doslova na dosah ruky? Nabízíme k pronájmu atraktivní podkrovní byt o dispozici 3+kk a celkové užitné ploše 81 m², který se nachází ve 4. patře udržovaného bytového domu s výtahem v klidné lokalitě Prahy 5.\r\n\r\nProč si toto bydlení zamilujete:\r\n• Dostatek denního světla: Byt je krásně prosluněný a vzdušný.\r\n• Moderní zázemí a připojení: V bytě je nově zaveden optický internet pro stabilní a rychlou práci či zábavu.\r\n• Skvělá dispozice: Nabízí dvě samostatné ložnice (19 m² a 14 m²) a prostorný obývací pokoj propojený s kuchyňským koutem (27 m²).\r\n• Příroda u domu: Obyvatelům domu je k dispozici společná zahrada s terasou a grilem, která navíc přímo navazuje na les – ideální pro relaxaci a odpočinek.\r\n• Parkování bez starostí: K bytu náleží vlastní garážové stání v 1. nadzemním podlaží budovy.\r\n\r\nDispozice a vybavení bytu:\r\n• Obývací část s kuchyní (27 m²): Moderní, plně vybavená kuchyňská linka disponuje všemi potřebnými spotřebiči (lednice, mrazák, el. trouba, sklokeramická varná deska, myčka) a navazuje na jídelní kout. Obývací část je vybavena vkusnou nábytkovou stěnou a sedací soupravou.\r\n• Hlavní ložnice ",
+  "disposition": "3+kk",
+  "fees_czk": 6500,
+  "first_seen": "2026-11-16T18:34:54Z",
+  "floor_area_sqm": 81.0,
+  "floor_number": 5,
+  "furnished": "castecne",
+  "gone_at": "2026-12-15T05:11:16Z",
+  "house_number": "334",
+  "id": 1324576844,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3whECNTnIYHdvq/f9ab.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TCEwoKa6eIYHdww/9073.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3RI9hhgIYHdyN/6d47.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TCl5yxBIQgIYHdzQ/6151.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TDMnNbBXVpIYHd0R/2a72.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 25000,
+  "lat": 50.0600471,
+  "locality": "Pechlátova, Radlice, Praha",
+  "lon": 14.3957558,
+  "price_czk": 25000,
+  "price_czk_per_sqm": 407,
+  "seller_name": "Petr Hanisch",
+  "source": "sreality",
+  "street": "Pechlátova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3whECNTnIYHdvq/f9ab.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 3+kk 81 m²",
+  "total_czk": 33000,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/1324576844"
+ },
  "1325404236": {
   "address": {
    "distance_m": 14,
@@ -13366,6 +13497,7 @@
   "lon": 14.37442929375788,
   "price_czk": 10000000,
   "price_czk_per_sqm": 142857,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Filip Petr",
   "source": "sreality",
   "street": "Lohniského",
@@ -19984,6 +20116,49 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1473060940"
  },
+ "1473221452": {
+  "address": {
+   "distance_m": 21,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (21 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Krškova 784/13, Praha 5"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Hlubočepy",
+  "description": "Nabízíme k prodeji útulnou garsonku v osobním vlastnictví v žádané lokalitě Prahy 5 Barrandov. Nachází se v panelovém domě ve velmi dobrém stavu a je situována v prvním zvýšeném podlaží, což zajišťuje snadný přístup. Parapet okna je cca 2,5 m nad zemí.\n\nLokalita je dobře propojena s centrem města díky dostupné hromadné dopravě, což z něj činí ideální volbu pro jednotlivce hledající vhodné bydlení v blízkosti veškeré občanské vybavenosti. Současně nabízí také příležitost pro investory hledající nemovitost s výhodnou polohou.\n\nS užitnou plochou 18 m² nabízí tento prostor kompaktní a ekonomické řešení bydlení. \nV katastru je garsoniéra zapsána jako nebytový  prostor, což lze případně překolaudovat na Ateliér, nebo ubytovací jednotku. Do ubytovací jednotky lze přihlásit trvalé bydliště.\n \nPokud uvažujete koupi na investici, je nebytový prostor výhodný ze dvou důvodů: \nPřípadný nájemník si tam nemůže přihlásit trvalé bydliště, tudíž je snadno vystěhovatelný, a nově krátkodobé pronájmy již nelze provozovat v bytových jednotkách. \n\nStav objektu je dobrý, což umožňuje okamžité nastěhování nebo možnost přizpůsobení podle Vašich představ. Měsíční poplatky činí 1770,- Kč včetně tepla a vody, ",
+  "disposition": "1+kk",
+  "fees_czk": 1770,
+  "first_seen": "2026-11-08T05:57:55Z",
+  "floor_area_sqm": 18.0,
+  "floor_number": 1,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 1473221452,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_ob_C/nPTQKDwGerDZzxhBVqDvQeSL/cdda.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_ob_A/nPvP7Dwxi2txZrBFpDrOSOt/88d9.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_ob_C/nPTQKDwGerCcp09BXMDvQSnM/c9c4.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_ob_A/kPxAuWMbDHD8ISbc6DrOYUP/a897.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_ob_C/nPTQKDwGerCpam3BY0DvQPog/10eb.png?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 3680000,
+  "lat": 50.03364414111941,
+  "locality": "Krškova, Hlubočepy, Praha",
+  "lon": 14.375935788813367,
+  "price_czk": 3680000,
+  "price_czk_per_sqm": 204444,
+  "seller_name": "Ivana Paťhová",
+  "source": "sreality",
+  "street": "Krškova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_ob_C/nPTQKDwGerDZzxhBVqDvQeSL/cdda.png?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 1+kk 18 m²",
+  "total_czk": 3680000,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/1473221452"
+ },
  "1473278028": {
   "address": {
    "note": "číslo domu uvedené v popisu inzerátu",
@@ -21413,6 +21588,7 @@
   "lon": 14.482957103127738,
   "price_czk": 23000,
   "price_czk_per_sqm": 615,
+  "returned_at": "2026-12-15T05:09:43Z",
   "source": "sreality",
   "street": "Hartigova",
   "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkB87eWDXUqIRB9to/96d5.jpeg?fl=res,400,400,1|shr,,20|webp,60",
@@ -22760,36 +22936,39 @@
    {
     "gone_at": "2026-10-20T20:09:54Z",
     "returned_at": "2026-10-31T19:34:32Z"
+   },
+   {
+    "gone_at": "2026-11-23T14:36:45Z",
+    "returned_at": "2026-11-25T00:43:55Z"
    }
   ],
   "first_seen": "2026-09-24T23:14:19Z",
   "floor_area_sqm": 72.0,
   "floor_number": 5,
   "furnished": "ne",
-  "gone_at": "2026-11-23T14:36:45Z",
+  "gone_at": "2026-12-15T05:11:16Z",
   "house_number": "517",
   "id": 1535320140,
   "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qF_E/nCR9NVflLBkdq1FgeH6glFb/0cc2.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
    "https://d18-a.sdn.cz/d_18/c_img_qF_D/nOdL4BtPEyD4lWfBw7H3Spoj/7068.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
    "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKRBOXzTHBqH3Spo6/4688.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
    "https://d18-a.sdn.cz/d_18/c_img_qF_D/nOdL4BtPEyC2Er4UTH3SppQ/1a14.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKREBG8FCVrH3Sppk/8439.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKRZSJdEZPH3Spp3/d588.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+   "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKREBG8FCVrH3Sppk/8439.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
   ],
   "is_new_building": false,
-  "last_price_czk": 8500000,
+  "last_price_czk": 8100000,
   "lat": 50.082052525,
   "locality": "Počernická, Malešice, Praha",
   "lon": 14.4999406473035,
-  "price_czk": 8500000,
-  "price_czk_per_sqm": 118056,
-  "returned_at": "2026-11-25T00:43:55Z",
+  "price_czk": 8100000,
+  "price_czk_per_sqm": 112500,
   "seller_name": "Vladislav Potočník",
   "source": "sreality",
   "street": "Počernická",
-  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qF_D/nOdL4BtPEyD4lWfBw7H3Spoj/7068.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qF_E/nCR9NVflLBkdq1FgeH6glFb/0cc2.jpeg?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Prodej bytu 3+1 72 m²",
-  "total_czk": 8500000,
+  "total_czk": 8100000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/x/1535320140"
  },
@@ -29020,6 +29199,7 @@
   "lon": 14.36556317005323,
   "price_czk": 12600000,
   "price_czk_per_sqm": 128571,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Filip Petr",
   "source": "sreality",
   "street": "Bochovská",
@@ -43422,6 +43602,58 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/19791948"
  },
+ "1981702220": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Křižíkova 537/83, Karlín"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Karlín",
+  "description": "Nájemce neplatí provizi. Není vhodně ke splubydlení. Nabízím k dlouhodobému pronájmu prostorný byt 2+1 o rozloze 75m2 v 1. patře udržovaného domu s výtahem v dnešních dnech patrně v jedné z nejpopulárnějších pražských čtvrtí - Karlín, hned u metra Křižíkova.  Komplet nová, moderní okna, na podlahách dřevěné parkety kombinované s dlažbou v exponovaných místech. V kuchyni najdete elektrický sporák, sklokeramickou varnou desku, odsavač par. Veškeré další spotřebiče jsou zcela v režii nájemce. Jeden z  pokojů má výhled do ulice, druhý pokoj a další místnost s kuchyní zase do klidného vnitrobloku. Za okny jsou vzrostlé stromy, jejichž koruny nabízejí úžasnou atmosféru a v létě stín k nezaplacení. Za rohem vstup do metra Křižíkova, dále zastávka tramvaje, naproti domu supermarket Albert, za rohem Billa a Lidl. V okolí nespočet kaváren, restaurací, barů. Nedaleko parky- Kaizlovy sady, Karlínské náměstí, Vítkov. Volné ihned. Pro snadnější orientaci v prostoru doporučím spustit virtuální prohlídku, která je k dispozici na vybraných realitních serverech v galerii fotografií..\r\nNájemné 25.000,- + 3.100,-služby,- (teplo, teplá voda, voda, odvoz odpadu, výtah......) +  1.300,-/další osoba + ele",
+  "disposition": "2+1",
+  "fees_czk": 3100,
+  "first_seen": "2026-12-01T16:00:46Z",
+  "floor_area_sqm": 75.0,
+  "floor_number": 2,
+  "furnished": "ne",
+  "gone_at": "2026-12-15T05:11:16Z",
+  "house_number": "537",
+  "id": 1981702220,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpDpcZLDUGIlC9Bs/2e8c.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCpx1yDUoIlC9CR/abfe.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LCohZ6UCIlC9Cv/5d63.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpkpAJDECIlC9DS/59ea.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJ33UB66IlC9Dr/9613.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 25000,
+  "lat": 50.092987742968,
+  "locality": "Křižíkova, Karlín, Praha",
+  "lon": 14.4527165248321,
+  "price_czk": 25000,
+  "price_czk_per_sqm": 395,
+  "relisted_as": {
+   "id": 3176423500,
+   "linked_at": "2026-12-15T05:09:43Z",
+   "text_similarity": 0.89,
+   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/3176423500",
+   "verdict": "same"
+  },
+  "seller_name": "Jiří Pospíšil",
+  "source": "sreality",
+  "street": "Křižíkova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpDpcZLDUGIlC9Bs/2e8c.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 2+1 75 m²",
+  "total_czk": 29600,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/1981702220"
+ },
  "1981800524": {
   "address": {
    "distance_m": 0,
@@ -45676,6 +45908,7 @@
   "lon": 14.47913643261551,
   "price_czk": 26000,
   "price_czk_per_sqm": 377,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Karolína Freyová",
   "source": "sreality",
   "street": "V mezihoří",
@@ -53431,11 +53664,17 @@
   "city_part": "",
   "description": "Nabídka pronájmu bytu 2+kk, velikosti 42m3, který se nachází v 5.patře v cihlovém domě bez výtahu v lokalitě Praha 9 - Vysočany, ulice Českomoravská.\nV tomto bytě s orientací do vnitrobloku je obývací pokoj s kuchyňským koutem, ložnice, koupelna s vanou a toaletou a komora.\nV okolí je veškerá vybavenost, OC Harfa 5 minut, tramvajová a autobusová zastávka, vlakové nádraží Praha - Vysočany přímo před domem.\nByt bude k nastěhování od 1.12.2026.\nPro více informací a možnost prohlídky nás kontaktujte.",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-11-14T11:33:54Z",
+    "returned_at": "2026-11-16T06:19:59Z"
+   }
+  ],
   "fees_czk": 600,
   "first_seen": "2026-10-23T13:31:24Z",
   "floor_area_sqm": 42.0,
   "floor_number": 4,
-  "gone_at": "2026-11-14T11:33:54Z",
+  "gone_at": "2026-12-15T05:11:16Z",
   "id": 2222915660,
   "images": [
    "https://d18-a.sdn.cz/d_18/c_img_qG_D/nCXhmtHPUD8nezLKcIKAEwR/4bb5.mpo?fl=res,800,800,1|shr,,20|jpg,80",
@@ -53451,7 +53690,6 @@
   "lon": 14.489886041196051,
   "price_czk": 17990,
   "price_czk_per_sqm": 478,
-  "returned_at": "2026-11-16T06:19:59Z",
   "seller_name": "Invest Zákaznická linka",
   "source": "sreality",
   "street": "Českomoravská",
@@ -60438,6 +60676,48 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/2362581068"
  },
+ "2362994764": {
+  "address": {
+   "distance_m": 28,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (28 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Olgy Havlové 2902/19, Žižkov"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Žižkov",
+  "description": "Nabízíme k prodeji velmi příjemný byt o dispozici 2+kk v moderním cihlovém bytovém domě v atraktivní lokalitě Prahy 3, v ulici Olgy Havlové.\n\nByt o užitné ploše 47 m² nabízí něco, co se v pražských bytech jen tak nevidí – vlastní zahrádku o rozloze 51 m² s terasou o velikosti 5 m². Díky tomuto spojení poskytuje příjemné městské bydlení s benefitem vlastního venkovního prostoru, který můžete využívat po většinu roku.\n\nZahrádka nabízí dostatek prostoru pro odpočinek, posezení s rodinou a přáteli, vlastní zeleň nebo třeba malý nafukovací bazének pro děti. Je zde také možnost umístění pergoly, jejíž instalace již byla předběžně schválena.\n\nZa plotem zahrádky je vysazena další zeleň, která nezabírá její užitnou plochu a postupně vytvoří přirozený živý plot. Ten poskytne ještě více soukromí a příjemnou zelenou kulisu.\n\nTento byt si lze snadno představit jako první společný domov mladé rodiny. Děti zde mohou vyrůstat s možností trávit čas venku, hrát si na vlastní zahradě, užívat si letní dny u bazénku a být v bezprostředním kontaktu s přírodou, aniž by rodina musela opouštět město.\n\nZahrádka může být také příjemným prostorem pro domácí mazlíčky, kteří zde budou mít místo k pohybu a odpoč",
+  "disposition": "2+kk",
+  "first_seen": "2026-11-10T21:56:53Z",
+  "floor_area_sqm": 47.0,
+  "floor_number": 1,
+  "furnished": "ne",
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 2362994764,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCfcGaFaHGIUoeL9/c6bb.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkBQkMFK3W3IUoeEF/caec.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDrngKB3g3IUoeFJ/6929.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkB87eWFmO1IUoeFN/73d6.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDrngKB3gzIUoeDo/df32.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 10890000,
+  "lat": 50.088695824226576,
+  "locality": "Olgy Havlové, Žižkov, Praha",
+  "lon": 14.482841195461594,
+  "price_czk": 10890000,
+  "price_czk_per_sqm": 231702,
+  "source": "sreality",
+  "street": "Olgy Havlové",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCfcGaFaHGIUoeL9/c6bb.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 2+kk 47 m²",
+  "total_czk": 10890000,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2362994764"
+ },
  "2364244044": {
   "address": {
    "distance_m": 13,
@@ -61557,6 +61837,7 @@
   "lon": 14.347659,
   "price_czk": 23900,
   "price_czk_per_sqm": 557,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Vladimír Ullmann",
   "source": "sreality",
   "street": "Pod stolovou horou",
@@ -68112,6 +68393,7 @@
   "lon": 14.485123315326987,
   "price_czk": 9768000,
   "price_czk_per_sqm": 187846,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Ing. Jakub Šťastný",
   "source": "sreality",
   "street": "Prosecká",
@@ -71283,6 +71565,7 @@
   "lon": 14.3865737883,
   "price_czk": 12000000,
   "price_czk_per_sqm": 206897,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Martina Mašková",
   "source": "sreality",
   "street": "Radlická",
@@ -71624,6 +71907,13 @@
   "lon": 14.479133,
   "price_czk": 8390000,
   "price_czk_per_sqm": 131094,
+  "relisted_as": {
+   "id": 2544197708,
+   "linked_at": "2026-12-15T05:09:43Z",
+   "text_similarity": 1.0,
+   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/2544197708",
+   "verdict": "same"
+  },
   "seller_name": "Petr Janíček",
   "source": "sreality",
   "street": "U Balabenky",
@@ -73765,6 +74055,7 @@
   "lon": 14.475188342998218,
   "price_czk": 22000,
   "price_czk_per_sqm": 427,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Karolína Freyová",
   "source": "sreality",
   "street": "náměstí Dr. Václava Holého",
@@ -80263,6 +80554,7 @@
   "lon": 14.50909312047825,
   "price_czk": 22900000,
   "price_czk_per_sqm": 169630,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Andrei Drozdov",
   "source": "sreality",
   "street": "Mezitraťová",
@@ -80676,6 +80968,50 @@
   "total_czk": 8190000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/2831839308"
+ },
+ "2833735756": {
+  "address": {
+   "distance_m": 9,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (9 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "V Roháčích 103/24, Jinonice"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Jinonice",
+  "description": "Nabízíme k pronájmu světlý a prakticky řešený byt o dispozici 1+kk a užitné ploše 24 m², situovaný ve 3. patře bytového domu bez výtahu v klidné části Prahy 5 – Jinonice.\r\nByt se nachází v podkroví, před pěti lety prošel kompletní rekonstrukcí a je ve výborném technickém stavu. Díky jižní orientaci nabízí dostatek přirozeného denního světla. Dispozice zahrnuje obytný prostor s kuchyňským koutem, spací zónu a koupelnu se sprchovým koutem a toaletou. Kuchyňská linka je vybavena vestavěnou lednicí, indukční varnou deskou, troubou a pračkou. Byt se pronajímá částečně zařízený a je vhodný zejména pro jednotlivce.\r\nVelkou výhodou je dopravní dostupnost – stanice metra B Jinonice a Nové Butovice se nacházejí v docházkové vzdálenosti. V okolí je kompletní občanská vybavenost včetně obchodů, restaurací a sportovišť. K aktivnímu odpočinku vybízí nedaleké Prokopské a Dalejské údolí.\r\nMěsíční nájemné činí 14 500 Kč, zúčtovatelné zálohy na služby a energie 4 460 Kč včetně elektřiny a vytápění. Za předchozí rok činil přeplatek na zálohách přibližně 20 000 Kč. Vratná kauce je stanovena na 25 000 Kč.\r\nByt je k dispozici ihned. Preferujeme dlouhodobý pronájem, nekuřáky a zájemce bez domácích mazlíč",
+  "disposition": "1+kk",
+  "fees_czk": 4460,
+  "first_seen": "2026-12-10T03:04:32Z",
+  "floor_area_sqm": 24.0,
+  "floor_number": 3,
+  "furnished": "castecne",
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 2833735756,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LDdvbMFxaIlljqc/c0e3.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCpx1yFDIIlljrR/9fa7.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LDdvbMFtHIlljsS/8fdb.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJ33UBDhyIlljtF/b281.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpDpcZLGPTIlljt2/e200.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 14500,
+  "lat": 50.0530183083035,
+  "locality": "V Roháčích, Jinonice, Praha",
+  "lon": 14.3618115057069,
+  "price_czk": 14500,
+  "price_czk_per_sqm": 852,
+  "seller_name": "Viktor Skoczek",
+  "source": "sreality",
+  "street": "V Roháčích",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LDdvbMFxaIlljqc/c0e3.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 1+kk 24 m²",
+  "total_czk": 20460,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/2833735756"
  },
  "2833981516": {
   "address": {
@@ -84768,6 +85104,47 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/293744716"
  },
+ "2939314252": {
+  "address": {
+   "distance_m": 40,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (40 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Počernická 222/39, Malešice"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "",
+  "description": "Jako přímý vlastník nabízím k prodeji byt v osobním vlastnictví o dispozici 2+1 a výměře 50 m² v ulici Počernická v pražských Malešicích. Byt se nachází ve 3. patře cihlového bytového domu bez výtahu, ve kterém je celkem pouze devět bytových jednotek.\n\nDispozici bytu tvoří dva neprůchozí pokoje, samostatná kuchyně, koupelna se sprchovým koutem a samostatné WC. Kuchyně je vybavena kuchyňskou linkou s elektrickou varnou deskou. V obytných místnostech jsou položeny koberce, v kuchyni a koupelně keramická dlažba.\n\nByt je v udržovaném stavu a nabízí možnost postupné modernizace podle představ nového majitele. Díky dvěma neprůchozím pokojům je vhodný jak pro vlastní bydlení, tak pro investiční využití s následným pronájmem.\n\nVytápění i ohřev teplé vody jsou řešeny centrálně v rámci domu. Měsíční náklady na bydlení pro dvě osoby činí přibližně 5 000 Kč. K bytu náleží sklep. Parkování je možné před domem v rámci modrých parkovacích zón.\n\nMalešice nabízejí velmi dobrou občanskou vybavenost i dopravní dostupnost. V lokalitě se nacházejí supermarkety Lidl a Billa, menší obchody, restaurace, kavárny, mateřské a základní školy, pošta, lékárny i Poliklinika Malešice. Pro procházky, sport a volno",
+  "disposition": "2+1",
+  "first_seen": "2026-12-07T21:56:31Z",
+  "floor_area_sqm": 50.0,
+  "floor_number": 3,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 2939314252,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIN6xIj1r0Q/39e2.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKP8XIj1r10/7a47.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkB3Uh3NjrIj1r1W/c086.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBJJGeNdOIj1r1W/6a81.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIOAVIj1r10/35bf.png?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 7900000,
+  "lat": 50.08131714025764,
+  "locality": "Počernická, Praha",
+  "lon": 14.49610577952276,
+  "price_czk": 7900000,
+  "price_czk_per_sqm": 158000,
+  "source": "sreality",
+  "street": "Počernická",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIN6xIj1r0Q/39e2.png?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 2+1 50 m²",
+  "total_czk": 7900000,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/x/2939314252"
+ },
  "2939625548": {
   "address": {
    "distance_m": 0,
@@ -85358,6 +85735,7 @@
   "lon": 14.510686,
   "price_czk": 8970200,
   "price_czk_per_sqm": 213576,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Vendula Hlaváčová",
   "source": "sreality",
   "street": "Kolbenova",
@@ -95992,6 +96370,45 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2B1/x/3193466956"
  },
+ "3194249292": {
+  "address": {
+   "distance_m": 26,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (26 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Běhounkova 2461/31, Praha 13"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Stodůlky",
+  "description": "Představujeme Vám vzdušný a slunný byt o dispozici 3+1, situovaný v 6. nadzemním podlaží (z 8) dobře udržovaného, bezbariérového a zatepleného domu v žádané lokalitě Praha 5 – Stodůlky. Byt prošel rekonstrukcí a je připraven k okamžitému nastěhování.\nDispozice a prostorové uspořádání\n\nByt se vyznačuje velmi praktickým a logickým půdorysem, který maximalizuje využitelnost prostoru a nabízí soukromí díky dvěma samostatným, neprůchozím pokojům. Z centrální předsíně o velikosti 12,8 m² je přímo přístupný každý pokoj i obývací prostor, což zajišťuje ideální dispozici.\n\nSrdcem domova je světlý obývací pokoj (18,27 m²), který plynule navazuje na kuchyň (10,9 m²). Kuchyň nabízí dostatek prostoru pro umístění jídelního stolu vedle kuchyňské linky a je vybavena myčkou na nádobí a plynovým sporákem Gorenje s elektrickou troubou. Z obývacího pokoje je přístup na prosklenou lodžii o velikosti 7 m², ideální pro ranní kávu nebo večerní relaxaci. Dva samostatné pokoje o shodné výměře 12,48 m² poskytují flexibilitu pro využití jako ložnice, pracovny nebo pokoje pro hosty. Koupelna je vybavena sprchovým koutem a stejně jako samostatné WC  je provedena ve zděném jádru, což oceníte zejména z hlediska ",
+  "disposition": "3+1",
+  "first_seen": "2026-12-13T00:08:27Z",
+  "floor_area_sqm": 74.0,
+  "floor_number": 6,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 3194249292,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24PBDInbov8/f2f1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LDjyILMiiInbo43/39a5.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCpx1yPkXInbpQr/6fd4.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJBwCAwON0InbpUP/35b9.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpvQvbPSVInbpZI/ba00.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": null,
+  "lat": 50.05383799838795,
+  "locality": "Běhounkova, Stodůlky, Praha",
+  "lon": 14.340899308737885,
+  "seller_name": "JUDr. Alice Šimůnková Tobiášová, MBA",
+  "source": "sreality",
+  "street": "Běhounkova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24PBDInbov8/f2f1.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 3+1 74 m²",
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/x/3194249292"
+ },
  "3194761292": {
   "address": {
    "note": "Sreality uvádí jen ulici, číslo domu neznámé",
@@ -100893,32 +101310,43 @@
    "source": "nominatim",
    "text": "Počernická 222/39, Malešice"
   },
+  "address_exact": false,
   "approx_location": false,
   "area": "vysocany",
   "city_part": "Malešice",
+  "description": "K dlouhodobému pronájmu nabízím byt o dispozici 3+1 s užitnou plochou 72,9 m² + balkon 3m² + sklepní kóje, který se nachází v 2. nadzemním podlaží panelového domu se dvěma výtahy v pražských Malešicích, v ulici Počernická. Lokalita nabízí příjemné spojení městského bydlení, dobré dopravní dostupnosti a blízkosti zeleně. Autobusem se dostanete přibližně za 5 minut ke stanici metra A – Želivského.\r\nByt bude k dipozici od 1.1.2027.\r\n\r\nDispozice a vybavení bytu\r\nByt je prakticky řešený a nabízí tři samostatné, neprůchozí pokoje, které lze využít jako obývací pokoj, ložnici a další pokoj například pro děti nebo jako pracovnu. Kuchyně je vybavena kuchyňskou linkou jejíž součástí je plynová varná deska, elektrická trouba a digestoř, a také lednice.\r\n\r\nDalší zázemí tvoří:\r\n\r\n- samostatná toaleta,\r\n- koupelna se sprchovým koutem a přípojkou na pračku,\r\n- vstupní chodba s vestavěnými úložnými skříněmi,\r\n- balkon je přístupný z ložnice.\r\nNa všech oknech jsou instalovány vnitřní žaluzie. Dětský pokoj, který je orientovaný na východ, má navíc elektrické venkovní rolety.\r\nByt se pronajímá částečně zařízený, konkrétní rozsah vybavení je možné dohodnout.\r\n\r\nTechnický stav a příslušenství\r\nV bytě p",
   "disposition": "3+1",
+  "episodes": [
+   {
+    "gone_at": "2026-12-08T23:42:17Z",
+    "returned_at": "2026-12-11T10:25:49Z"
+   }
+  ],
   "fees_czk": 4100,
   "first_seen": "2026-12-04T10:29:24Z",
   "floor_area_sqm": 73.0,
-  "gone_at": "2026-12-08T23:42:17Z",
+  "floor_number": 2,
+  "furnished": "castecne",
+  "gone_at": "2026-12-15T05:11:16Z",
   "id": 3315036236,
   "images": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBH1sb0NuIe9Qll/c91c.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDo0pq8WKIe9QmO/a17a.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8ClOypBFGaIe9QnO/f75e.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBSIouCWIxIe9QoJ/d406.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BjpueBSHNIe9QpG/5577.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpvQvbLeeImnjVp/88c2.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LC4aFmI8XImnjWi/4dc1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJWnKMK1KImnjXh/24f0.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJWnKMKukImnjYe/c9a3.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LC4qDmLZIImnjZW/344e.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
   ],
+  "is_new_building": false,
   "last_price_czk": 28000,
   "lat": 50.0813171402576,
   "locality": "Počernická, Malešice, Praha",
   "lon": 14.4961057795228,
   "price_czk": 28000,
   "price_czk_per_sqm": 460,
-  "returned_at": "2026-12-11T10:25:49Z",
+  "seller_name": "Ing. Monika Babulicová",
   "source": "sreality",
   "street": "Počernická",
-  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBH1sb0NuIe9Qll/c91c.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpvQvbLeeImnjVp/88c2.jpeg?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Pronájem bytu 3+1 73 m²",
   "total_czk": 33600,
   "transaction_type": "pronajem",
@@ -108577,6 +109005,13 @@
   "lon": 14.4750249,
   "price_czk": 19500,
   "price_czk_per_sqm": 996,
+  "relisted_as": {
+   "id": "idnes-6b11c372e91a6c9daa0db138",
+   "linked_at": "2026-12-15T05:09:43Z",
+   "text_similarity": 0.93,
+   "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-3-hartigova/6b11c372e91a6c9daa0db138/",
+   "verdict": "same"
+  },
   "seller_name": "Andrea Hronová",
   "source": "sreality",
   "street": "Hartigova",
@@ -109684,31 +110119,36 @@
   "approx_location": false,
   "area": "vysocany",
   "city_part": "Vysočany",
-  "description": "Nový byt 3+kk v Rezidenci Spojovací ve Vysočanech.  Vstupní chodba, samostatná toaleta, dvě samostatné ložnice, koupelna s vanou, prostorný obývací pokoj s kuchyňským koutem a balkonem. Podlahové topení. K bytu patří sklep. Dvě garážová stání k dispozici nejsou zahrnuty v ceně. Pro smluvení prohlídky prosím volejte.",
+  "description": "Nový byt 3+kk v Rezidenci Spojovací ve Vysočanech.  Prodej nového bytu 3+kk s balkonem a sklepem v Rezidenci Spojovací, Praha 9 – Vysočany\r\n\r\nPodlahová plocha 86,30 m² · balkon 4,98 m² · možnost dvou garážových stání\r\n\r\nObývací pokoj s kuchyní o téměř 33 m², dvě samostatné ložnice a balkon přístupný přímo z obytné části. V Rezidenci Spojovací nabízíme nový byt, ve kterém je místo pro velký jídelní stůl, rodinnou pohovku i klidnou práci za zavřenými dveřmi.\r\n\r\nByt se nachází ve 2. nadzemním podlaží a jeho vnitřní užitná plocha činí 81,62 m². Obě ložnice jsou velikostně vyrovnané – mají 14,17 a 13,87 m². Druhý pokoj tak dobře poslouží jako dětský pokoj, pracovna nebo ložnice pro hosty. Na obývací pokoj navazuje balkon s místem pro stolek a dvě židle.\r\n\r\nVstupní předsíň o výměře téměř 14 m² nabízí prostor pro vestavěné skříně. Koupelnu s vanou doplňuje samostatná toaleta. Byt má podlahové vytápění a patří k němu sklep. Pro zájemce jsou k dispozici také dvě garážová stání za samostatnou cenu.\r\n\r\nVolejte prosím, domluvíme termín prohlídky.",
   "disposition": "3+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-11-15T06:19:31Z",
+    "returned_at": "2026-11-15T21:10:05Z"
+   }
+  ],
   "first_seen": "2026-11-05T12:20:22Z",
   "floor_area_sqm": 86.0,
   "floor_number": 2,
-  "gone_at": "2026-11-15T06:19:31Z",
+  "gone_at": "2026-12-15T05:11:16Z",
   "house_number": "1051",
   "id": 3516203084,
   "images": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDhsIbJIiLIRj7le/cc43.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkDyuEmJmU9IRj7ly/b732.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkCfcGaDsu4IRj7mF/3c1b.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdk3whEKJGwIRj7mY/c62c.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkCfcGaDsuaIRj7mo/931b.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkDyuEmDGwPIZUTlH/c240.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdk3RI9BPx9IZUTls/8ae0.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkB87eW2KpIZUTmW/cd62.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/nQO0xPd86TBVyhhEFbQIZUTnS/7211.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkCfcGa7tUIZUToA/e897.png?fl=res,800,800,1|shr,,20|jpg,80"
   ],
   "is_new_building": true,
   "last_price_czk": null,
   "lat": 50.1001758498144,
   "locality": "Spojovací, Vysočany, Praha",
   "lon": 14.4920785930122,
-  "returned_at": "2026-11-15T21:10:05Z",
   "seller_name": "Robert Tesařík",
   "source": "sreality",
   "street": "Spojovací",
-  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDhsIbJIiLIRj7le/cc43.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkDyuEmDGwPIZUTlH/c240.png?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Prodej bytu 3+kk 86 m²",
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/3516203084"
@@ -115276,33 +115716,38 @@
   "city_part": "Vysočany",
   "description": "Prodej bytu 3+1, 77 m², Praha 9 – Vysočany, ul. Poštovská.  Nabízím k prodeji prostorný byt 3+1 o podlahové ploše 77 m² ve zvýšeném přízemí cihlového domu v ulici Poštovská, Praha 9 – Vysočany.\r\n\r\nByt je v původním stavu a nabízí ideální příležitost vytvořit si bydlení přesně podle vlastních představ. Velkou výhodou je praktická dispozice – tři samostatné pokoje, kuchyň, koupelna, samostatné WC, komora a prostorná chodba, ze které jsou přístupné všechny místnosti.\r\n\r\nVnitřní příčky jsou nenosné, takže dispozici lze poměrně výrazně změnit. Nabízí se například přestavba na moderní 3+kk s velkým obývacím prostorem a kuchyní. Komora umístěná vedle koupelny a WC zároveň vytváří možnost rozšíření koupelny nebo vybudování praktické technické zóny.\r\n\r\nVelkou výhodou je kompletně zrekonstruovaný dům. Byla provedena nová střecha, zateplení domu, osazena plastová okna a nové vstupní dveře doufám)\r\n. Nový majitel tak může investici soustředit především do samotného bytu a jeho úpravy podle vlastních představ.\r\n\r\nSoučástí domu je také příjemný zelený vnitroblok upravený jako menší park, který nabízí klidné místo k odpočinku přímo u domu.\r\n\r\nVysočany jsou dynamicky se rozvíjející částí Prahy. V ",
   "disposition": "3+1",
+  "episodes": [
+   {
+    "gone_at": "2026-11-15T06:19:31Z",
+    "returned_at": "2026-11-15T15:47:27Z"
+   }
+  ],
   "first_seen": "2026-08-23T19:10:36Z",
   "floor_area_sqm": 77.0,
   "floor_number": 1,
-  "gone_at": "2026-11-15T06:19:31Z",
+  "gone_at": "2026-12-15T05:11:16Z",
   "house_number": "460",
   "id": 3622797388,
   "images": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDrSmqLKFIV6VdH/dc3a.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCM3uZVfRIV6Vdh/842b.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkB87eWGHMAIV6VeB/f598.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDMnNbMO0IV6Vef/7857.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3whEQ3csIV6Ve2/065e.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CBUdfCbmIcUGXX/b332.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir80eAkIrfIcUGX0/bb97.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBFABRFUhIcUGYT/112f.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCYqEhS68IcUGYp/54a1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CBUdfCtLIcUGZA/cb11.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
   ],
   "is_new_building": false,
-  "last_price_czk": 8950000,
+  "last_price_czk": 8500000,
   "lat": 50.1087234971661,
   "locality": "Poštovská, Vysočany, Praha",
   "lon": 14.509478371488,
-  "price_czk": 8950000,
-  "price_czk_per_sqm": 116234,
-  "returned_at": "2026-11-15T15:47:27Z",
+  "price_czk": 8500000,
+  "price_czk_per_sqm": 110390,
   "seller_name": "Petr Vopěnka",
   "source": "sreality",
   "street": "Poštovská",
-  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDrSmqLKFIV6VdH/dc3a.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CBUdfCbmIcUGXX/b332.jpeg?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Prodej bytu 3+1 77 m²",
-  "total_czk": 8950000,
+  "total_czk": 8500000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/x/3622797388"
  },
@@ -122114,6 +122559,7 @@
   "lon": 14.510686,
   "price_czk": 10023000,
   "price_czk_per_sqm": 222733,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Vendula Hlaváčová",
   "source": "sreality",
   "street": "Kolbenova",
@@ -125033,6 +125479,61 @@
   "total_czk": 24100,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2B1/x/3854069836"
+ },
+ "3854458956": {
+  "address": {
+   "distance_m": 4,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (4 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Olšanská 2898/4d, Žižkov"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Žižkov",
+  "description": "Nabízíme Vám k pronájmu luxusní byt s dispozicí 4+kk v rezidenci Garden Towers v Praze 3, Žižkov, v ulici Olšanská. Prostorný byt s balkonem o velikosti 110 m2 se nachází v pátém nadzemním podlaží budovy se dvěma výtahy. Je nabízen kompletně zařízený kvalitním, novým nábytkem, kuchyňská linka je vybavena všemi spotřebiči včetně myčky, v obývacím pokoji sedací souprava, obývací stěna a LED TV, jedna ložnice se skříněmi a manželským dvoulůžkem, další také s dvoulůžkem, komodami a velkou LED TV, další šatní skříně jsou v hale. Byt disponuje dvěma koupelnami, jedna s vanou, toaletou a pračkou, druhá se sprchovým koutem a toaletou. Všechny pokoje mají bezpečnostní, termoizolační francouzská okna. Kvalitní dřevěné podlahy v pokojích v kombinaci s dlažbou v předsíni, koupelnách. Jako úložný prostor slouží šatna v bytě a velký, zděný sklep 8 m2 v suterénu domu, přímo u parkovacího stání, které je také v ceně nájmu. Byt je vybaven zabezpečovacím zařízením od společnosti Jablotron. Vstup do objektu je přes recepci 24h vybavenou kamerovým systémem a chráněný ostrahou. K relaxaci lze využít přístup na terasu v 5. NP, lavičky, zeleň. Výborná dopravní dostupnost, tramvají 8 min na Václavské námě",
+  "disposition": "4+kk",
+  "fees_czk": 14500,
+  "first_seen": "2026-12-02T14:02:20Z",
+  "floor_area_sqm": 110.0,
+  "floor_number": 5,
+  "furnished": "ano",
+  "gone_at": "2026-12-15T05:11:16Z",
+  "house_number": "2898",
+  "id": 3854458956,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kPXN5fHMVvDN4g1GRIhAG6W/8adc.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kPXN5fHMVvEDTwahcIhAG64/9795.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxyUobgwKBMrc5pmIhAG7V/f467.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oQOEYyzfcuCJOI7m5IhAG7w/a5d9.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oQOEYyzfcuBTDs25tIhAG8S/b999.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 51000,
+  "lat": 50.0831136240595,
+  "locality": "Olšanská, Žižkov, Praha",
+  "lon": 14.4663412494323,
+  "price_czk": 51000,
+  "price_czk_per_sqm": 609,
+  "relist_of": {
+   "first_seen": "2026-11-14T21:08:02Z",
+   "gone_at": "2026-12-03T18:23:48Z",
+   "id": 812322892,
+   "listed_since": "2026-11-14T21:08:02Z",
+   "price_czk": 51000,
+   "text_similarity": 1.0,
+   "url": "https://www.sreality.cz/detail/pronajem/byt/4%2Bkk/x/812322892",
+   "verdict": "same"
+  },
+  "seller_name": "Ing. Eva Melišová",
+  "source": "sreality",
+  "street": "Olšanská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kPXN5fHMVvDN4g1GRIhAG6W/8adc.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 4+kk 110 m²",
+  "total_czk": 67000,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/4%2Bkk/x/3854458956"
  },
  "3855351884": {
   "address": {
@@ -133086,6 +133587,50 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/4027646028"
  },
+ "4029952076": {
+  "address": {
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Freyova 983/25, Vysočany"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "Byt 1+kk v dobrém stavu, nacházející se v 6. nadzemním podlaží moderní skeletové stavby s výtahem, nabízí 33 m2 užitné i podlahové plochy.\r\n\r\n- Cena: 6889 000  kč za nemovitost \r\n- Typ: byt 1+kk\r\n- Stav: dobrý stav, rok kolaudace  2013 \r\n- Vlastnictví: osobní vlastnictví \r\n- Energetická třída: C - úsporná \r\n- Počet podlaží budovy: 25 nadzemních, 5 podzemních \r\n\r\nByt je vybaven a nachází se v Praze  9 část obce Vysočany, na adrese Freyova 983/25. \r\n\r\nVýtah umožňuje pohodlný přístup do 6. podlaží. Energetická třída C potvrzuje úsporný provoz. \r\n\r\nByt má spolehlivého dlouhodobého nájemníka s nájemní smlouvou na dobu neurčitou. Nájemnice platí měsíční nájemné ve výši 20 000 Kč.\r\n\r\nRezidence Eliška, metro B - Vysočanská - 500 m.\r\n\r\nByt je svetlý a slunný, nacházi se ve 6. patre. Je kompletne vybavený a připravený k bydlení nebo pronájmu. \r\n\r\nNení sklep ani balkón. Moznost pronajmu garazového stání v suterénu budovy nebo parking na ulici. \r\n\r\nPřímo v rezidenci se nachází 24 hodinová recepce, která může zajistit převzetí balíků, úklid či opravy. \r\n\r\nRezidence Eliška je oblibená jak pro vlastní bydlení, tak pro investiční pronájmy díky výborné dostupnosti a kompletní občanské vybavenosti v",
+  "disposition": "1+kk",
+  "fees_czk": 3877,
+  "first_seen": "2026-09-15T13:34:07Z",
+  "floor_area_sqm": 33.0,
+  "floor_number": 6,
+  "furnished": "ano",
+  "gone_at": "2026-12-15T05:11:16Z",
+  "house_number": "983",
+  "id": 4029952076,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/k0OqwCKRD1EvuBkCHzevMr/6d07.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/nOdL4BtPEyBiPBFVnHzevMQ/1e09.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/nOdL4BtPEyBHthwCMxHzevNJ/7123.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/nOdL4BtPEyBFnmYBNhHzevNi/b08d.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/k0OqwCKRIhAnDGdHzevN8/61a2.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 6688000,
+  "lat": 50.1053272312102,
+  "locality": "Freyova, Vysočany, Praha",
+  "lon": 14.5021496649757,
+  "price_czk": 6688000,
+  "price_czk_per_sqm": 202667,
+  "seller_name": "David Nitra (infolinka)",
+  "source": "sreality",
+  "street": "Freyova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qF_C/k0OqwCKRD1EvuBkCHzevMr/6d07.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 1+kk 33 m²",
+  "total_czk": 6688000,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/4029952076"
+ },
  "4030795852": {
   "address": {
    "distance_m": 6,
@@ -133163,6 +133708,7 @@
   "lon": 14.365065,
   "price_czk": 29000,
   "price_czk_per_sqm": 459,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Dušan Asistent 2",
   "source": "sreality",
   "street": "K rovinám",
@@ -137438,6 +137984,7 @@
   "lon": 14.45082,
   "price_czk": 12300000,
   "price_czk_per_sqm": 198387,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Hana Gregorová",
   "source": "sreality",
   "street": "Pernerova",
@@ -138677,6 +139224,49 @@
   "total_czk": 9931400,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/4153856076"
+ },
+ "4154859596": {
+  "address": {
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Ambrožova 12, Žižkov"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Žižkov",
+  "description": "Nabízíme k podnájmu světlý byt 2+1 o velikosti 69 m2. Byt se nachází v 4. patře domu s výtahem v ulici Ambrožova 12, Praha 3 – Žižkov. Dispozice bytu: vstupní chodba, kuchyň, obývací pokoj, ložnice, pokoj, koupelna, samostatné wc, komora, lodžie.\r\n\r\nKuchyň je kompletně vybavená včetně lednice a myčky.\r\n\r\nOrientace bytu je na východ, do klidného vnitrobloku se zelení.\r\nEnergie: elektřina, plyn, voda.\r\nVytápění lokálními plynovými topidly, nízké náklady. Nájemné 23.500,- Kč, kauce 23.500,- Kč, RK 23.500,- + DPH.\r\n\r\nAktuální pravidelné měsíční poplatky(voda, výtah, úklid, společných prostor,..) pro dvě osoby v bytě činí 2900,- Kč. Plyn (cca 1340,-) a elektřina (cca 900,-) se převádí na podnájemce.\r\n\r\nVeškerá občanská vybavenost na dosah, obchod Lidl 280m, perfektní dopravní dostupnost do centra na všechny trasy metra A, B, C - zastávka tram. Ohrada  vzdálená 280m.\r\nVolné od 15.10.2026.",
+  "disposition": "2+1",
+  "fees_czk": 2900,
+  "first_seen": "2026-10-01T15:31:42Z",
+  "floor_area_sqm": 69.0,
+  "floor_number": 4,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "house_number": "1589",
+  "id": 4154859596,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qG_A/nCR9NVflLrfprLV5H7InjH/662c.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qG_A/nCR9NVflLChOIjJl7H7Injh/7fd4.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qG_A/kcKfrMAkFCDh88JjtH7Inj1/791c.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qG_A/nCR9NVflLrfprLhgH7InkO/f352.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qG_A/kcKfrMAkFCDh88JjtH7Inkg/f2b9.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 23500,
+  "lat": 50.0894276903864,
+  "locality": "Ambrožova, Žižkov, Praha",
+  "lon": 14.4723745892672,
+  "price_czk": 23500,
+  "price_czk_per_sqm": 404,
+  "seller_name": "Pavel Šandera",
+  "source": "sreality",
+  "street": "Ambrožova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qG_A/nCR9NVflLrfprLV5H7InjH/662c.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 2+1 69 m²",
+  "total_czk": 27900,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/4154859596"
  },
  "4155387980": {
   "address": {
@@ -144095,6 +144685,7 @@
   "lon": 14.4881546620466,
   "price_czk": 19000,
   "price_czk_per_sqm": 554,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Eva Cinculová",
   "source": "sreality",
   "street": "Kurta Konráda",
@@ -150927,6 +151518,7 @@
   "lon": 14.466670764333644,
   "price_czk": 53000000,
   "price_czk_per_sqm": 153623,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Kseniia Tuliakova",
   "source": "sreality",
   "street": "Pitterova",
@@ -151435,6 +152027,48 @@
   "total_czk": 34500,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/565456972"
+ },
+ "566190156": {
+  "address": {
+   "distance_m": 10,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (10 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Lovčenská 269/7, Praha 5"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Košíře",
+  "description": "Nabízím k dlouhodobému pronájmu světlý a prakticky řešený byt 3+kk o velikosti 75 m², který se nachází ve 3. patře (4. nadzemní podlaží) moderního bytového domu z roku 2007 (Rezidence Lovčenská) s výtahem a s vlastním parkovacím stáním v podzemních garážích. Nájemné činí 31 000 Kč měsíčně, zálohy na služby a energie včetně elektřiny 7 000 Kč měsíčně (podléhají vyúčtování; elektřina zůstává vedena na pronajímatele), vratná kauce 62 000 Kč, internet si zajišťuje nájemník sám.\n\nDispozice bytu zahrnuje obývací pokoj s kuchyňským koutem, dvě samostatné neprůchozí ložnice, koupelnu s vanou a vanovou zástěnou a dvě toalety – jednu samostatnou a druhou v koupelně. Vstupní chodba je vybavena velkými vestavnými skříněmi, které poskytují dostatek úložného prostoru. K bytu náleží také zděná sklepní kóje o velikosti 3,3 m². Velkou výhodou je vlastní parkovací stání v podzemních garážích přímo v domě (zahrnuto v ceně za pronájem).\n\nByt je velmi dobře dispozičně řešený, působí vzdušně, je slunný a díky oknům orientovaným na jih a západ příjemně světlý. Stěny jsou vymalované, v obytných místnostech je plovoucí podlaha a okna jsou vybavena sítěmi proti hmyzu. Kuchyňská linka z roku 2021 je vybavena",
+  "disposition": "3+kk",
+  "fees_czk": 7000,
+  "first_seen": "2026-11-30T21:29:56Z",
+  "floor_area_sqm": 75.0,
+  "floor_number": 4,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": 566190156,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qH_E/nOcRhi5X5HBLCA2D7xIgeQCq/6918.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_E/kPXU1fy4LrBvJtcBG6zIgeQGk/86a8.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_E/nOcRhi5X5HBLCA2EbIgeQKI/d17d.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_E/oPX96rkix4Bz0dhXbIgeQJn/f99a.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_E/nOcRhi5X5Hb29nEXYIgeQM2/fb7a.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 31000,
+  "lat": 50.06714886281465,
+  "locality": "Lovčenská, Košíře, Praha",
+  "lon": 14.369570764017805,
+  "price_czk": 31000,
+  "price_czk_per_sqm": 527,
+  "source": "sreality",
+  "street": "Lovčenská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_E/nOcRhi5X5HBLCA2D7xIgeQCq/6918.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 3+kk 75 m²",
+  "total_czk": 39500,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/566190156"
  },
  "566358092": {
   "address": {
@@ -166533,6 +167167,7 @@
   "lon": 14.3674530556,
   "price_czk": 20970000,
   "price_czk_per_sqm": 203592,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Ing. Viktor Tomečka",
   "source": "sreality",
   "street": "Na pomezí",
@@ -167941,6 +168576,7 @@
   "lon": 14.5282466457973,
   "price_czk": 17450,
   "price_czk_per_sqm": 762,
+  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Simple House",
   "source": "sreality",
   "street": "Poděbradská",
@@ -171481,6 +172117,37 @@
   "total_czk": 6300000,
   "transaction_type": "prodej",
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1029927-nabidka-prodej-bytu-peslova-praha"
+ },
+ "bez-1030896": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Veltruská 530/7, Prosek"
+  },
+  "approx_location": false,
+  "area": "vysocany",
+  "description": "SLEVA- Nabízím k prodeji krásný, světlý a prostorný byt 3+kk v panelové budově v družstevním vlastnictví, panelový dům je revitalizován, byt je po celkové a velmi nákladné rekonstrukci, je obklopen parky a zelení, nachází se v přízemí sedmipodlažního domu. Nízké náklady na bydlení - fond oprav + voda + topení 5tis.Kč, elektřina 500kč. Celková plocha 60 m², zcela nový, nikdo zde ještě nebydlel. Balkon je zasklený.\nVeškerá občanská vybavenost, škola, školka, obchody. Metro Střížkov je kousek od domu.\n\nV případě zájmu je možné mě kontaktovat skrz zprávy, kde se můžeme domluvit na osobní prohlídce.",
+  "disposition": "3+kk",
+  "first_seen": "2026-08-23T19:10:36Z",
+  "floor_area_sqm": 60,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": "bez-1030896",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1030k/1030896/1785872207-bbtrjoxpgk-45266.jpg"
+  ],
+  "last_price_czk": 6990000,
+  "lat": 50.1210608,
+  "lon": 14.490592,
+  "price_czk": 6990000,
+  "price_czk_per_sqm": 116500,
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/1030k/1030896/1785872207-bbtrjoxpgk-45266.jpg",
+  "title": "Prodej bytu 3+kk 60 m²",
+  "total_czk": 6990000,
+  "transaction_type": "prodej",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1030896-nabidka-prodej-bytu-veltruska-praha"
  },
  "bez-1034651": {
   "address": {
@@ -177955,6 +178622,7 @@
   "lon": 14.4712947,
   "price_czk": 8190000,
   "price_czk_per_sqm": 146250,
+  "returned_at": "2026-12-15T05:09:43Z",
   "source": "bezrealitky",
   "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/1072k/1072363/1790694165-upjittjgpv-7a95e115-51f1-435a-bdf0-5d5a5fee4e99.jpg",
   "title": "Prodej bytu 2+kk 56 m²",
@@ -185378,6 +186046,38 @@
   "transaction_type": "pronajem",
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1089149-nabidka-pronajem-bytu-sokolovska-praha"
  },
+ "bez-1089163": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Suchý vršek 2106/35, Praha 13"
+  },
+  "approx_location": false,
+  "area": "jinonice",
+  "description": "PRONÁJEM – Nové, tiché a klimatizované pokoje, Praha – Stodůlky (5 min. od metra Hůrka)\nNabízíme k pronájmu 1 samostatný pokoj (spolubydlení) v kompletně zrekonstruovaném bytě na ulici Suchý vršek, Praha – Stodůlky, pouze 5 minut pěšky od stanice metra Hůrka. Byt se nachází v nejvyšším patře zatepleného domu, což zajišťuje absolutní klid, soukromí a krásné výhledy.\nCENA\nNájem: 11 000 Kč / měsíc\nZálohy na energie: 2 000 Kč / měsíc (1 osoba)\nV ceně je vysokorychlostní optický internet\nCelkem: 13 000 Kč / měsíc\nKauce: 1-3 měsíční nájem\n\nKaždý pokoj je:\nzcela nový po rekonstrukci\nzvukově izolovaný\nVybavený:\npostelí s kvalitní matrací\npsacím stolem a židlí\nkomodou\nskříní\nzáclonami a zatemňovacími závěsy\nmá samostatnou klimatizaci\nKLID A SOUKROMÍ\nByt je krajní – se sousedním bytem sdílí pouze kuchyň\nPokoje mají zvukovou izolaci\nNejvyšší patro = žádní sousedé nad hlavou\nIdeální pro klidné bydlení, práci z domova i studium\nSPOLEČNÉ PROSTORY\nplně vybavená kuchyně\nlednice, myčka\npračka + sušička\nsamostatné WC\nkoupelna\nLOKALITA\nMetro Hůrka – 5 minut pěšky\nKompletní občanská vybavenost\nRychlé spojení do centra\nPříroda: Prokopské údolí\nKlidná rezidenční čtvrť\nVHODNÉ PRO\nstudenty\npracující\nexpat",
+  "disposition": "4+1",
+  "fees_czk": 2000,
+  "first_seen": "2026-11-14T21:08:02Z",
+  "floor_area_sqm": 12,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": "bez-1089163",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1089k/1089163/1794578794-xnrukphtsr-1.jpg"
+  ],
+  "last_price_czk": 11000,
+  "lat": 50.0474137,
+  "lon": 14.3434954,
+  "price_czk": 11000,
+  "price_czk_per_sqm": 1208,
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/1089k/1089163/1794578794-xnrukphtsr-1.jpg",
+  "title": "Pronájem bytu 4+1 12 m²",
+  "total_czk": 14500,
+  "transaction_type": "pronajem",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1089163-nabidka-pronajem-bytu-suchy-vrsek-praha"
+ },
  "bez-1089170": {
   "address": {
    "distance_m": 0,
@@ -185600,6 +186300,70 @@
   "total_czk": 30500,
   "transaction_type": "pronajem",
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1089479-nabidka-pronajem-bytu-hartigova-praha"
+ },
+ "bez-1089485": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Silurská 1175/8, Hlubočepy"
+  },
+  "approx_location": false,
+  "area": "jinonice",
+  "description": "Nabízíme k dlouhodobému pronájmu cihlový byt o výměře 60,4 m², který se nachází ve 3. patře domu s výtahem postavený v projektu Barrandov Hills (rok kolaudace 2010). Nemovitost najdete na adrese Silurská 1175/8, Hlubočepy, Praha 5.\n\nByt je k dispozici od 15. 01. 2027.\n\nDISPOZICE A VYBAVENÍ BYTU\n•\tObývací pokoj s kuchyní (22,9 m²): Světlá hlavní místnost orientovaná na jih s přímým vstupem na balkon.\n•\tLožnice/ dětský pokoj (12,4 m²): Klidný pokoj s dostatkem místa jak pro dětský pokoj, tak pro ložnici s manželskou postelí.\n•\tDruhá ložnice / pracovna (8,5 m²): Ideální jako pracovna nebo ložnice.\n•\tKoupelna a sociální zázemí (4,5 m²): Vana, toaleta s prostorem pro pračku se sušičkou.\n•\tVstupní chodba (4,7 m²): Praktický vstup do všech místností s dostatkem prostoru pro odkládání oblečení.\n•\tBalkon (3,3 m²): Příjemný prostor pro ranní kávu a relaxaci na čerstvém vzduchu.\n\nPŘÍSLUŠENSTVÍ A BONUSY\n•\tGarážové stání: Zvětšená šířka pro pohodlné parkování s parametry pro výstup invalidy hned vedle výtahu. V budoucnu bude připraveno pro nabíjení elektro auta.\n•\tVyhrazený hlídaný úložný prostor k úschovně 1 sady automobilových pneumatik.\n•\tSklepní kóje (4 m²): Prostorná kóje s dostatkem místa",
+  "disposition": "3+kk",
+  "fees_czk": 7012,
+  "first_seen": "2026-11-14T18:10:55Z",
+  "floor_area_sqm": 60,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": "bez-1089485",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1089k/1089485/1794652488-hhioonjzol-byt-s-d-c4-9btsk-c3-bdm-pokojem.png"
+  ],
+  "last_price_czk": 23500,
+  "lat": 50.0353837,
+  "lon": 14.384846,
+  "price_czk": 23500,
+  "price_czk_per_sqm": 534,
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/1089k/1089485/1794652488-hhioonjzol-byt-s-d-c4-9btsk-c3-bdm-pokojem.png",
+  "title": "Pronájem bytu 3+kk 60 m²",
+  "total_czk": 32012,
+  "transaction_type": "pronajem",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1089485-nabidka-pronajem-bytu-silurska-praha"
+ },
+ "bez-1089490": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "U Nikolajky 32, Praha 5"
+  },
+  "approx_location": false,
+  "area": "jinonice",
+  "description": "K pronájmu nabízím prostorný byt o dispozici 2+kk a celkové ploše 66 m². Nachází se v 1. podlaží pětipodlažní hezké moderní budovy smíšené konstrukce, ve které je k dispozici výtah, v klidné lokalitě , ale zároveň  velmi blízko centra , s dobrou dopravní dostupností . Byt pronajímám částečně vybaveny, takže si jej nový nájemce může snadno doladit  podle vlastního vkusu a potřeb. Kuchyň je vybavena kvalitními vestavěnými spotřebiči, v byte je podlahové topeni s elektronickým řídicím systémem, přírodní parkety, poplašný systém, bezpečné dveře .K bytu náleží  sklep a garážové stání  (které není zahrnuto v ceně najmu a může byt pronajato zvlášť  podle potřeby).Byt je ve velmi dobrém stavu a díky praktickému uspořádání nabízí příjemné zázemí pro pohodlné bydlení.\n\nNabídka není určena ke spolubydlení. \n\nV případě zájmu o bližší informace nebo domluvení osobní prohlídky mě kontaktujte prostřednictvím zpráv na této komunikační platformě.",
+  "disposition": "2+kk",
+  "fees_czk": 6126,
+  "first_seen": "2026-11-14T18:10:55Z",
+  "floor_area_sqm": 66,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": "bez-1089490",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1089k/1089490/1794659285-pptnpllpij-img-6894.jpg"
+  ],
+  "last_price_czk": 25600,
+  "lat": 50.0661147,
+  "lon": 14.3935119,
+  "price_czk": 25600,
+  "price_czk_per_sqm": 503,
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/1089k/1089490/1794659285-pptnpllpij-img-6894.jpg",
+  "title": "Pronájem bytu 2+kk 66 m²",
+  "total_czk": 33226,
+  "transaction_type": "pronajem",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1089490-nabidka-pronajem-bytu-u-nikolajky-praha"
  },
  "bez-1089498": {
   "address": {
@@ -187395,6 +188159,48 @@
   "total_czk": 25300,
   "transaction_type": "pronajem",
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1097364-nabidka-pronajem-bytu-gerstelova-praha"
+ },
+ "bez-1097370": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Vrchlického 677/82, Praha 5"
+  },
+  "approx_location": false,
+  "area": "jinonice",
+  "description": "Pronajmu částečně zařízený velmi útulný byt 1+kk cca 30 m2 ve druhém patře v cihlovém ČD s výtahem, v Praze 5, Košířích s protihlukovými okny do ulice Vrchlického.\n\nByt je po rekonstrukci a vybaven novými spotřebičemi.\nVytápění bytu je zajištěno akumulačními kamny, a ohřev teplé vody el. boilerem.\nK bytu je k dispozici společný balkon na sušení prádla.\n\nNabídka dlouhodobého pronájmu je určena výhradně pro jednu osobu s trvalým pobytem v ČR, nekuřáka, a bez zvířecích mazlíčků.\n\nCena pronájmu činí 14 500,-Kč/měsíc, a záloha na služby je 800,-Kč/měsíc. Záloha na elektřinu činí 2 000,-Kč/měsíc a je po každých 6 měsících vyúčtována.\nPři podpisu smlouvy se skládá vratná kauce ve výši: 20 000,-Kč.\n\nPronajímatel si vyhrazuje právo vybrat nájemce dle vlastních preferencí.\nRK prosím nekontaktovat.",
+  "disposition": "1+kk",
+  "fees_czk": 2800,
+  "first_seen": "2026-12-07T21:56:31Z",
+  "floor_area_sqm": 30,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": "bez-1097370",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1097k/1097370/1796656892-dpqzoaizhe-1000057137.jpg"
+  ],
+  "last_price_czk": 14500,
+  "lat": 50.0698049,
+  "lon": 14.3791393,
+  "price_czk": 14500,
+  "price_czk_per_sqm": 627,
+  "relist_of": {
+   "first_seen": "2026-11-20T17:07:35Z",
+   "gone_at": "2026-12-08T11:04:16Z",
+   "id": "bez-1091652",
+   "listed_since": "2026-11-20T17:07:35Z",
+   "price_czk": 14500,
+   "text_similarity": 0.84,
+   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1091652-nabidka-pronajem-bytu-vrchlickeho-praha",
+   "verdict": "same"
+  },
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/1097k/1097370/1796656892-dpqzoaizhe-1000057137.jpg",
+  "title": "Pronájem bytu 1+kk 30 m²",
+  "total_czk": 18800,
+  "transaction_type": "pronajem",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1097370-nabidka-pronajem-bytu-vrchlickeho-praha"
  },
  "bez-1097745": {
   "address": {
@@ -190508,6 +191314,38 @@
   "total_czk": 28000,
   "transaction_type": "pronajem",
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/685389-nabidka-pronajem-bytu-lihovarska-praha"
+ },
+ "bez-689383": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "U Klavírky 1501/4, Praha 5"
+  },
+  "approx_location": false,
+  "area": "jinonice",
+  "description": "Nabízíme světlý byt 3+1 ve viladomě po celkové rekonstrukci v lednu 2022 v klidné rezidenční čtvrti Malvazinky 10 minut pěšky od metra Anděl, kde je veškerá občanská vybavenost (případně trolejbus 52). V bytě je prostorná předsíň (7m) a komora (1m), z předsíně prostorná koupelna se sprchovým koutem, WC a podlahovým topením(5m), menší kuchyň (7m) vybavená kombinovaným sporákem a IKEA linkou, průchozí obývací pokoj parkety(25m), druhý pokoj s východní orientací parkety 25m a třetí pokoj 10m. Plynové topení s vlastním kotlem i na ohřev vody. Byt je vybaven jen rozkládací sedačkou IKEA, dvěma stolky. Historický nábytek je odvezen. Možnost využívat společnou zahradu (gril, ping-pong). Krásný výhled. Přepis energií na nájemce, předpokládaná záloha 4-5 000,-Kč/měsíc. K ceně nájmu vyúčtovatelná záloha na vodu a fixní společná elektřinu+odpad 500Kč/osoba. Byt vhodný spíše pro rodinu či pár. Spolubydlení není příliš vhodné-rozdílná velikost dvou pokojů. Nekuřáci, bez domácích mazlíčků.",
+  "disposition": "3+1",
+  "fees_czk": 5500,
+  "first_seen": "2026-11-23T01:01:56Z",
+  "floor_area_sqm": 80,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": "bez-689383",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/689k/689383/1635022817-hwfqvdggvx.jpg"
+  ],
+  "last_price_czk": 27800,
+  "lat": 50.0645424,
+  "lon": 14.394172,
+  "price_czk": 27800,
+  "price_czk_per_sqm": 435,
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/689k/689383/1635022817-hwfqvdggvx.jpg",
+  "title": "Pronájem bytu 3+1 80 m²",
+  "total_czk": 34800,
+  "transaction_type": "pronajem",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/689383-nabidka-pronajem-bytu-u-klavirky-hlavni-mesto-praha"
  },
  "bez-689426": {
   "address": {
@@ -193698,12 +194536,18 @@
   },
   "approx_location": false,
   "area": "vysocany",
-  "description": "Moderní byt 1+kk v novostavbě s výtahem  Tento útulný byt se nachází ve 3. patře cihlového domu s bezbariérovým přístupem. Nabízí částečnou vybavenost a plochu 29 m2. \n\nByt je ideální pro jednotlivce či mladý pár, kteří hledají moderní a útulné bydlení v klidné lokalitě. V okolí se nachází veškerá občanská vybavenost a dobré spojení do centra města.\n\nTento byt nabízí pohodlné bydlení  Pokud hledáte nový domov, kde se budete cítit jako doma, neváhejte mě kontaktovat skrz zprávy a domluvíme se na prohlídce. Těším se na vaše zájemce!",
+  "description": "Moderní byt 1+kk v novostavbě s výtahem  Tento útulný byt se nachází ve 3. patře cihlového domu s bezbariérovým přístupem. Nabízí  vybavenost a plochu 29 m2. V jednotce je klimatizace.\nŘízené větrání s rekuperací Elektricky ovládané rolety pro klidný spánek \n\nParkování: Možnost pronájmu vyhrazeného parkovacího stání přímo u objektu za        2 500 Kč měsíčně. Upřednostňuje nekuřáky bez domácích mazlíčků\n\nByt je ideální pro jednotlivce či mladý pár, kteří hledají moderní a útulné bydlení v klidné lokalitě. V okolí se nachází veškerá občanská vybavenost a dobré spojení do centra města.\n\nTento byt nabízí pohodlné bydlení  Pokud hledáte nový domov, kde se budete cítit jako doma, neváhejte mě kontaktovat skrz zprávy a domluvíme se na prohlídce. Těším se na vaše zájemce!\nNájemné je splatné měsíc předem. Byt je vhodný pro 2 osobu a bude vyžadováno pojištění odpovědnosti po nájemníkovi\n\nDatum nastěhování možný od 01.12.2026",
   "disposition": "1+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-10-31T19:35:26Z",
+    "returned_at": "2026-11-26T00:23:47Z"
+   }
+  ],
   "fees_czk": 4500,
   "first_seen": "2026-09-30T20:52:26Z",
   "floor_area_sqm": 29,
-  "gone_at": "2026-10-31T19:35:26Z",
+  "gone_at": "2026-12-15T05:11:16Z",
   "id": "bez-876218",
   "images": [
    "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/876k/876218/1735130842-wgechhfgvu-20241221-124609.jpg"
@@ -193713,7 +194557,6 @@
   "lon": 14.4716608,
   "price_czk": 21000,
   "price_czk_per_sqm": 931,
-  "returned_at": "2026-11-26T00:23:47Z",
   "source": "bezrealitky",
   "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/876k/876218/1735130842-wgechhfgvu-20241221-124609.jpg",
   "title": "Pronájem bytu 1+kk 29 m²",
@@ -194341,6 +195184,38 @@
   "total_czk": 21741,
   "transaction_type": "pronajem",
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/907472-nabidka-pronajem-bytu-v-rohacich-hlavni-mesto-praha"
+ },
+ "bez-907484": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "U Pergamenky 1312/5, Holešovice"
+  },
+  "approx_location": false,
+  "area": "vysocany",
+  "description": "Byt 2+kk s velkorysou výměrou 60m2\n4. patro - poslední (nebudou Vás rušit žádní sousedé nad hlavou), není výtah\nVelké úložné prostory\nLodžie\nKompletně rekonstruovaný\n\nByt se pronajímá bez nábytku (na foto pouze ilustrační). \nPlně vybavená kuchyně - myčka, plynový vařič, elektrická horkovzdušná trouba, lednice\nV ložnici instalována klimatizace\nV chodbě jsou velké vestavěné skříně a dále praktická velká komora, kde je místo pro pračku a sušičku.\n\nPlynový kotel přímo v bytě zajišťuje topení a ohřev teplé vody. Náklady máte tedy pod kontrolou. Elektřina a plyn budou převedeny na nájemce. Voda je měřena vodoměrem v bytě.\n\nK dispozici je sklep. \n\nZa domem je dvůr s posezením pod pergolou. \n\nParking je možný v modré zóně před domem (vždy je volné místo) - trvalé bydliště lze dohodnout. \n\nDostupnost tram Ortenovo náměstí a metro Nádraží Holešovice\n\nByt je v klidné části Holešovic.\nPár kroků o břehu Vltavy (možnost paddleboardu), procházkou je to kousek do Stromovky a nebo na cyklostezku do Tróji a dále až do Klecan (cyklo, inline).",
+  "disposition": "2+kk",
+  "fees_czk": 3600,
+  "first_seen": "2026-11-29T13:22:35Z",
+  "floor_area_sqm": 60,
+  "gone_at": "2026-12-15T05:11:16Z",
+  "id": "bez-907484",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/907k/907484/1747758648-wzzvkxriqf-14.jpg"
+  ],
+  "last_price_czk": 26900,
+  "lat": 50.1083684,
+  "lon": 14.4511575,
+  "price_czk": 26900,
+  "price_czk_per_sqm": 533,
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/907k/907484/1747758648-wzzvkxriqf-14.jpg",
+  "title": "Pronájem bytu 2+kk 60 m²",
+  "total_czk": 32000,
+  "transaction_type": "pronajem",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/907484-nabidka-pronajem-bytu-u-pergamenky-hlavni-mesto-praha"
  },
  "bez-908937": {
   "address": {
@@ -213360,6 +214235,40 @@
   "transaction_type": "pronajem",
   "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-8-breitfeldova/6adb41420cf8280b4908d963/"
  },
+ "idnes-6adb583d3a1ffef29b08fe7b": {
+  "address": {
+   "distance_m": 11,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (11 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Podvinný mlýn 2410/8a, Prosek"
+  },
+  "approx_location": true,
+  "area": "vysocany",
+  "city_part": "Libeň",
+  "disposition": "2+kk",
+  "fees_czk": 3500,
+  "first_seen": "2026-11-01T05:55:35Z",
+  "floor_area_sqm": 54.0,
+  "gone_at": "2026-12-14T00:00:00Z",
+  "id": "idnes-6adb583d3a1ffef29b08fe7b",
+  "images": [
+   "https://sta-reality2.1gr.cz/sta/compile/thumbs/7/5/e/4ce175ce08eaea5e75db10827b282.webp"
+  ],
+  "last_price_czk": 21500,
+  "lat": 50.10982827183812,
+  "locality": "Podvinný mlýn, Praha 9 - Libeň",
+  "lon": 14.486492681946263,
+  "price_czk": 21500,
+  "price_czk_per_sqm": 491,
+  "source": "idnes",
+  "street": "Podvinný mlýn",
+  "thumb": "https://sta-reality2.1gr.cz/sta/compile/thumbs/7/5/e/4ce175ce08eaea5e75db10827b282.webp",
+  "title": "Pronájem bytu 2+kk 54 m²",
+  "total_czk": 26500,
+  "transaction_type": "pronajem",
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-9-podvinny-mlyn/6adb583d3a1ffef29b08fe7b/"
+ },
  "idnes-6adbd102b98cda2b3509d54c": {
   "address": {
    "distance_m": 0,
@@ -216726,6 +217635,38 @@
   "transaction_type": "pronajem",
   "url": "https://reality.idnes.cz/detail/pronajem/byt/praha/6af59ca1bde0fbeb8805ba0f/"
  },
+ "idnes-6af5a5aa04473cf8d00f56f4": {
+  "address": {
+   "note": "Sreality uvádí jen ulici, číslo domu neznámé",
+   "precision": "street",
+   "source": "sreality-ulice",
+   "text": "Kurta Konráda, Libeň"
+  },
+  "approx_location": true,
+  "area": "vysocany",
+  "city_part": "Libeň",
+  "disposition": "1+1",
+  "first_seen": "2026-11-17T03:02:56Z",
+  "floor_area_sqm": 38.0,
+  "gone_at": "2026-12-14T00:00:00Z",
+  "id": "idnes-6af5a5aa04473cf8d00f56f4",
+  "images": [
+   "https://sta-reality2.1gr.cz/sta/compile/thumbs/0/8/8/32e8f1072d5fd127d5f89b4079590.webp"
+  ],
+  "last_price_czk": 19000,
+  "lat": 50.10467910644234,
+  "locality": "Kurta Konráda, Praha 9 - Libeň",
+  "lon": 14.488219007311557,
+  "price_czk": 19000,
+  "price_czk_per_sqm": 539,
+  "source": "idnes",
+  "street": "Kurta Konráda",
+  "thumb": "https://sta-reality2.1gr.cz/sta/compile/thumbs/0/8/8/32e8f1072d5fd127d5f89b4079590.webp",
+  "title": "Pronájem bytu 1+1 38 m²",
+  "total_czk": 20500,
+  "transaction_type": "pronajem",
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-9-kurta-konrada/6af5a5aa04473cf8d00f56f4/"
+ },
  "idnes-6af5bce62a618e9165020f7b": {
   "address": {
    "distance_m": 12,
@@ -217082,6 +218023,7 @@
   "lon": 14.334650575815235,
   "price_czk": 36000,
   "price_czk_per_sqm": 457,
+  "returned_at": "2026-12-15T05:09:43Z",
   "source": "idnes",
   "street": "Nárožní",
   "thumb": "https://sta-reality2.1gr.cz/sta/compile/thumbs/0/f/6/d2afdcd5470bd9bc2b423232d45d5.webp",
@@ -218171,6 +219113,37 @@
   "transaction_type": "prodej",
   "url": "https://reality.idnes.cz/detail/prodej/byt/praha-3-olgy-havlove/6b009bff4955d0539c0bcd26/"
  },
+ "idnes-6b00a88c460a67c7bd0eefab": {
+  "address": {
+   "distance_m": 25,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (25 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Ocelářská 1360/33, Prosek"
+  },
+  "approx_location": true,
+  "area": "vysocany",
+  "city_part": "Libeň",
+  "description": "Prodej bytu 2+kk s lodžií, garážovým stáním a sklepem v novostavbě Praha 9, Libeň Nově nabízíme k prodeji světlý a prakticky řešený byt 2+kk v novostavbě rezidenčního domu z roku 2022 v ulici Ocelářská, Praha 9 – Libeň. Byt nabízí promyšlenou dispozici, dostatek úložných prostor a lodžii přístupnou z obou obytných místností. Součástí prodeje je také garážové parkovací stání a sklep. Byt se nachází ve 2. nadzemním podlaží, v domě s moderně řešenými společnými prostory. Velkoformátová okna zajišťují dostatek denního světla a dodávají interiéru vzdušnost. Venkovní rolety umožňují regulovat světlo a poskytují větší soukromí. Díky tomu lze přizpůsobit množství denního světla aktuálním potřebám během dne. Obývací pokoj s kuchyňským koutem nabízí prostor pro jídelní i odpočinkovou část. Samostatná ložnice poskytuje klid a soukromí a nabízí příjemné zázemí pro každodenní odpočinek. Praktickým prvkem dispozice je lodžie. Na ni lze vstoupit z obývacího pokoje i z ložnice, což umožňuje pohodlné využití venkovního prostoru. Ve vstupní chodbě je vestavěná šatní skříň a další úložné možnosti nabízí prostorná komora, kterou lze využít také jako šatnu nebo menší domácí pracovnu. Prostorná koupelna",
+  "disposition": "2+kk",
+  "first_seen": "2026-11-23T14:35:10Z",
+  "floor_area_sqm": 61.0,
+  "gone_at": "2026-12-14T00:00:00Z",
+  "id": "idnes-6b00a88c460a67c7bd0eefab",
+  "images": [
+   "https://sta-reality2.1gr.cz/sta/compile/thumbs/d/8/b/b652ac0d255f64faf5f5307bdb5fb.webp"
+  ],
+  "last_price_czk": null,
+  "lat": 50.106038316756184,
+  "locality": "Ocelářská, Praha 9 - Libeň",
+  "lon": 14.494027230251533,
+  "source": "idnes",
+  "street": "Ocelářská",
+  "thumb": "https://sta-reality2.1gr.cz/sta/compile/thumbs/d/8/b/b652ac0d255f64faf5f5307bdb5fb.webp",
+  "title": "Prodej bytu 2+kk 61 m²",
+  "transaction_type": "prodej",
+  "url": "https://reality.idnes.cz/detail/prodej/byt/praha-9-ocelarska/6b00a88c460a67c7bd0eefab/"
+ },
  "idnes-6b01eaf582c74dce380ec2a7": {
   "address": {
    "note": "Sreality uvádí jen ulici, číslo domu neznámé",
@@ -218203,6 +219176,40 @@
   "total_czk": 28890,
   "transaction_type": "pronajem",
   "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-9-kovanecka/6b01eaf582c74dce380ec2a7/"
+ },
+ "idnes-6b028c111e21fa0f8c08fa06": {
+  "address": {
+   "distance_m": 16,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (16 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Křižíkova 148/34, Karlín"
+  },
+  "approx_location": true,
+  "area": "vysocany",
+  "city_part": "Karlín",
+  "description": "Pronájem bytu 3+kk s terasou v Karlíně V Křižíkově ulici v pražském Karlíně nabízíme k pronájmu světlý byt 3+kk o výměře 67,8 m² s terasou a samostatnou šatnou. Byt se nachází v 7. nadzemním podlaží moderního domu s výtahem. Díky jižní orientaci má dostatek denního světla a z terasy se otevírá výhled do klidného vnitrobloku a na Vítkov. Dispozici tvoří obývací pokoj s kuchyňským koutem a dva další pokoje, které lze využít například jako ložnici a dětský pokoj nebo pracovnu. Kuchyňská linka je vybavena sporákem a lednicí. K dispozici je také pračka, jídelní stůl se židlemi, sedací souprava a postel. Vedle šatny nabízejí úložný prostor také vestavěné skříně. Byt je připravený k nastěhování. Součástí pronájmu je Wi-Fi připojení, které je v současné době poskytováno zdarma. V podzemní garáži domu je možné si pronajmout parkovací stání. Byt nabízí: dispozici 3+kk o ploše 67,8 m², terasu vestavěné skříně a dostatek úložných prostor, výtah v domě, jižní orientaci s dostatkem denního světla, možnost pronájmu parkovacího stání v podzemních garážích. Karlín je dlouhodobě jednou z nejatraktivnějších pražských čtvrtí. V bezprostředním okolí najdete oblíbené kavárny, restaurace, bistra, fitness",
+  "disposition": "3+kk",
+  "first_seen": "2026-11-22T06:37:59Z",
+  "floor_area_sqm": 62.0,
+  "gone_at": "2026-12-14T00:00:00Z",
+  "id": "idnes-6b028c111e21fa0f8c08fa06",
+  "images": [
+   "https://sta-reality2.1gr.cz/sta/compile/thumbs/b/b/2/5c0b1d72c864ed0ed3113cdc51c2b.webp"
+  ],
+  "last_price_czk": 32000,
+  "lat": 50.09234599277023,
+  "locality": "Křižíkova, Praha 8 - Karlín",
+  "lon": 14.45044451524289,
+  "price_czk": 32000,
+  "price_czk_per_sqm": 540,
+  "source": "idnes",
+  "street": "Křižíkova",
+  "thumb": "https://sta-reality2.1gr.cz/sta/compile/thumbs/b/b/2/5c0b1d72c864ed0ed3113cdc51c2b.webp",
+  "title": "Pronájem bytu 3+kk 62 m²",
+  "total_czk": 33500,
+  "transaction_type": "pronajem",
+  "url": "https://reality.idnes.cz/detail/pronajem/byt/praha-8-krizikova/6b028c111e21fa0f8c08fa06/"
  },
  "idnes-6b030872b2b3e7c9c50d4870": {
   "address": {
