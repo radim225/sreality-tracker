@@ -10,8 +10,8 @@
  "location_note": "U Komína",
  "access_note": "robots.txt: Allow /",
  "baseline_at": "2026-09-27T14:56:46Z",
- "fetched_at": "2026-12-14T23:09:32Z",
- "last_ok_at": "2026-12-14T23:09:32Z",
+ "fetched_at": "2026-12-16T01:27:22Z",
+ "last_ok_at": "2026-12-16T01:27:22Z",
  "units": {
   "B1.1": {
    "id": "B1.1",
@@ -126,10 +126,10 @@
    "disposition": "1+kk",
    "area_sqm": 29.3,
    "balcony_sqm": 11.9,
-   "status": "rezervace",
-   "status_raw": "Rezervováno",
+   "status": "prodano",
+   "status_raw": "Prodáno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "baseline": true
   },
   "B2.10": {
@@ -157,10 +157,10 @@
    "disposition": "2+kk",
    "area_sqm": 47.8,
    "balcony_sqm": 25.7,
-   "status": "rezervace",
-   "status_raw": "Rezervováno",
+   "status": "prodano",
+   "status_raw": "Prodáno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "baseline": true
   },
   "B2.3": {
@@ -262,14 +262,14 @@
    "area_sqm": 79.1,
    "garden_sqm": 68.1,
    "balcony_sqm": 37.4,
-   "price_czk": 17768650,
-   "status": "volny",
-   "status_raw": "Volné",
+   "status": "rezervace",
+   "status_raw": "Rezervováno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "last_price_czk": 17768650,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-16T01:27:22Z"
   },
   "B2.9": {
    "id": "B2.9",
@@ -296,14 +296,14 @@
    "disposition": "1+kk",
    "area_sqm": 29.4,
    "balcony_sqm": 11.9,
-   "price_czk": 7277650,
-   "status": "volny",
-   "status_raw": "Volné",
+   "status": "prodano",
+   "status_raw": "Prodáno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "last_price_czk": 7277650,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-16T01:27:22Z"
   },
   "B3.10": {
    "id": "B3.10",
@@ -553,14 +553,14 @@
    "disposition": "2+kk",
    "area_sqm": 47.0,
    "balcony_sqm": 17.4,
-   "price_czk": 10105350,
-   "status": "volny",
-   "status_raw": "Volné",
+   "status": "rezervace",
+   "status_raw": "Rezervováno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "last_price_czk": 10105350,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-16T01:27:22Z"
   },
   "B4.7": {
    "id": "B4.7",
@@ -587,14 +587,14 @@
    "disposition": "3+kk",
    "area_sqm": 79.6,
    "balcony_sqm": 37.2,
-   "price_czk": 16521100,
-   "status": "volny",
-   "status_raw": "Volné",
+   "status": "rezervace",
+   "status_raw": "Rezervováno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "last_price_czk": 16521100,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-16T01:27:22Z"
   },
   "B4.9": {
    "id": "B4.9",
@@ -700,14 +700,14 @@
    "disposition": "2+kk",
    "area_sqm": 47.0,
    "balcony_sqm": 17.4,
-   "price_czk": 10279300,
-   "status": "volny",
-   "status_raw": "Volné",
+   "status": "rezervace",
+   "status_raw": "Rezervováno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "last_price_czk": 10279300,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-16T01:27:22Z"
   },
   "B5.6": {
    "id": "B5.6",
@@ -717,14 +717,14 @@
    "disposition": "2+kk",
    "area_sqm": 47.0,
    "balcony_sqm": 17.4,
-   "price_czk": 10279300,
-   "status": "volny",
-   "status_raw": "Volné",
+   "status": "rezervace",
+   "status_raw": "Rezervováno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "last_price_czk": 10279300,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-16T01:27:22Z"
   },
   "B5.7": {
    "id": "B5.7",
@@ -898,10 +898,10 @@
    "disposition": "2+kk",
    "area_sqm": 48.2,
    "balcony_sqm": 15.1,
-   "status": "rezervace",
-   "status_raw": "Rezervováno",
+   "status": "prodano",
+   "status_raw": "Prodáno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "baseline": true
   },
   "B7.4": {
@@ -912,14 +912,14 @@
    "disposition": "4+kk",
    "area_sqm": 110.7,
    "balcony_sqm": 71.1,
-   "price_czk": 23989500,
-   "status": "volny",
-   "status_raw": "Volné",
+   "status": "rezervace",
+   "status_raw": "Rezervováno",
    "first_seen": "2026-09-27T14:56:46Z",
-   "last_change_at": "2026-09-27T14:56:46Z",
+   "last_change_at": "2026-12-16T01:27:22Z",
    "last_price_czk": 23989500,
    "last_price_at": "2026-09-27T14:56:46Z",
-   "baseline": true
+   "baseline": true,
+   "price_hidden_at": "2026-12-16T01:27:22Z"
   }
  }
 }
