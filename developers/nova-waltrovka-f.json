@@ -11,8 +11,8 @@
  "gone_means": "rezervováno/prodáno (web prodané z ceníku vyřazuje)",
  "access_note": "robots.txt neexistuje (404); podmínky zakazují jen zásah do obsahu webu",
  "baseline_at": "2026-09-27T14:56:46Z",
- "fetched_at": "2026-12-16T16:14:28Z",
- "last_ok_at": "2026-12-16T16:14:28Z",
+ "fetched_at": "2026-12-17T11:51:03Z",
+ "last_ok_at": "2026-12-17T11:51:03Z",
  "units": {
   "F10.001": {
    "id": "F10.001",
@@ -621,11 +621,11 @@
    "price_excl_vat_czk": 7697321,
    "price_with_extras_czk": 8621000,
    "extras": "SK45",
-   "status": "volny",
-   "status_raw": "Dostupný",
+   "status": "predrezervace",
+   "status_raw": "Předrezervace",
    "source_created_at": "2025-02-14T11:00:11.548Z",
    "first_seen": "2026-12-05T14:38:07Z",
-   "last_change_at": "2026-12-05T14:38:07Z",
+   "last_change_at": "2026-12-17T11:51:03Z",
    "last_price_czk": 8621000,
    "last_price_at": "2026-12-05T14:38:07Z"
   },
