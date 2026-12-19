@@ -13114,6 +13114,60 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1312321612"
  },
+ "1313103948": {
+  "address": {
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Novovysočanská 224/17, Vysočany"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "ID: Sale302Ni\r\n\r\nSmart Relo prodává plně vybavený byt v historickém činžovním domě 28 City Nest. Stavba prochází kompletní rekonstrukcí s technologiemi novostavby, hotovo má být ve 2. čtvrtletí 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nAdresa: Novovysočanská 224/17, Praha 9 Vysočany\r\nJednotka: č. 224/302\r\nPlocha: 18,55 m2 (pokoj 16,07 m2, koupelna s WC 1,75 m2, společná předsíň 0,73 m2)\r\nPodlaží: 3. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 6 121 500 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nLožnici vymezuje prosklená příčka se zrcadlovou plochou. Ve dne ji s",
+  "disposition": "2+kk",
+  "fees_czk": 2500,
+  "first_seen": "2026-12-13T13:23:55Z",
+  "floor_area_sqm": 18.0,
+  "floor_number": 3,
+  "furnished": "ano",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "224",
+  "id": 1313103948,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24RtGIn1fg2/396e.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJCsTs1TPkIn1fhZ/34bd.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpBgR54QmTIn1fh1/3af5.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJ33UBTEvIn1fiZ/4cf4.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCpx1yRG0In1fi2/18d6.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 6121500,
+  "lat": 50.1006219968657,
+  "locality": "Novovysočanská, Vysočany, Praha",
+  "lon": 14.4894817036819,
+  "price_czk": 6121500,
+  "price_czk_per_sqm": 340083,
+  "relist_of": {
+   "first_seen": "2026-12-03T18:22:19Z",
+   "gone_at": "2026-12-14T06:33:18Z",
+   "id": 1524392012,
+   "listed_since": "2026-12-03T18:22:19Z",
+   "price_czk": 6025800,
+   "text_similarity": 0.59,
+   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/1524392012",
+   "verdict": "same"
+  },
+  "seller_name": "Bc. Igor Chotinskij",
+  "source": "sreality",
+  "street": "Novovysočanská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24RtGIn1fg2/396e.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 2+kk 18 m²",
+  "total_czk": 6121500,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/1313103948"
+ },
  "1314792268": {
   "address": {
    "note": "Sreality uvádí jen ulici, číslo domu neznámé",
@@ -27811,33 +27865,38 @@
   "city_part": "Košíře",
   "description": "Nabízíme k pronájmu kompletně zrekonstruovaný byt 2+kk o celkové rozloze 60 m², který se nachází v přízemí krásné vily v ulici Jinonická, Praha 5 - Košíře. Byt prošel komplexní renovací: nová podlaha, moderní kuchyňská linka se základními spotřebiči (trouba, varná deska),  zrekonstruovaná koupelna, ve které je zcela nový plynový kotel. Byt má předzahrádku o rozloze 3 m², případně je možnost využívat celou (sdílenou) zahradu. Parkovat lze na parkovišti před areálem Business Park Košíře. Byt je svou dispozicí vhodný pro jednotlivce či pár (nekuřáky) bez domácích mazlíčků.\r\n\r\nKauci lze nahradit pojištěním nájemního vztahu za 4.900 Kč ročně.\r\n\r\nZájemci, kontaktujte nás prosím výhradně prostřednictvím kontaktního formuláře u inzerátu či emailem. Do zprávy prosím stručně uveďte počet osob, zaměstnání nebo zdroj příjmu a předpokládaný termín nastěhování.",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-11-21T12:39:17Z",
+    "returned_at": "2026-11-23T01:01:56Z"
+   }
+  ],
   "fees_czk": 1000,
   "first_seen": "2026-11-09T18:52:48Z",
   "floor_area_sqm": 57.0,
   "floor_number": 1,
-  "gone_at": "2026-11-21T12:39:17Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "id": 1632202828,
   "images": [
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkC4TclFNgJIUAHxU/347b.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCEwoKBgH1IUAHx3/c188.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkDyuEmNUGcIUAHyY/8148.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkbxLFFR4uIUAHy0/9820.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCMOiiBdByIUAHzT/573e.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kO20jS1CRvXEPkE7SIgw3Pa/3446.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kO20jS1CRvCE06PF9iIgw3Q0/12cb.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPX96rkix4ECOp4FRIgw3ST/96ab.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPX96rkix4B7zq09BIgw3TW/4420.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPX96rkix4Bz0dhFQIgw3VR/cabe.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
   ],
   "is_new_building": false,
-  "last_price_czk": 23000,
+  "last_price_czk": 20900,
   "lat": 50.0637429256293,
   "locality": "Jinonická, Košíře, Praha",
   "lon": 14.3766334148813,
-  "price_czk": 23000,
-  "price_czk_per_sqm": 447,
-  "returned_at": "2026-11-23T01:01:56Z",
+  "price_czk": 20900,
+  "price_czk_per_sqm": 411,
   "seller_name": "Bc. Lukáš Kytýr",
   "source": "sreality",
   "street": "Jinonická",
-  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkC4TclFNgJIUAHxU/347b.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kO20jS1CRvXEPkE7SIgw3Pa/3446.jpeg?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Pronájem bytu 2+kk 57 m²",
-  "total_czk": 25500,
+  "total_czk": 23400,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1632202828"
  },
@@ -29053,6 +29112,48 @@
   "total_czk": 23700,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/1656094796"
+ },
+ "1656295500": {
+  "address": {
+   "distance_m": 15,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (15 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Na Břehu 298/25, Vysočany"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "Představujeme vám prosvětlený městský byt po rozsáhlé a nákladné rekonstrukci, která byla realizována s maximálním důrazem na detail a kvalitu použitých materiálů.\r\nInteriér sází na nadčasovou eleganci. Najdete zde jak moderní podlahové krytiny v obytné zóně s přípravou pro kuchyňskou linku, tak precizně zrenovované dřevěné parkety v dalších pokojích. Velkoformátové obklady v koupelně v kombinaci s praktickým oknem podtrhují vysoký standard celého bytu.\r\nTechnické zázemí (vlastní plynový kotel, přípojky na pračku a sušičku) je chytře umístěno v samostatné komoře, aby nerušilo estetiku bydlení.\r\nLokalita pražských Vysočan kombinuje plnou občanskou vybavenost (NC Fénix, úřady, školy, lékaři) s výbornou dopravní dostupností (metro, vlak, tramvaje) a bohatými možnostmi relaxace v přírodě (park Podviní, Rokytka). Okna bytu jsou orientována do klidné zeleně.\r\nK bytu patří velký, čistý, suchý sklep v 1. podzemním podlaží domu.\r\nTento byt je ideální volbou pro náročné klienty, kteří hledají nové bydlení bez nutnosti dalších investic. Pro domluvení prohlídky nás neváhejte kontaktovat.",
+  "disposition": "3+kk",
+  "first_seen": "2026-10-06T18:38:27Z",
+  "floor_area_sqm": 83.0,
+  "floor_number": 3,
+  "gone_at": "2026-12-19T14:11:47Z",
+  "id": 1656295500,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir80eAkBOLCIdUhYl/4579.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BdE7taTWIdUhZK/9c39.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BjpuehnYIdUhZq/e434.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDgKF2BSlIdUhaR/21e9.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCYqEhBVERIdUha3/ac8d.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 10800000,
+  "lat": 50.108218,
+  "locality": "Na Břehu, Vysočany, Praha",
+  "lon": 14.499136,
+  "price_czk": 10800000,
+  "price_czk_per_sqm": 130120,
+  "seller_name": "Daniel Korda",
+  "source": "sreality",
+  "street": "Na Břehu",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir80eAkBOLCIdUhYl/4579.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 3+kk 83 m²",
+  "total_czk": 10800000,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/3%2Bkk/x/1656295500"
  },
  "1658257484": {
   "address": {
@@ -31103,6 +31204,49 @@
   "total_czk": 10490000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/1703280716"
+ },
+ "1705009228": {
+  "address": {
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Novovysočanská 224/17, Vysočany"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "ID: Sale204Ni\r\n\r\nSmart Relo prodává zařízený byt v historickém činžovním domě 28 City Nest. Budova prochází celkovou obnovou s technologiemi novostavby, hotovo má být ve druhém kvartálu 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nAdresa: Novovysočanská 224/17, Praha 9 Vysočany\r\nJednotka: č. 224/204\r\nPlocha: 20,43 m2 (pokoj 16,54 m2, koupelna s WC 1,78 m2, společná předsíň 2,11 m2)\r\nPodlaží: 2. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 6 741 900 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nLůžko od pohovky dělí skleněná příčka se zrcadlovou úpravou. Ve dne ji odsun",
+  "disposition": "2+kk",
+  "fees_czk": 2500,
+  "first_seen": "2026-12-08T23:40:41Z",
+  "floor_area_sqm": 20.0,
+  "floor_number": 2,
+  "furnished": "ano",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "224",
+  "id": 1705009228,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJBwCAwCmEIldofw/85c1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LDdvbMEw8IldogY/8f61.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJB0hXfCXYIldog8/99bd.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LC4aFmCjVIldohh/375d.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 6741900,
+  "lat": 50.1006219968657,
+  "locality": "Novovysočanská, Vysočany, Praha",
+  "lon": 14.4894817036819,
+  "price_czk": 6741900,
+  "price_czk_per_sqm": 337095,
+  "seller_name": "Bc. Igor Chotinskij",
+  "source": "sreality",
+  "street": "Novovysočanská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJBwCAwCmEIldofw/85c1.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 2+kk 20 m²",
+  "total_czk": 6741900,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/1705009228"
  },
  "1705336908": {
   "address": {
@@ -46423,12 +46567,16 @@
    {
     "gone_at": "2026-11-22T16:24:43Z",
     "returned_at": "2026-11-23T14:35:10Z"
+   },
+   {
+    "gone_at": "2026-12-07T21:57:41Z",
+    "returned_at": "2026-12-08T11:01:52Z"
    }
   ],
   "first_seen": "2026-11-10T12:40:02Z",
   "floor_area_sqm": 29.0,
   "floor_number": 1,
-  "gone_at": "2026-12-07T21:57:41Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "house_number": "1185",
   "id": 2001338444,
   "images": [
@@ -46455,7 +46603,6 @@
    "url": "https://www.sreality.cz/detail/prodej/byt/1%2B1/x/1624748108",
    "verdict": "same"
   },
-  "returned_at": "2026-12-08T11:01:52Z",
   "seller_name": "Bc. Igor Chotinskij",
   "source": "sreality",
   "street": "Hartigova",
@@ -47655,43 +47802,49 @@
  },
  "2027708492": {
   "address": {
-   "distance_m": 7,
-   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (7 m od bodu)",
-   "precision": "estimate",
-   "source": "nominatim",
-   "text": "Sokolovská 139/320, Prosek"
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Novovysočanská 224/17, Vysočany"
   },
-  "address_exact": false,
+  "address_exact": true,
   "approx_location": false,
   "area": "vysocany",
   "city_part": "Vysočany",
-  "description": "ID: Sale405Ni\r\n\r\nSmart Relo nabízí k prodeji kompletně zařízený byt v historickém činžovním domě v Praze 9. Dům prochází celkovou rekonstrukcí s technologiemi novostavby, dokončení je plánováno na 2. čtvrtletí 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nJednotka: č. 405\r\nPlocha: 23,58 m2 (pokoj 18,44 m2, koupelna s WC 3,02 m2, podíl na předsíni 2,12 m2)\r\nPodlaží: 4. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 7 781 400 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nLožnici odděluje skleněná příčka se zrcadlovým povrchem. Přes den ji složíte ke stěně, večer zavřete a m",
+  "description": "ID: Sale405Ni\r\n\r\nSmart Relo nabízí k prodeji kompletně zařízený byt v historickém činžovním domě 28 City Nest. Dům prochází celkovou rekonstrukcí s technologiemi novostavby, dokončení je plánováno na 2. čtvrtletí 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nAdresa: Novovysočanská 224/17, Praha 9 Vysočany\r\nJednotka: č. 224/405\r\nPlocha: 23,58 m2 (pokoj 18,44 m2, koupelna s WC 3,02 m2, podíl na předsíni 2,12 m2)\r\nPodlaží: 4. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 7 781 400 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nLožnici odděluje skleněná příčka se zrcadlovým p",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-12-07T21:57:41Z",
+    "returned_at": "2026-12-08T11:01:52Z"
+   }
+  ],
   "fees_czk": 2500,
   "first_seen": "2026-12-03T18:22:19Z",
   "floor_area_sqm": 23.0,
   "floor_number": 4,
   "furnished": "ano",
-  "gone_at": "2026-12-07T21:57:41Z",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "224",
   "id": 2027708492,
   "images": [
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDoIoZBZjIiHDmi/82e4.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIEg5IiHDnN/0762.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapQVacBxVIiHDnx/7e3d.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDoIoZBZjIiHDof/cacf.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24CrlIldSIK/3679.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LCohZ6DXqIldSJF/dfb8.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCstAEEprIldSJx/b98f.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJB0hXfCTCIldSKk/29ec.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LC4qDmEzqIldSLN/33c4.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
   ],
   "is_new_building": false,
   "last_price_czk": 7781400,
-  "lat": 50.1099395559229,
+  "lat": 50.1006219968657,
   "locality": "Novovysočanská, Vysočany, Praha",
-  "lon": 14.4998400839415,
+  "lon": 14.4894817036819,
   "price_czk": 7781400,
   "price_czk_per_sqm": 338322,
-  "returned_at": "2026-12-08T11:01:52Z",
   "seller_name": "Bc. Igor Chotinskij",
   "source": "sreality",
   "street": "Novovysočanská",
-  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDoIoZBZjIiHDmi/82e4.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24CrlIldSIK/3679.jpeg?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Prodej bytu 2+kk 23 m²",
   "total_czk": 7781400,
   "transaction_type": "prodej",
@@ -53485,6 +53638,50 @@
   "total_czk": 19500,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/2160726092"
+ },
+ "2161205324": {
+  "address": {
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Novovysočanská 224/17, Vysočany"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "ID: Sale201Ni\r\n\r\nSmart Relo prodává plně zařízený byt v historickém činžovním domě 28 City Nest. Budova prochází kompletní rekonstrukcí s technologiemi novostavby a hotová má být do konce června 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nAdresa: Novovysočanská 224/17, Praha 9 Vysočany\r\nJednotka: č. 224/201\r\nPlocha: 20,17 m2 (pokoj 16,39 m2, koupelna s WC 3,05 m2, společná předsíň 0,73 m2)\r\nPodlaží: 2. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 6 656 100 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nLožnici odděluje skleněná příčka se zrcadlovou úpravou. Přes den se",
+  "disposition": "2+kk",
+  "fees_czk": 2500,
+  "first_seen": "2026-12-08T11:01:52Z",
+  "floor_area_sqm": 20.0,
+  "floor_number": 2,
+  "furnished": "ano",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "224",
+  "id": 2161205324,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJ33UBC0tIldY3V/f2c3.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJCsTs1EVzIldY4L/f30d.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpvQvbF4dIldY41/43a4.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpBgR54FRQIldY5k/909d.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCstAEEqhIldY6K/22ff.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 6656100,
+  "lat": 50.1006219968657,
+  "locality": "Novovysočanská, Vysočany, Praha",
+  "lon": 14.4894817036819,
+  "price_czk": 6656100,
+  "price_czk_per_sqm": 332805,
+  "seller_name": "Bc. Igor Chotinskij",
+  "source": "sreality",
+  "street": "Novovysočanská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJ33UBC0tIldY3V/f2c3.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 2+kk 20 m²",
+  "total_czk": 6656100,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2161205324"
  },
  "2161897548": {
   "address": {
@@ -63817,6 +64014,7 @@
   "lon": 14.464117080296399,
   "price_czk": 12499000,
   "price_czk_per_sqm": 178557,
+  "returned_at": "2026-12-19T14:10:24Z",
   "source": "sreality",
   "street": "Molákova",
   "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkBQkMFLRHBIVGoOC/9169.png?fl=res,400,400,1|shr,,20|webp,60",
@@ -71678,43 +71876,49 @@
  },
  "2564579404": {
   "address": {
-   "distance_m": 7,
-   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (7 m od bodu)",
-   "precision": "estimate",
-   "source": "nominatim",
-   "text": "Sokolovská 139/320, Prosek"
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Novovysočanská 224/17, Vysočany"
   },
-  "address_exact": false,
+  "address_exact": true,
   "approx_location": false,
   "area": "vysocany",
   "city_part": "Vysočany",
-  "description": "ID: Sale202Ni\r\n\r\nSmart Relo nabízí k prodeji kompletně zařízený byt v historickém činžovním domě v Praze 9. Dům prochází celkovou rekonstrukcí s technologiemi novostavby, dokončení je plánováno na 2. čtvrtletí 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nJednotka: č. 202\r\nPlocha: 18,57 m2 (pokoj 16,03 m2, koupelna s WC 1,81 m2, podíl na předsíni 0,73 m2)\r\nPodlaží: 2. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 6 128 100 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nLožnici odděluje skleněná příčka se zrcadlovým povrchem. Přes den ji složíte ke stěně, večer zavřete a m",
+  "description": "ID: Sale202Ni\r\n\r\nSmart Relo nabízí k prodeji kompletně zařízený byt v historickém činžovním domě 28 City Nest. Dům prochází celkovou rekonstrukcí s technologiemi novostavby, dokončení je plánováno na 2. čtvrtletí 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nAdresa: Novovysočanská 224/17, Praha 9 Vysočany\r\nJednotka: č. 224/202\r\nPlocha: 18,57 m2 (pokoj 16,03 m2, koupelna s WC 1,81 m2, podíl na předsíni 0,73 m2)\r\nPodlaží: 2. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 6 128 100 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nLožnici odděluje skleněná příčka se zrcadlovým p",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-12-07T21:57:41Z",
+    "returned_at": "2026-12-08T11:01:52Z"
+   }
+  ],
   "fees_czk": 2500,
   "first_seen": "2026-12-03T18:22:19Z",
   "floor_area_sqm": 18.0,
   "floor_number": 2,
   "furnished": "ano",
-  "gone_at": "2026-12-07T21:57:41Z",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "224",
   "id": 2564579404,
   "images": [
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkP4pDwOIiHFKV/54b1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapBWL8cBYdIiHFLG/2d0a.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkB3Uh32kIiHFLp/da2c.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
-   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLIoIiHFMT/3fd4.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LCohZ6DXqIldM5f/3c78.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJB0hXfCVSIldM6F/d0f7.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCstAEEnsIldM6u/6e08.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJBwCAwCOdIldM7a/6ebb.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LDjyILCdkIldM8B/1bc6.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
   ],
   "is_new_building": false,
   "last_price_czk": 6128100,
-  "lat": 50.1099395559229,
+  "lat": 50.1006219968657,
   "locality": "Novovysočanská, Vysočany, Praha",
-  "lon": 14.4998400839415,
+  "lon": 14.4894817036819,
   "price_czk": 6128100,
   "price_czk_per_sqm": 340450,
-  "returned_at": "2026-12-08T11:01:52Z",
   "seller_name": "Bc. Igor Chotinskij",
   "source": "sreality",
   "street": "Novovysočanská",
-  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkP4pDwOIiHFKV/54b1.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LCohZ6DXqIldM5f/3c78.jpeg?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Prodej bytu 2+kk 18 m²",
   "total_czk": 6128100,
   "transaction_type": "prodej",
@@ -74146,10 +74350,16 @@
   "city_part": "",
   "description": "Nabízíme k prodeji krásný světlý částečně zařízený byt moderním nábytkem s prosklenou lodžií ve 2.patře s výtahem v Praze 5 Smíchově v Radlické ulici. Byt se sestává z prostorného obývacího pokoje s předsíňkou a kuchyňským koutem se spotřebiči a veškerým kuchyňským vybavením, ložnicí,koupelnou s vanou. WC je zvlášť. V místě je veškerá občanská vybavenost, výborná dostupnost MHD, metro Radlická nebo Anděl, stanice tramvaje před domem. Prohlídky možné kdykoliv po dohodě.\nVíce info u RK",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-11-23T14:36:45Z",
+    "returned_at": "2026-12-15T05:09:43Z"
+   }
+  ],
   "first_seen": "2026-11-20T17:07:35Z",
   "floor_area_sqm": 58.0,
   "floor_number": 3,
-  "gone_at": "2026-11-23T14:36:45Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "id": 2609934412,
   "images": [
    "https://d18-a.sdn.cz/d_18/c_img_qH_C/kb4JgeTdkbxLFBZljIaV7du/e059.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
@@ -74165,7 +74375,6 @@
   "lon": 14.3865737883,
   "price_czk": 12000000,
   "price_czk_per_sqm": 206897,
-  "returned_at": "2026-12-15T05:09:43Z",
   "seller_name": "Martina Mašková",
   "source": "sreality",
   "street": "Radlická",
@@ -83140,6 +83349,48 @@
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/2809667660"
  },
+ "2810404940": {
+  "address": {
+   "note": "Sreality uvádí jen ulici, číslo domu neznámé",
+   "precision": "street",
+   "source": "sreality-ulice",
+   "text": "Českomoravská, Vysočany"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "Nabízíme k pronájmu prakticky řešený, nevybavený byt o dispozici 1+kk, který se nachází ve zrekonstruovaném domě, v bezprostřední blízkosti nádraží Praha-Libeň.\n\nVybavení bytu:\n\nKuchyňská linka\nLednice\nSklokeramická varná deska\nDigestoř\nPračka\nKoupelna s vanou, umyvadlem a toaletou\n\n\nLokalita a dopravní dostupnost\n\nVelkou předností bytu je jeho strategická poloha s vynikajícím spojením do centra Prahy. Vlakem z nádraží Praha-Libeň se na Masarykovo nádraží dostanete přibližně za 6 minut. Stanice metra B – Vysočanská je vzdálena jednu zastávku MHD. V bezprostřední blízkosti domu se nacházejí rovněž autobusové a tramvajové zastávky s denními i nočními spoji.\n\nCena pronájmu:\n\nMěsíční nájemné: 21 000 Kč\nZálohy na služby pro jednu osobu: 2 500 Kč\nZálohy na služby pro dvě osoby: 3 500 Kč\n\nVratná jistota (kauce): ve výši jednoho nájmu\nProvize RK: ve výši jednoho nájmu\n\nByt je vhodný pro jednu až dvě dospělé osoby. Nájemní smlouva se uzavírá na dobu jednoho roku s možností dalšího prodloužení.\n\nK nastěhování v průběhu prosince.\n\nPro více informací nebo sjednání osobní prohlídky nás neváhejte kontaktovat na čísle [telefon skryt]. Ráda vám byt představím osobně.",
+  "disposition": "1+kk",
+  "fees_czk": 2500,
+  "first_seen": "2026-12-05T07:35:50Z",
+  "floor_area_sqm": 32.0,
+  "floor_number": 3,
+  "gone_at": "2026-12-19T14:11:47Z",
+  "id": 2810404940,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtEqbIizQK1/95f9.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapB6X1JCbTIizQLP/c001.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsFAcIizQK4/37a3.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCfxstCL6IizQK0/851a.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDnGE9CjmIizQLJ/663c.png?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 21000,
+  "lat": 50.10326755538751,
+  "locality": "Českomoravská, Vysočany, Praha",
+  "lon": 14.489886041196051,
+  "price_czk": 21000,
+  "price_czk_per_sqm": 781,
+  "seller_name": "Andrea Hrnčířová",
+  "source": "sreality",
+  "street": "Českomoravská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtEqbIizQK1/95f9.png?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 1+kk 32 m²",
+  "total_czk": 25000,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/2810404940"
+ },
  "2811916364": {
   "address": {
    "distance_m": 2,
@@ -87217,13 +87468,17 @@
    {
     "gone_at": "2026-09-23T04:38:35Z",
     "returned_at": "2026-09-26T19:15:16Z"
+   },
+   {
+    "gone_at": "2026-12-07T21:57:41Z",
+    "returned_at": "2026-12-08T11:01:52Z"
    }
   ],
   "first_seen": "2026-06-28T20:00:38Z",
   "floor_area_sqm": 40.0,
   "floor_number": 3,
   "furnished": "castecne",
-  "gone_at": "2026-12-07T21:57:41Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "house_number": "180",
   "id": 290865996,
   "images": [
@@ -87240,7 +87495,6 @@
   "lon": 14.4998567203594,
   "price_czk": 6940000,
   "price_czk_per_sqm": 173500,
-  "returned_at": "2026-12-08T11:01:52Z",
   "seller_name": "Bc. Igor Chotinskij",
   "source": "sreality",
   "street": "bratří Dohalských",
@@ -93566,6 +93820,50 @@
   "total_czk": 28200,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/3043438668"
+ },
+ "3043778636": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Bassova 1019/4, Vysočany"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "ID: Bass1019Vi\r\nVolné od: 4. 1. 2027\r\n\r\nSmart Relo představuje částečně zařízený byt 1+kk k pronájmu v Praze 9, Vysočanech, v rezidenci U Radnice. Nový byt v klidném vnitrobloku s privátním parkem, výtahem a bezbariérovým přístupem. Pet friendly: s pejskem nebo kočkou tu budete vítáni.\r\n\r\nDispozice: 1+kk\r\nUžitná plocha: 28 m²\r\nSklep: 4 m²\r\nPodlaží: 3. NP, výtah\r\nVybavení: částečně zařízeno\r\n\r\nRezidence U Radnice nabízí 155 bytů s vysokým standardem vnitřního vybavení. Dům stojí v klidné části Vysočan, v docházkové vzdálenosti od metra B Vysočanská, a jeho vnitroblok tvoří privátní park, kde si odpočinete po práci. Komplex je zabezpečen kamerovým systémem, o správu a technický servis se stará VESSAN Facility.\r\n\r\nByt o ploše 28 m² má prostorný obývací pokoj s kuchyňským koutem. Kuchyně Hanák je vybavená kvalitními spotřebiči, v předsíni je vestavěná šatní skříň, koupelna má sprchový kout, pračku a WC. V bytě je rekuperace a podlahové vytápění. K bytu náleží sklep 4 m².\r\n\r\nLokalita je velmi praktická: metro B Vysočanská 76 m, tramvajová zastávka 76 m, vlak Praha-Vysočany 308 m. V okolí je NC Fénix 240 m, poliklinika, lékárna, pošta, školy, školka, restaurace i sportoviště. Do centra s",
+  "disposition": "1+kk",
+  "first_seen": "2026-12-16T03:51:42Z",
+  "floor_area_sqm": 28.0,
+  "floor_number": 3,
+  "furnished": "castecne",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "1019",
+  "id": 3043778636,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxs6RApFbDhiAqEC2IiDInc/d2ca.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKCwuIiDIoD/21e2.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIDecIiDIog/822e.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCFb0NGQIiDIpB/a0f9.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XC1eTiC1jIiDIpk/0ea6.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 20500,
+  "lat": 50.1095293940628,
+  "locality": "Bassova, Vysočany, Praha",
+  "lon": 14.4984389154241,
+  "price_czk": 20500,
+  "price_czk_per_sqm": 786,
+  "seller_name": "Bc. Igor Chotinskij",
+  "source": "sreality",
+  "street": "Bassova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxs6RApFbDhiAqEC2IiDInc/d2ca.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 1+kk 28 m²",
+  "total_czk": 22000,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/3043778636"
  },
  "3043938380": {
   "address": {
@@ -105506,13 +105804,17 @@
    {
     "gone_at": "2026-11-08T15:10:15Z",
     "returned_at": "2026-11-09T06:08:10Z"
+   },
+   {
+    "gone_at": "2026-11-10T12:41:00Z",
+    "returned_at": "2026-11-24T03:06:58Z"
    }
   ],
   "fees_czk": 4000,
   "first_seen": "2026-08-23T19:10:36Z",
   "floor_area_sqm": 72.0,
   "floor_number": 6,
-  "gone_at": "2026-11-10T12:41:00Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "house_number": "160",
   "id": 3312042060,
   "images": [
@@ -105529,7 +105831,6 @@
   "lon": 14.450964200977339,
   "price_czk": 34100,
   "price_czk_per_sqm": 550,
-  "returned_at": "2026-11-24T03:06:58Z",
   "seller_name": "Ivanna Marionda",
   "source": "sreality",
   "street": "Křižíkova",
@@ -105672,6 +105973,50 @@
   "total_czk": 9250000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/3316150348"
+ },
+ "3316539468": {
+  "address": {
+   "distance_m": 1,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (1 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Počernická 517/53, Malešice"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Malešice",
+  "description": "Prodej zařízeného bytu 1+kk po kompletní rekonstrukci – Praha 10, Malešice\r\n\r\nHledáte moderní bydlení nebo zajímavou investiční příležitost v Praze? Nabízím k prodeji kompletně zrekonstruovaný a plně vybavený byt o dispozici 1+kk, který se nachází v 6. patře kompletně zrevitalizovaného panelového domu v oblíbené lokalitě Praha 10 – Malešice, pouhé 3 zastávky MHD od stanice metra A Želivského.\r\n\r\nByt o podlahové ploše 24 m² prošel kompletní rekonstrukcí a prodává se včetně vybavení, což umožňuje okamžité nastěhování nebo bezstarostné pronajímání.\r\n\r\n\r\nDispozice a vybavení\r\n\r\nHlavní obytný prostor nabízí prakticky řešený obývací pokoj s kuchyňským koutem. Kuchyňská linka je vybavena varnou deskou (dvojvařičem), troubou, lednicí, rychlovarnou konvicí a kávovarem. Součástí vybavení je také postel s povlečením, jídelní stůl se dvěma židlemi a pracovní stůl s křesílkem.\r\n\r\nVe vstupní chodbě se nachází prostorná šatní skříň poskytující dostatek úložného prostoru. Koupelna disponuje sprchovým koutem, umyvadlem a pračkou, toaleta je samostatná.\r\n\r\nLokalita\r\n\r\nMalešice patří mezi vyhledávané rezidenční lokality s výbornou dopravní dostupností do centra Prahy. V bezprostředním okolí najdete k",
+  "disposition": "1+kk",
+  "first_seen": "2026-12-02T14:02:20Z",
+  "floor_area_sqm": 24.0,
+  "floor_number": 7,
+  "furnished": "ano",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "517",
+  "id": 3316539468,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxyUobgwKbQMcGLIg8DdT/b426.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kPXN5fHMVvB9gHPWxIg8Ddo/8c71.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxyUobgwKBKCQYQbIg8DeA/7fe1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxyUobgwKbQMcrxIg8Deb/1819.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxyUobgwKbQMcGRIg8De2/20c5.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 5190000,
+  "lat": 50.082052525,
+  "locality": "Počernická, Malešice, Praha",
+  "lon": 14.4999406473035,
+  "price_czk": 5190000,
+  "price_czk_per_sqm": 216250,
+  "seller_name": "Martin Kratochvíl",
+  "source": "sreality",
+  "street": "Počernická",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxyUobgwKbQMcGLIg8DdT/b426.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 1+kk 24 m²",
+  "total_czk": 5190000,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/1%2Bkk/x/3316539468"
  },
  "3318165580": {
   "address": {
@@ -112131,12 +112476,18 @@
   "city_part": "Vysočany",
   "description": "ID: Freyova54G\r\n\r\nPronájem mezonetového bytu 2+kk, 56 m²  Praha 9, Vysočany, Freyova\r\n\r\nNabízíme k pronájmu světlý mezonetový byt o dispozici 2+kk a celkové ploše 56 m², který se nachází ve zrekonstruovaném bytovém domě na adrese Freyova 236/5, Praha 9  Vysočany.\r\n\r\nByt je dispozičně řešen ve dvou úrovních. Kuchyňská linka je vybavena lednicí, pračkou, sklokeramickou varnou deskou a digestoří. K dispozici je také prostor pro instalaci myčky nádobí.\r\n\r\nKoupelna je vybavena vanou, umyvadlem a toaletou.\r\n\r\nVelkou výhodou je dobrá dopravní dostupnost. Nedaleko domu se nachází Nádraží Libeň s vlakovými, tramvajovými a autobusovými spoji. Na Masarykovo nádraží se lze dostat vlakem přibližně za 6 minut. Stanice metra B Vysočanská je vzdálena jednu zastávku MHD.\r\n\r\nMajitel preferuje jednu až čtyři osoby. Byt je vhodný také pro studenty.\r\n\r\nK nastěhování 1.2.2027\r\n\r\nNájemné: 28 000 Kč/měsíc\r\nPoplatky: 3 000 Kč pro jednu osobu, 4 000 Kč pro dvě osoby\r\nVratná kauce: 31 000 Kč\r\nProvize RK: 31 000 Kč pro jednu osobu, 32 000 Kč pro dvě osoby\r\n\r\nPro více informací nebo sjednání osobní prohlídky nás neváhejte kontaktovat.",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-12-07T21:57:41Z",
+    "returned_at": "2026-12-08T11:01:52Z"
+   }
+  ],
   "fees_czk": 3000,
   "first_seen": "2026-11-25T00:43:55Z",
   "floor_area_sqm": 55.0,
   "floor_number": 4,
   "furnished": "ne",
-  "gone_at": "2026-12-07T21:57:41Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "id": 3467931724,
   "images": [
    "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCjjIUUkKIdATwT/a4ac.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
@@ -112152,7 +112503,6 @@
   "lon": 14.502656011427,
   "price_czk": 28000,
   "price_czk_per_sqm": 591,
-  "returned_at": "2026-12-08T11:01:52Z",
   "seller_name": "Bc. Igor Chotinskij",
   "source": "sreality",
   "street": "Freyova",
@@ -115378,12 +115728,18 @@
   "city_part": "Vysočany",
   "description": "ID: UHarfy6\r\n\r\nÚtulný, čistý, teplý byt s nábytkem a domácími spotřebiči (TV s Netflix, myčka, lednice, pračka). Byt je po kompletní rekonstrukci, dá se říct nový. Nachází se ve 2. patře cihlového domu bez výtahu. Výborná dopravní dostupnost, 5 minut na metro Vysočanská.\r\n\r\nByt je k nastěhování 25.12.2026\r\n\r\nCena: 22 000 Kč/měsíc\r\nPoplatky: 5 000 Kč/měsíc včetně internetu\r\nKauce: 40 000 Kč\r\nProvize agentury: 27 000 Kč\r\n\r\nVolejte, pište: Viber, WhatsApp, Telegram\r\nPři telefonování prosím sdělte ID číslo bytu.",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-12-07T21:57:41Z",
+    "returned_at": "2026-12-08T11:01:52Z"
+   }
+  ],
   "fees_czk": 5000,
   "first_seen": "2026-10-22T13:55:36Z",
   "floor_area_sqm": 40.0,
   "floor_number": 2,
   "furnished": "ano",
-  "gone_at": "2026-12-07T21:57:41Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "house_number": "272",
   "id": 3527934028,
   "images": [
@@ -115400,7 +115756,6 @@
   "lon": 14.504571553038,
   "price_czk": 22000,
   "price_czk_per_sqm": 712,
-  "returned_at": "2026-12-08T11:01:52Z",
   "seller_name": "Bc. Igor Chotinskij",
   "source": "sreality",
   "street": "U Harfy",
@@ -117638,10 +117993,16 @@
   "city_part": "Žižkov",
   "description": "PRONÁJEM ZAŘÍZENÉHO BYTU 2+kk | 46 m² | PRAHA 3 – ŽIŽKOV\n\n 21 900 Kč / měsíc + poplatky\n\n Volný od 1. 2. 2027\n\nNabízíme k pronájmu příjemný, zařízený byt o dispozici 2+kk a velikosti 46 m² v ulici Biskupcova 69, Praha 3 – Žižkov.\n\nByt nabízí dva samostatné neprůchozí pokoje, kuchyňský kout umístěný v chodbě a praktické uspořádání prostoru. V jednom z pokojů je vestavěné patro na spaní. Ideální bydlení pro jednotlivce nebo pár.\n\n LOKALITA, KDE MÁTE VŠE PO RUCE\n\nVelkou předností bytu je jeho poloha v oblíbené části Žižkova, která nabízí skvělou kombinaci městského života, sportu a odpočinku.\n\n Tramvajová zastávka Biskupcova přibližně 2 minuty pěšky, výborné spojení do centra Prahy.\n\n V okolí najdete příjemné kavárny, bistra, restaurace, obchody i veškeré služby pro každodenní život.\n\n Jen pár minut chůze se nachází sportovní areál Pražačka s venkovním koupalištěm, krytým bazénem, saunou, fitness a sportovišti.\n\n Nedaleko je také park Vítkov, ideální pro procházky, běhání, cyklistiku i odpočinek v zeleni.\n\nPODMÍNKY PRONÁJMU\n\n Nájemné: 21 900 Kč / měsíc\n\n• Poplatky za služby dle skutečných nákladů\n\n• Elektřina a plyn se převádějí na nového nájemníka\n\n• Vratná kauce: 43 800 Kč\n\n• K nast",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-11-12T12:43:56Z",
+    "returned_at": "2026-12-04T20:57:10Z"
+   }
+  ],
   "first_seen": "2026-11-05T12:20:22Z",
   "floor_area_sqm": 46.0,
   "floor_number": 2,
-  "gone_at": "2026-11-12T12:43:56Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "house_number": "1749",
   "id": 3566534732,
   "images": [
@@ -117658,7 +118019,6 @@
   "lon": 14.479130163356132,
   "price_czk": 21900,
   "price_czk_per_sqm": 509,
-  "returned_at": "2026-12-04T20:57:10Z",
   "source": "sreality",
   "street": "Biskupcova",
   "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TCcWhaDTarIRkE5q/8df5.png?fl=rot,270,0|?fl=res,400,400,1|shr,,20|webp,60",
@@ -132337,12 +132697,18 @@
   "city_part": "Vysočany",
   "description": "ID: Freyova51CD\r\n\r\nNabízíme k pronájmu světlý byt o dispozici 2+kk, který se nachází ve 3. patře zrekonstruovaného domu bez výtahu,  Praha 9  Vysočany.\r\n\r\nKuchyňská linka je vybavena lednicí, sklokeramickým sporákem se čtyřmi varnými zónami, troubou a digestoří. Koupelna disponuje vanou, umyvadlem a pračkou. Toaleta je samostatná.\r\n\r\nVelkou výhodou je dobrá dopravní dostupnost. Nedaleko domu se nachází Nádraží Libeň s vlakovými, tramvajovými a autobusovými spoji. Stanice metra B Vysočanská je vzdálena jednu zastávku MHD. Vlakem se lze dostat na Masarykovo nádraží přibližně za 6 minut.\r\n\r\nMajitel preferuje jednu až dvě dospělé osoby. Nájemní smlouva se uzavírá na jeden rok s možností prodloužení.\r\n\r\nK nastěhování od 1.12.2026\r\n\r\nNájemné: 27 500 Kč/měsíc\r\nPoplatky: 2 500 Kč pro jednu osobu, 3 500 Kč pro dvě osoby\r\nCelkové měsíční náklady: 30 000 Kč pro jednu osobu, 31 000 Kč pro dvě osoby\r\nVratná kauce: 30 000 Kč\r\nProvize RK: 30 000 Kč pro jednu osobu, 31 000 Kč pro dvě osoby\r\n\r\nPro více informací nebo sjednání osobní prohlídky nás neváhejte kontaktovat.",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-12-07T21:57:41Z",
+    "returned_at": "2026-12-08T11:01:52Z"
+   }
+  ],
   "fees_czk": 2500,
   "first_seen": "2026-11-25T14:20:44Z",
   "floor_area_sqm": 50.0,
   "floor_number": 4,
   "furnished": "ne",
-  "gone_at": "2026-12-07T21:57:41Z",
+  "gone_at": "2026-12-19T14:11:47Z",
   "id": 3884216396,
   "images": [
    "https://d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBH1sbMNJIdFOor/25e8.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
@@ -132358,7 +132724,6 @@
   "lon": 14.502656011427,
   "price_czk": 27000,
   "price_czk_per_sqm": 620,
-  "returned_at": "2026-12-08T11:01:52Z",
   "seller_name": "Bc. Igor Chotinskij",
   "source": "sreality",
   "street": "Freyova",
@@ -134797,6 +135162,50 @@
   "total_czk": 51821,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/3939942476"
+ },
+ "3944435788": {
+  "address": {
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Novovysočanská 224/17, Vysočany"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "ID: Sale304Ni\r\n\r\nSmart Relo nabízí k prodeji zařízený byt v historickém činžovním domě 28 City Nest. Objekt prochází celkovou rekonstrukcí s technologiemi novostavby, dokončení je plánováno na 2. čtvrtletí 2027.\r\n\r\nByt je ve stavební dokumentaci veden jako 1+kk. Jeho interiér je funkčně řešen jako 2+kk: zahrnuje obytnou část s kuchyňským koutem a oddělenou spací část.\r\n\r\nAdresa: Novovysočanská 224/17, Praha 9 Vysočany\r\nJednotka: č. 224/304\r\nPlocha: 20,51 m2 (pokoj 16,61 m2, koupelna s WC 1,79 m2, společná předsíň 2,11 m2)\r\nPodlaží: 3. NP, výtah\r\nVytápění a chlazení: centrální tepelná čerpadla, v bytě FCU\r\nCena: 6 768 300 Kč, právní servis v ceně, provizi hradí prodávající\r\n\r\nPro investory: V případě zájmu vám spolupracující společnost zajistí nájemníka na dobu tří let s garantovanou měsíční platbou 29 000 Kč (včetně záloh na služby ve výši 2 500 Kč). Za úhradu těchto plateb ručí developer.\r\n\r\nBonus od developera: Výhradně při koupi bytu prostřednictvím makléře získáte jako dárek LG StanbyME 2 Max - přenosný 32palcový dotykový displej s rozlišením 4K, vestavěnou baterií a pojízdným stojanem, vyobrazený na fotografiích bytu.\r\n\r\nMísto na spaní dělí od obýváku skládací skleněná stěna s",
+  "disposition": "2+kk",
+  "fees_czk": 2500,
+  "first_seen": "2026-12-16T03:51:42Z",
+  "floor_area_sqm": 20.0,
+  "floor_number": 3,
+  "furnished": "ano",
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "224",
+  "id": 3944435788,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nOyKxaW35pCh97ZCueIo9oJD/6fbf.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nOyKxaW35pCh97ZCueIo9oJj/ed95.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kOeH76ZzJoDzGg2BuVIo9oKL/fc79.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kOeH76ZzJoCeeavBikIo9oKq/55b1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2AMzH38tJY82CrWIo9oLZ/6169.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 6768300,
+  "lat": 50.1006219968657,
+  "locality": "Novovysočanská, Vysočany, Praha",
+  "lon": 14.4894817036819,
+  "price_czk": 6768300,
+  "price_czk_per_sqm": 338415,
+  "seller_name": "Bc. Igor Chotinskij",
+  "source": "sreality",
+  "street": "Novovysočanská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/nOyKxaW35pCh97ZCueIo9oJD/6fbf.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 2+kk 20 m²",
+  "total_czk": 6768300,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/3944435788"
  },
  "394461260": {
   "address": {
@@ -150165,6 +150574,45 @@
   "total_czk": 29000,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/4260438092"
+ },
+ "4260704332": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Davídkova 50/22, Libeň"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Libeň",
+  "description": "Nabízíme k prodeji světlý a kompletně vybavený byt o dispozici 2+kk a výměře 40 m², situovaný v 4. a posledním patře bytového domu bez výtahu v ulici Davídkova, Praha 8 – Libeň.\nVeškeré fotografie v inzerátu jsou autentické a zachycují skutečný stav nabízeného bytu. Nejedná se o vizualizace ani o fotografie vytvořené či upravené pomocí umělé inteligence (AI).\nDispozici tvoří samostatný pokoj o výměře 11,02 m², prostorný obývací pokoj s kuchyňským koutem o výměře 25,21 m² a koupelna s WC o velikosti 3,51 m².\n\nByt se prodává vybavený a připravený k okamžitému nastěhování. Kuchyňská linka je vybavena lednicí, troubou, elektrickým sporákem a myčkou nádobí. Součástí vybavení obývacího prostoru šatní skříň. V koupelně se nachází sprchový kout, WC, pračka a úložné prostory. Ložnice je vybavena manželskou postelí a komodou.\n\nDům prošel v roce 2012 kompletní rekonstrukcí. Umístění bytu v nejvyšším podlaží poskytuje větší soukromí a výhodu v podobě absence sousedů nad bytem.\n\nVelkou předností nemovitosti je lokalita s velmi dobrou dopravní dostupností a kompletní občanskou vybaveností. V okolí se nacházejí obchody, restaurace, školy, školka, pošta, zdravotnická zařízení i sportovní areál.\nV ",
+  "disposition": "2+kk",
+  "first_seen": "2026-09-14T20:23:00Z",
+  "floor_area_sqm": 40.0,
+  "floor_number": 4,
+  "gone_at": "2026-12-19T14:11:47Z",
+  "house_number": "50",
+  "id": 4260704332,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/nOdL4BtPEyCly89mRHxbIMq/58ac.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/k0OqwCKRBOXzTW2HxbIMn/bc17.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/k0OqwCKREB0Tc6vHxbILa/c5bb.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/k0OqwCKREBG8FCMcHxbILg/694f.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_C/nOdL4BtPEyCly89W2HxbILZ/96b2.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": null,
+  "lat": 50.11895144586382,
+  "locality": "Davídkova, Libeň, Praha",
+  "lon": 14.469827131647579,
+  "source": "sreality",
+  "street": "Davídkova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qF_C/nOdL4BtPEyCly89mRHxbIMq/58ac.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 2+kk 40 m²",
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/4260704332"
  },
  "4260749388": {
   "address": {
@@ -194662,6 +195110,38 @@
   "total_czk": 23300,
   "transaction_type": "pronajem",
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1090790-nabidka-pronajem-bytu-plzenska-praha"
+ },
+ "bez-1090800": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Na Palouku 3237/9, Praha 10"
+  },
+  "approx_location": false,
+  "area": "vysocany",
+  "description": "Pronájem prostorného bytu 1+kk, 43 m² + balkon 3 m², Praha 10 – Strašnice, Na Palouku\n\nK dlouhodobému pronájmu přímo od majitele nabízím světlý a prostorný byt 1+kk o podlahové ploše 43 m² s balkonem 3 m², situovaný ve 2. nadzemním podlaží šestipodlažního cihlového domu s výtahem, v rezidenčním komplexu Palouk v Praze 10 – Strašnicích.\n\nByt je ve velmi dobrém a udržovaném stavu. Díky své nadstandardní výměře v kategorii 1+kk poskytuje dostatek prostoru pro pohodlné bydlení jednotlivce nebo páru.\n\nPronajímá se nezařízený, takže si jej nový nájemce může vybavit podle vlastních představ. Součástí je kuchyňská linka s varnou deskou, troubou a chladničkou a praktická vestavěná skříň v předsíni. K bytu náleží balkon o ploše 3 m².\n\nRezidenční komplex Palouk se nachází v příjemné části Strašnic, v bezprostřední blízkosti obchodního centra Vinice. V docházkové vzdálenosti jsou tramvajové zastávky ve Vinohradské a Počernické ulici. Stanice metra Strašnická je vzdálena přibližně 10 minut chůze.\n\nV okolí je veškerá občanská vybavenost včetně obchodů, restaurací a služeb.\nPo dohodě je možné za příplatek pronajmout také vlastní parkovací stání.\n\nMěsíční nájemné: 17 900 Kč  \nZálohy na služby: 3 5",
+  "disposition": "1+kk",
+  "fees_czk": 3500,
+  "first_seen": "2026-11-18T17:24:32Z",
+  "floor_area_sqm": 43,
+  "gone_at": "2026-12-19T14:11:47Z",
+  "id": "bez-1090800",
+  "images": [
+   "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1090k/1090800/1797155547-hlazwsvqhb-obra-cc-81zek-2026-2.png"
+  ],
+  "last_price_czk": 17900,
+  "lat": 50.0789668,
+  "lon": 14.4876159,
+  "price_czk": 17900,
+  "price_czk_per_sqm": 533,
+  "source": "bezrealitky",
+  "thumb": "https://api.bezrealitky.cz/media/cache/record_thumb/data/images/advert/1090k/1090800/1797155547-hlazwsvqhb-obra-cc-81zek-2026-2.png",
+  "title": "Pronájem bytu 1+kk 43 m²",
+  "total_czk": 22900,
+  "transaction_type": "pronajem",
+  "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1090800-nabidka-pronajem-bytu-na-palouku-praha"
  },
  "bez-1090815": {
   "address": {
