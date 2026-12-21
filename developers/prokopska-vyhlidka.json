@@ -10,8 +10,8 @@
  "location_note": "mezi Radlickou a Novoveskou (přibližně, u Radlické 355)",
  "access_note": "robots.txt zakazuje jen /admin/",
  "baseline_at": "2026-09-27T14:56:46Z",
- "fetched_at": "2026-12-20T11:01:12Z",
- "last_ok_at": "2026-12-20T11:01:12Z",
+ "fetched_at": "2026-12-21T13:25:25Z",
+ "last_ok_at": "2026-12-21T13:25:25Z",
  "units": {
   "A1.1.1": {
    "id": "A1.1.1",
@@ -2647,16 +2647,15 @@
    "disposition": "4+kk",
    "area_sqm": 104.3,
    "accessory_area_sqm": 101.4,
-   "price_excl_vat_czk": 17139286,
-   "price_czk": 19196000,
-   "status": "volny",
-   "status_raw": "Volný",
+   "status": "rezervace",
+   "status_raw": "Rezervovaný",
    "source_id": "44699930",
    "first_seen": "2026-10-02T11:14:58Z",
-   "last_change_at": "2026-12-20T11:01:12Z",
+   "last_change_at": "2026-12-21T13:25:25Z",
    "returned_at": "2026-10-27T10:47:53Z",
    "last_price_czk": 19196000,
-   "last_price_at": "2026-11-20T14:15:45Z"
+   "last_price_at": "2026-11-20T14:15:45Z",
+   "price_hidden_at": "2026-12-21T13:25:25Z"
   },
   "C2.1.1": {
    "id": "C2.1.1",
