@@ -42,7 +42,7 @@
  "1028513868": {
   "id": "1028513868",
   "first_seen": "2026-07-09T17:49:12Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -92,7 +92,7 @@
   "floors_total": 3,
   "backfilled": true,
   "dist_km": 1.79,
-  "deal_pct": -20,
+  "deal_pct": -21,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 1,
@@ -330,7 +330,7 @@
  "1089462348": {
   "id": "1089462348",
   "first_seen": "2026-07-08T10:06:28Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2537,8 +2537,8 @@
  "2605278028": {
   "id": "2605278028",
   "first_seen": "2026-07-07T10:47:34Z",
-  "last_seen": "2026-11-04T00:41:59Z",
-  "gone_at": "2026-11-04T19:53:47Z",
+  "last_seen": "2026-12-22T11:29:09Z",
+  "gone_at": null,
   "price_history": [
    {
     "at": "2026-07-07",
@@ -2559,11 +2559,16 @@
     "at": "2026-10-21",
     "price_czk": 25500,
     "total_czk": 35000
+   },
+   {
+    "at": "2026-12-22",
+    "price_czk": 25000,
+    "total_czk": 34500
    }
   ],
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/2605278028",
   "source": "sreality",
-  "title": "В аренду квартира 2-комн. студия 52 m²",
+  "title": "Pronájem bytu 2+kk 52 m²",
   "transaction_type": "pronajem",
   "disposition": "2+kk",
   "floor_area_sqm": 52.0,
@@ -2573,21 +2578,21 @@
   "lat": 50.112083998177106,
   "lon": 14.518455223510033,
   "pod_harfou": false,
-  "price_czk": 25500,
+  "price_czk": 25000,
   "fees_czk": 8000,
   "fees_missing": false,
   "fees_source": "note",
   "electricity_czk": 1500,
   "electricity_estimated": true,
-  "total_czk": 35000,
-  "price_czk_per_sqm": 673,
+  "total_czk": 34500,
+  "price_czk_per_sqm": 663,
   "garage": true,
   "parking": false,
   "floor_number": 6,
   "floors_total": null,
   "backfilled": true,
   "dist_km": 2.47,
-  "deal_pct": 4,
+  "deal_pct": 0,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 6,
@@ -2613,8 +2618,8 @@
   "elevator": true,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 25302,
-  "edited": "2026-10-21",
+  "views": 27536,
+  "edited": "2026-12-22",
   "since": "2026-02-13",
   "parking_state": "priced",
   "parking_price_czk": 2420,
@@ -2622,7 +2627,7 @@
   "gone_last_price_czk": 25500,
   "gone_last_total_czk": 35000,
   "area": "vysocany",
-  "resurrected_at": "2026-09-30T14:59:30Z",
+  "resurrected_at": "2026-12-22T11:29:09Z",
   "house_class": "novostavba",
   "house_class_source": "stav",
   "scope": "core"
@@ -2750,7 +2755,7 @@
  "2665009228": {
   "id": "2665009228",
   "first_seen": "2026-07-27T17:29:31Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2790,7 +2795,7 @@
   "floors_total": 5,
   "backfilled": true,
   "dist_km": 2.18,
-  "deal_pct": 8,
+  "deal_pct": 7,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 6,
@@ -2870,7 +2875,7 @@
  "2696716364": {
   "id": "2696716364",
   "first_seen": "2026-07-07T10:47:34Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -2911,7 +2916,7 @@
   "backfilled": true,
   "dist_km": 2.47,
   "price_old_czk": null,
-  "deal_pct": -9,
+  "deal_pct": -10,
   "deal_outlier": false,
   "building_condition": 6,
   "building_condition_name": "Novostavba",
@@ -2938,8 +2943,8 @@
   "elevator": null,
   "ownership": 1,
   "ownership_name": "Osobní",
-  "views": 12163,
-  "edited": "2026-12-17",
+  "views": 12303,
+  "edited": "2026-12-22",
   "since": "2026-04-29",
   "exclude_from_stats": false,
   "gone_last_price_czk": 19500,
@@ -4004,7 +4009,7 @@
  "3311853644": {
   "id": "3311853644",
   "first_seen": "2026-07-22T10:13:56Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -4045,7 +4050,7 @@
   ],
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2Bkk/x/3311853644",
   "source": "sreality",
-  "title": "На продажу квартира 2-комн. студия 60 m²",
+  "title": "Prodej bytu 2+kk 60 m²",
   "transaction_type": "prodej",
   "disposition": "2+kk",
   "floor_area_sqm": 60.0,
@@ -4069,7 +4074,7 @@
   "floors_total": 6,
   "backfilled": true,
   "dist_km": 1.39,
-  "deal_pct": -20,
+  "deal_pct": -19,
   "deal_outlier": false,
   "price_old_czk": null,
   "building_condition": 6,
@@ -6068,7 +6073,7 @@
  "45146188": {
   "id": "45146188",
   "first_seen": "2026-07-16T17:02:42Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7243,7 +7248,7 @@
  "960421964": {
   "id": "960421964",
   "first_seen": "2026-07-09T10:47:27Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7556,13 +7561,18 @@
  "bez-1012432": {
   "id": "bez-1012432",
   "first_seen": "2026-07-08T17:18:47Z",
-  "last_seen": "2026-10-20T13:44:00Z",
-  "gone_at": "2026-10-20T23:16:46Z",
+  "last_seen": "2026-12-22T11:29:09Z",
+  "gone_at": null,
   "price_history": [
    {
     "at": "2026-07-08",
     "price_czk": 24900,
     "total_czk": 26400
+   },
+   {
+    "at": "2026-12-22",
+    "price_czk": 25900,
+    "total_czk": 31900
    }
   ],
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1012432-nabidka-pronajem-bytu-podebradska-praha",
@@ -7577,27 +7587,28 @@
   "lat": 50.1042166903,
   "lon": 14.5250451823,
   "pod_harfou": false,
-  "price_czk": 24900,
+  "price_czk": 25900,
   "fees_czk": 4500,
   "fees_missing": false,
-  "fees_source": "field",
+  "fees_source": "text",
   "electricity_czk": 1500,
   "electricity_estimated": true,
-  "total_czk": 30900,
-  "price_czk_per_sqm": 618,
+  "total_czk": 31900,
+  "price_czk_per_sqm": 638,
   "garage": null,
   "parking": null,
   "backfilled": true,
   "exclude_from_stats": false,
   "dist_km": 2.55,
   "area": "vysocany",
-  "deal_pct": 1,
+  "deal_pct": 6,
   "deal_outlier": false,
   "house_class": null,
   "house_class_source": null,
   "gone_last_price_czk": 24900,
   "gone_last_total_czk": 30900,
-  "scope": "core"
+  "scope": "core",
+  "resurrected_at": "2026-12-22T11:29:09Z"
  },
  "bez-1013334": {
   "id": "bez-1013334",
@@ -7932,7 +7943,7 @@
  "bez-1020911": {
   "id": "bez-1020911",
   "first_seen": "2026-07-05T19:17:38Z",
-  "last_seen": "2026-08-03T11:05:40Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -7944,33 +7955,44 @@
     "at": "2026-08-02",
     "price_czk": 20500,
     "total_czk": 22000
+   },
+   {
+    "at": "2026-12-22",
+    "price_czk": 21900,
+    "total_czk": 26390
    }
   ],
   "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1020911-nabidka-pronajem-bytu-podebradska-praha",
   "source": "bezrealitky",
-  "title": "Pronájem bytu 1+kk 34 m²",
+  "title": "Pronájem bytu 1+kk 40 m²",
   "transaction_type": "pronajem",
   "disposition": "1+kk",
-  "floor_area_sqm": 34,
+  "floor_area_sqm": 40,
   "street": null,
-  "locality": "Vysočany (okolí Pod Harfou)",
-  "city_part": "Vysočany",
+  "locality": null,
+  "city_part": null,
   "lat": 50.1042166903,
   "lon": 14.5250451823,
   "pod_harfou": false,
-  "price_czk": 20500,
-  "fees_czk": null,
-  "fees_missing": true,
-  "fees_source": null,
+  "price_czk": 21900,
+  "fees_czk": 2990,
+  "fees_missing": false,
+  "fees_source": "text",
   "electricity_czk": 1500,
   "electricity_estimated": true,
-  "total_czk": 22000,
-  "price_czk_per_sqm": 647,
+  "total_czk": 26390,
+  "price_czk_per_sqm": 660,
   "garage": null,
   "parking": null,
   "backfilled": true,
   "exclude_from_stats": false,
-  "scope": "core"
+  "scope": "core",
+  "dist_km": 2.55,
+  "area": "vysocany",
+  "deal_pct": -14,
+  "deal_outlier": false,
+  "house_class": null,
+  "house_class_source": null
  },
  "bez-1021932": {
   "id": "bez-1021932",
@@ -9896,7 +9918,7 @@
  "bez-349115": {
   "id": "bez-349115",
   "first_seen": "2026-07-17T09:46:26Z",
-  "last_seen": "2026-12-21T18:01:50Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -11321,7 +11343,7 @@
  "bez-981957": {
   "id": "bez-981957",
   "first_seen": "2026-07-21T10:14:29Z",
-  "last_seen": "2026-12-21T18:01:50Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13690,7 +13712,7 @@
  "idnes-6a0c59a72b5ffab24208d684": {
   "id": "idnes-6a0c59a72b5ffab24208d684",
   "first_seen": "2026-07-05T19:17:38Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -13724,7 +13746,7 @@
   "backfilled": true,
   "exclude_from_stats": false,
   "dist_km": null,
-  "deal_pct": 1,
+  "deal_pct": 2,
   "deal_outlier": false,
   "area": "vysocany",
   "house_class": null,
@@ -14864,7 +14886,7 @@
  "idnes-6a2aca7dae30040b1a04a726": {
   "id": "idnes-6a2aca7dae30040b1a04a726",
   "first_seen": "2026-07-05T19:17:38Z",
-  "last_seen": "2026-12-21T18:01:50Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15260,7 +15282,7 @@
  "idnes-6a3170496e725c29510c6cd5": {
   "id": "idnes-6a3170496e725c29510c6cd5",
   "first_seen": "2026-07-05T19:17:38Z",
-  "last_seen": "2026-12-22T02:12:39Z",
+  "last_seen": "2026-12-22T11:29:09Z",
   "gone_at": null,
   "price_history": [
    {
@@ -15298,7 +15320,7 @@
   "parking": null,
   "backfilled": true,
   "dist_km": 2.27,
-  "deal_pct": -8,
+  "deal_pct": -7,
   "deal_outlier": false,
   "exclude_from_stats": false,
   "area": "vysocany",
