@@ -14701,12 +14701,16 @@
    {
     "gone_at": "2026-11-21T12:39:17Z",
     "returned_at": "2026-11-23T14:35:10Z"
+   },
+   {
+    "gone_at": "2026-12-13T00:09:42Z",
+    "returned_at": "2026-12-15T05:09:43Z"
    }
   ],
   "first_seen": "2026-09-26T20:38:36Z",
   "floor_area_sqm": 70.0,
   "floor_number": 7,
-  "gone_at": "2026-12-13T00:09:42Z",
+  "gone_at": "2026-12-24T11:30:30Z",
   "id": 1331441740,
   "images": [
    "https://d18-a.sdn.cz/d_18/c_img_qF_B/nOdL4BtPEyCi6LRBUSHtNB2i/3d0a.png?fl=res,800,800,1|shr,,20|jpg,80",
@@ -14716,19 +14720,18 @@
    "https://d18-a.sdn.cz/d_18/c_img_qF_B/k0OqwCKRB7OXgBkvHtOAGx/9416.png?fl=res,800,800,1|shr,,20|jpg,80"
   ],
   "is_new_building": false,
-  "last_price_czk": 10000000,
+  "last_price_czk": 9500000,
   "lat": 50.03752006919645,
   "locality": "Lohniského, Hlubočepy, Praha",
   "lon": 14.37442929375788,
-  "price_czk": 10000000,
-  "price_czk_per_sqm": 142857,
-  "returned_at": "2026-12-15T05:09:43Z",
+  "price_czk": 9500000,
+  "price_czk_per_sqm": 135714,
   "seller_name": "Filip Petr",
   "source": "sreality",
   "street": "Lohniského",
   "thumb": "https://d18-a.sdn.cz/d_18/c_img_qF_B/nOdL4BtPEyCi6LRBUSHtNB2i/3d0a.png?fl=res,400,400,1|shr,,20|webp,60",
   "title": "Prodej bytu 3+1 70 m²",
-  "total_czk": 10000000,
+  "total_czk": 9500000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/3%2B1/x/1331441740"
  },
@@ -18014,6 +18017,49 @@
   "total_czk": 27400,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/139710540"
+ },
+ "1398632524": {
+  "address": {
+   "distance_m": 32,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (32 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Do Klukovic 1134/8a, Praha 5"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "",
+  "description": "Nabízím k pronájmu prostorný a světlý byt 3+kk o výměře 76 m² v klidné rezidenční části Hlubočep, v blízkosti Prokopského údolí. Byt se nachází v menším bytovém domě s pouhými 10 jednotkami a nabízí příjemné bydlení s výhledem do zeleně.\n\nByt tvoří prostorný obývací pokoj s kuchyňským koutem, velká ložnice, menší samostatný pokoj vhodný jako dětský pokoj či pracovna, šatna, velká koupelna s vanou, sprchovým koutem a podlahovým vytápěním a samostatné WC.\n\nSoučástí je balkón s výhledem do zeleně, venkovní předokenní žaluzie, sklep a garážové stání. Další parkování je možné u domu.\n\nTato lokalita je ideální kombinací klidného bydlení v přírodě a výborné dostupnosti města. Prokopské údolí přímo vybízí k procházkám, běhání a cyklistice. Do 5 minut pěšky najdete supermarket Albert, polikliniku, fitness, kavárny, restaurace i tramvajovou zastávku se spojením na Smíchov, Anděl, Karlovo náměstí a přes Dvorecký most směrem na Podolí a Modřany. Školy a školky jsou v blízkosti domu.\n\nByt se pronajímá bez nábytku. Fotografie zachycují vybavení současného nájemníka. Byt je čerstvě vymalovaný, připravený pro nového nájemníka od 14.12.2026.\n\nPronájem přímo od majitele, bez provize realitní kancelá",
+  "disposition": "3+kk",
+  "fees_czk": 6000,
+  "first_seen": "2026-11-15T21:10:05Z",
+  "floor_area_sqm": 76.0,
+  "floor_number": 2,
+  "furnished": "castecne",
+  "gone_at": "2026-12-24T11:30:30Z",
+  "id": 1398632524,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3whEQyVHIV2tdX/f64c.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCl5yxDdRIV2tdV/0b18.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TB49GnWB8IV2tdP/d770.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCM3uZU1aIV2tdZ/0c3d.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCEwoKCRP0IV2tc9/e92f.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 29900,
+  "lat": 50.03608989379347,
+  "locality": "Do Klukovic, Praha",
+  "lon": 14.365976868273583,
+  "price_czk": 29900,
+  "price_czk_per_sqm": 492,
+  "source": "sreality",
+  "street": "Do Klukovic",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3whEQyVHIV2tdX/f64c.png?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 3+kk 76 m²",
+  "total_czk": 37400,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/1398632524"
  },
  "139919436": {
   "address": {
@@ -22437,6 +22483,51 @@
   "total_czk": 9800000,
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/2%2B1/x/1486684236"
+ },
+ "148815948": {
+  "address": {
+   "distance_m": 9,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (9 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Nad Ohradou 2633/7, Žižkov"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Žižkov",
+  "description": "Nabízíme k prodeji prostorný mezonetový byt 4+kk o výměře 94,1m2 v ulici Nad Ohradou, Praha 3 - Žižkov. Bytová jednotka v domě s výtahem je umístěna ve 4. a 5. patře půdní nástavby bytového domu a poskytuje překrásné výhledy na Prahu.\r\nDolní patro zahrnuje chodbu (6,3m2), velkorysý obývací pokoj (33,3m2) s plně vybaveným kuchyňským koutem (sklokeramická varná deska, el. trouba, myčka, kombinovaná lednice s mrazákem) a toaletu. Horní patro pak 3 neprůchozí ložnice (11,5m2, 14,3m2 a 14,1m2), koupelnu (8,1m2) s vanou, sprchovým koutem, pračkou a wc a chodbu (5m2).\r\nOrientace jih (dvě ložnice) - sever (obývací pokoj a jedna ložnice). Vytápění ústřední pro všechny nástavby v bytovém domě. Plovoucí podlahy nebo dlažba (kuchyně, chodba, wc a koupelna). V bytě jsou rozvody sítě internetu UPC včetně Wi-Fi, audia a HDMI projektoru.\r\nMožnost využití kočárkárny/kolárny v domě. Kolaudace nástavby proběhla v roce 2001.\r\nZálohy na služby činí 6.711,- Kč (včetně FO, který je 2.353,- Kč).\r\nLokalita nabízí perfektní občanskou vybavenost (restaurace, Lidl, Tesco Expres, kino apod.) a dopravní dostupnost (bus a tram zastávka ohrada 3min chůze, metro A Flora nebo metro C Florenc 8min MHD. Relaxovat můž",
+  "disposition": "4+kk",
+  "fees_czk": 6711,
+  "first_seen": "2026-11-14T21:08:02Z",
+  "floor_area_sqm": 94.0,
+  "floor_number": 5,
+  "furnished": "castecne",
+  "gone_at": "2026-12-24T11:30:30Z",
+  "house_number": "2630",
+  "id": 148815948,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsSBXIkWcX8/0d0c.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBXPVcM2aIkWcYg/15b1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLOoKIkWcZD/b8e7.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhPtzIkWcZz/fc05.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapB6X1JMgjIkWcaT/4684.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 11800000,
+  "lat": 50.091846,
+  "locality": "Nad Ohradou, Žižkov, Praha",
+  "lon": 14.470911,
+  "price_czk": 11800000,
+  "price_czk_per_sqm": 125532,
+  "seller_name": "Ing. Hedvika Černochová",
+  "source": "sreality",
+  "street": "Nad Ohradou",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsSBXIkWcX8/0d0c.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Prodej bytu 4+kk 94 m²",
+  "total_czk": 11800000,
+  "transaction_type": "prodej",
+  "url": "https://www.sreality.cz/detail/prodej/byt/4%2Bkk/x/148815948"
  },
  "1489072204": {
   "address": {
@@ -29152,6 +29243,47 @@
   "total_czk": 34249,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1635369036"
+ },
+ "1635999820": {
+  "address": {
+   "note": "Sreality uvádí jen ulici, číslo domu neznámé",
+   "precision": "street",
+   "source": "sreality-ulice",
+   "text": "Českomoravská, Vysočany"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Vysočany",
+  "description": "Nabízíme k pronájmu světlý a prakticky řešený mezonetový byt o dispozici 2+kk a celkové výměře 56 m² ihned k dispozici. Nachází ve zrekonstruovaném domě v ulici Freyova, Praha 9 – Vysočany, v bezprostřední blízkosti nádraží Praha-Libeň.\n\nDvoupodlažní uspořádání bytu nabízí zajímavé a komfortní bydlení s možností oddělení obytné a klidové části. Byt je vhodný pro jednotlivce, páry i spolubydlení studentů.\n\nVybavení bytu:\n\nKuchyňská linka\nLednice\nSklokeramická varná deska\nDigestoř\nPračka\nProstor pro případné umístění myčky nádobí\nKoupelna s vanou, umyvadlem a toaletou\n\nLokalita a dopravní dostupnost\n\nVelkou předností nemovitosti je její strategická poloha s vynikajícím dopravním spojením do centra Prahy. Z nedalekého nádraží Praha-Libeň se vlakem dostanete na Masarykovo nádraží přibližně za 6 minut. Stanice metra B – Vysočanská je vzdálena pouze jednu zastávku MHD.\n\nV bezprostřední blízkosti domu se nacházejí zastávky autobusů a tramvají s denními i nočními spoji.\n\nCena a podmínky pronájmu:\n\nMěsíční nájemné: 28 500 Kč\nZálohy na služby pro jednu osobu: 3 000 Kč/ 2 osoby 4 000 Kč\nVratná jistota (kauce): ve výši jednoho nájmu\nProvize RK: ve výši jednoho nájmu\n\nByt je vhodný pro jednu až",
+  "disposition": "2+kk",
+  "first_seen": "2026-12-05T07:35:50Z",
+  "floor_area_sqm": 56.0,
+  "floor_number": 5,
+  "gone_at": "2026-12-24T11:30:30Z",
+  "id": 1635999820,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDsH6mBgnIiy2JV/e083.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCLGEXB3mIiy2JQ/e5b1.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCeXV2CqsIiy2JU/d8bf.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCLGEXCWJIiy2I9/2c54.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhDpIIiy2JL/6029.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 28500,
+  "lat": 50.10326755538751,
+  "locality": "Českomoravská, Vysočany, Praha",
+  "lon": 14.489886041196051,
+  "price_czk": 28500,
+  "price_czk_per_sqm": 536,
+  "seller_name": "Andrea Hrnčířová",
+  "source": "sreality",
+  "street": "Českomoravská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDsH6mBgnIiy2JV/e083.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 2+kk 56 m²",
+  "total_czk": 30000,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1635999820"
  },
  "163647564": {
   "address": {
@@ -36939,6 +37071,47 @@
   "total_czk": 10500,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/1787699276"
+ },
+ "1789796428": {
+  "address": {
+   "note": "Sreality uvádí jen ulici, číslo domu neznámé",
+   "precision": "street",
+   "source": "sreality-ulice",
+   "text": "Fabiánové, Hlubočepy"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Hlubočepy",
+  "description": "Nabízíme pronájem novostavby zděného bytu 2+kk s prostornou lodžií a parkovacím stáním v ulici Fabiánové, Praha - Hlubočepy. \r\n\r\nByt se nachází ve čtvrtém patře nového bytového domu. Jedná se o kompletně novou bytovou jednotku - při výstavbě byly použity moderní materiály a důkladné zateplení. Dispozice bytu nabízí obytnou místnost s kuchyňským koutem včetně spotřebičů, ložnici/pokoj, koupelnu se sprchovým koutem a WC a vstupní chodbu. Na zmíněnou lodžii se dá vstoupit z obývacího pokoje. K bytu ještě náleží sklepní kóje. Součástí nájmu je také parkovací stání v podzemních garážích domu. \r\n\r\nNájemné je stanoveno částkou 24.000,-Kč včetně parkovacího stání + poplatky za služby. Nastěhování bude možné od 01.12.2026. Na začátku nájemního vztahu se platí 48.000,-Kč vratná kauce, 24.000,-Kč nájemné na první měsíc bydlení a 24.000,-Kč platba kanceláři. Bližší informace Vám velice rádi poskytneme při osobním jednání.",
+  "disposition": "2+kk",
+  "first_seen": "2026-09-26T20:38:36Z",
+  "floor_area_sqm": 45.0,
+  "floor_number": 5,
+  "gone_at": "2026-12-24T11:30:30Z",
+  "id": 1789796428,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKRDgcHsD06H1yHTf/d663.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKREBG8FBcxH1yHUB/acfd.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKRD1EvuVMH1yHUj/c838.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKRCO7AFBSnH1yHVC/749a.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qF_D/nOdL4BtPEyCly89BCGH1yHVo/5911.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": true,
+  "last_price_czk": 24000,
+  "lat": 50.040581,
+  "locality": "Fabiánové, Hlubočepy, Praha",
+  "lon": 14.394156,
+  "price_czk": 24000,
+  "price_czk_per_sqm": 567,
+  "seller_name": "Ing. Zdeněk Florián",
+  "source": "sreality",
+  "street": "Fabiánové",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qF_D/k0OqwCKRDgcHsD06H1yHTf/d663.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 2+kk 45 m²",
+  "total_czk": 25500,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/1789796428"
  },
  "1790365772": {
   "address": {
@@ -67640,6 +67813,50 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2B1/x/2405068876"
  },
+ "2406637644": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Petržílkova 1436/35, Praha 13"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Stodůlky",
+  "description": "Nabízíme k dlouhodobému pronájmu byt 3+kk se dvěma balkony v 5. nadzemním podlaží cihlového domu s výtahem z roku 2005, situovaného přímo u stanice metra linky B – Hůrka a Centrálního parku.\n\nDispozice a vybavení:\nPodlahová plocha bytu činí 77,51 m² a náleží k němu dva balkony. Velkou výhodou dispozice jsou neprůchozí pokoje – z prostorné předsíně vybavené vestavěnou skříní se vstupuje samostatně do všech místností.\n\nObývací pokoj je orientovaný na východ a jeho součástí je kuchyňský kout s vestavěnými spotřebiči značky Gorenje (lednice s mrazákem, sklokeramická varná deska, digestoř, elektrická trouba) a vstup na první balkon. Dva samostatné pokoje směřují na slunný jih. Oba disponují velkými vestavěnými skříněmi a nabízejí krásný výhled do okolí; z jednoho z nich je navíc vstup na druhý balkon s panoramatickým výhledem na Centrální park, Nepomucký rybník a Prokopské údolí.\n\nKoupelna je vybavena vanou, umyvadlem a pračkou, toaleta s bidetem je samostatná. V obytných místnostech je položena plovoucí podlaha, v předsíni, koupelně a na WC pak dlažba. Byt je ve velmi dobrém stavu a připravený k nastěhování.\n\nLokalita a občanská vybavenost:\nDům se nachází na mimořádně atraktivním místě",
+  "disposition": "3+kk",
+  "fees_czk": 6000,
+  "first_seen": "2026-12-05T17:13:29Z",
+  "floor_area_sqm": 78.0,
+  "floor_number": 5,
+  "gone_at": "2026-12-24T11:30:30Z",
+  "house_number": "1436",
+  "id": 2406637644,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XC1eTiL9sIjYn21/10bd.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDsH6mDmrIjRAKu/2b08.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLHPJIjRAIf/5246.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkP4pDGQjIjRAMq/811e.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIKD0IjRAJR/2336.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 26000,
+  "lat": 50.049898686880915,
+  "locality": "Petržílkova, Stodůlky, Praha",
+  "lon": 14.33967297795371,
+  "price_czk": 26000,
+  "price_czk_per_sqm": 429,
+  "seller_name": "Artem Egorov Pozo-Sandoval",
+  "source": "sreality",
+  "street": "Petržílkova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XC1eTiL9sIjYn21/10bd.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 3+kk 78 m²",
+  "total_czk": 33500,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/2406637644"
+ },
  "2406761292": {
   "address": {
    "distance_m": 0,
@@ -86622,11 +86839,17 @@
   "city_part": "Vysočany",
   "description": "Nabízíme k pronájmu prakticky řešený, nevybavený byt o dispozici 1+kk, který se nachází ve zrekonstruovaném domě, v bezprostřední blízkosti nádraží Praha-Libeň.\n\nVybavení bytu:\n\nKuchyňská linka\nLednice\nSklokeramická varná deska\nDigestoř\nPračka\nKoupelna s vanou, umyvadlem a toaletou\n\n\nLokalita a dopravní dostupnost\n\nVelkou předností bytu je jeho strategická poloha s vynikajícím spojením do centra Prahy. Vlakem z nádraží Praha-Libeň se na Masarykovo nádraží dostanete přibližně za 6 minut. Stanice metra B – Vysočanská je vzdálena jednu zastávku MHD. V bezprostřední blízkosti domu se nacházejí rovněž autobusové a tramvajové zastávky s denními i nočními spoji.\n\nCena pronájmu:\n\nMěsíční nájemné: 21 000 Kč\nZálohy na služby pro jednu osobu: 2 500 Kč\nZálohy na služby pro dvě osoby: 3 500 Kč\n\nVratná jistota (kauce): ve výši jednoho nájmu\nProvize RK: ve výši jednoho nájmu\n\nByt je vhodný pro jednu až dvě dospělé osoby. Nájemní smlouva se uzavírá na dobu jednoho roku s možností dalšího prodloužení.\n\nK nastěhování v průběhu prosince.\n\nPro více informací nebo sjednání osobní prohlídky nás neváhejte kontaktovat na čísle [telefon skryt]. Ráda vám byt představím osobně.",
   "disposition": "1+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-12-19T14:11:47Z",
+    "returned_at": "2026-12-21T05:23:37Z"
+   }
+  ],
   "fees_czk": 2500,
   "first_seen": "2026-12-05T07:35:50Z",
   "floor_area_sqm": 32.0,
   "floor_number": 3,
-  "gone_at": "2026-12-19T14:11:47Z",
+  "gone_at": "2026-12-24T11:30:30Z",
   "id": 2810404940,
   "images": [
    "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtEqbIizQK1/95f9.png?fl=res,800,800,1|shr,,20|jpg,80",
@@ -86642,7 +86865,6 @@
   "lon": 14.489886041196051,
   "price_czk": 21000,
   "price_czk_per_sqm": 781,
-  "returned_at": "2026-12-21T05:23:37Z",
   "seller_name": "Andrea Hrnčířová",
   "source": "sreality",
   "street": "Českomoravská",
@@ -91763,6 +91985,50 @@
   "total_czk": 20000,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/2926444620"
+ },
+ "2926731340": {
+  "address": {
+   "distance_m": 0,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (0 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Petržílkova 1436/35, Praha 13"
+  },
+  "address_exact": true,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Stodůlky",
+  "description": "Nabízíme k dlouhodobému pronájmu byt 2+kk s balkonem v 5. nadzemním podlaží cihlového domu s výtahem z roku 2005, situovaného přímo u stanice metra linky B – Hůrka a Centrálního parku.\n\nDispozice a vybavení:\nPodlahová plocha bytu činí 64,51 m² a náleží k němu balkon. Velkou výhodou dispozice jsou neprůchozí pokoje – z prostorné předsíně vybavené vestavěnou skříní se vstupuje samostatně do všech místností.\n\nObývací pokoj je orientovaný na východ a jeho součástí je kuchyňský kout s vestavěnými spotřebiči značky Gorenje (lednice s mrazákem, sklokeramická varná deska, digestoř, elektrická trouba) a vstup na balkon. Samostatná ložnice směřuje na slunný jih, disponuje velkou vestavěnou skříní a nabízí krásný výhled do okolí.\n\nKoupelna je vybavena vanou, umyvadlem a pračkou, toaleta s bidetem je samostatná. V obytných místnostech je položena plovoucí podlaha, v předsíni, koupelně a na WC pak dlažba. Byt je ve velmi dobrém stavu a připravený k nastěhování.\n\nLokalita a občanská vybavenost:\nDům se nachází na mimořádně atraktivním místě s kompletní občanskou vybaveností v bezprostředním okolí. Přímo u domu se rozkládá Centrální park s vodními plochami a sportovišti, jen pár minut chůze je vzd",
+  "disposition": "2+kk",
+  "fees_czk": 5500,
+  "first_seen": "2026-12-05T17:13:29Z",
+  "floor_area_sqm": 65.0,
+  "floor_number": 5,
+  "gone_at": "2026-12-24T11:30:30Z",
+  "house_number": "1436",
+  "id": 2926731340,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkB3Uh3I3zIjRXAP/e89f.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIKNMIjRXAO/7ac4.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkP4pDGP1IjRXDA/90d2.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtHwWIjRXAN/97bf.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKLgUIjRW91/fa8a.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 22000,
+  "lat": 50.049898686880915,
+  "locality": "Petržílkova, Stodůlky, Praha",
+  "lon": 14.33967297795371,
+  "price_czk": 22000,
+  "price_czk_per_sqm": 446,
+  "seller_name": "Artem Egorov Pozo-Sandoval",
+  "source": "sreality",
+  "street": "Petržílkova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkB3Uh3I3zIjRXAP/e89f.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 2+kk 65 m²",
+  "total_czk": 29000,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/2926731340"
  },
  "2926821452": {
   "address": {
@@ -114495,6 +114761,49 @@
   "transaction_type": "prodej",
   "url": "https://www.sreality.cz/detail/prodej/byt/1%2B1/x/340725836"
  },
+ "3407765580": {
+  "address": {
+   "distance_m": 22,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (22 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Sluneční náměstí 2540/5, Praha 13"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Stodůlky",
+  "description": "Nabízím vybavený byt 1+kk – Praha 13, Sluneční náměstí, přímo u metra Hůrka (linka B) s možností parkovacího stání za 1900 Kč/měsíčně.\n\nByt je k dispozici od 1. 3. 2027 ideálně na 6 měsíců\nByt je ideální pro jednotlivce, pár, studující či pracující.\n\nDispozice a vybavení bytu\n\nByt je kompletně vybaven nábytkem a nabízí vše potřebné pro pohodlné bydlení bez nutnosti pořizování dalšího základního vybavení.\n\nKuchyňská linka s varnou deskou, troubou a mikrovlnnou troubou, lednicí, jídelní stůl se židlemi, manželská postel,televize a obývací nábytek, prostorné vestavěné skříně s dostatkem úložného prostoru\nKoupelna se sprchovým koutem, toaletou a pračkou\nVstupní předsíň s úložnými prostory\n\nFinanční podmínky:\n\nMěsíční nájem: 20 000 Kč v ceně je internet\nPoplatky: 1500 Kč, elektřina se nepřepisuje na nájemce.\nVratná kauce: 20 000 Kč\nProvize RK: 20 000 Kč\n\nLokalita a dopravní dostupnost\nVelkou předností bytu je jeho strategická poloha přímo u stanice metra B – Hůrka, vzdálené přibližně jednu až dvě minuty chůze od domu. Do centra Prahy se pohodlně dostanete přibližně za 20 minut bez nutnosti přestupu.\n\nV bezprostředním okolí se nacházejí supermarkety, obchody s potravinami, restaurace, ka",
+  "disposition": "1+kk",
+  "fees_czk": 1500,
+  "first_seen": "2026-12-01T16:00:46Z",
+  "floor_area_sqm": 30.0,
+  "floor_number": 13,
+  "gone_at": "2026-12-24T11:30:30Z",
+  "id": 3407765580,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPX96rkix4NbOlCIyIg3uZo/8058.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nOcRhi5X5HDSCmJuIIg3u0F/893a.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPX96rkix4TqWfB9XIg3uNB/0a4d.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nOcRhi5X5HBSBhj3cIg3vbX/4559.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_A/nOcRhi5X5HBIXsKUMIg3ugz/6aee.png?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 20000,
+  "lat": 50.05003902051044,
+  "locality": "Sluneční náměstí, Stodůlky, Praha",
+  "lon": 14.341924696788414,
+  "price_czk": 20000,
+  "price_czk_per_sqm": 767,
+  "seller_name": "Andrea Hrnčířová",
+  "source": "sreality",
+  "street": "Sluneční náměstí",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPX96rkix4NbOlCIyIg3uZo/8058.png?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 1+kk 30 m²",
+  "total_czk": 23000,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/1%2Bkk/x/3407765580"
+ },
  "3408625740": {
   "address": {
    "distance_m": 1,
@@ -117828,6 +118137,49 @@
   "total_czk": 31180,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2B1/x/3487764556"
+ },
+ "3488637004": {
+  "address": {
+   "note": "číslo domu uvedené v popisu inzerátu",
+   "precision": "text",
+   "source": "popis",
+   "text": "Sokolovská 381/68, Karlín"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "Karlín",
+  "description": "Pronájem bytu 4+kk – Praha 8, Karlín, Sokolovská.\n\nČtyři pokoje v klidném vnitrobloku kousek od metra Křižíkova\nZe Sokolovské projdete do vnitrobloku a až u třetího domu jste doma. Právě tady nabízím k dlouhodobému pronájmu byt 4+kk po kompletní modernizaci. Už při prohlídce si můžete udělat představu, jaké je bydlet v klidné části domu a přitom mít metro, kavárny i Karlínské náměstí v pěší vzdálenosti.\n\nByt se nachází v 1. nadzemním podlaží domu na adrese Sokolovská 381/68. Pronajímá se s vybavením a je připravený k nastěhování ihned.\n\nProstor pro společné chvíle, odpočinek i práci:\n\nChcete začít novou kapitolu a skutečně příjemně a dlouho bydlet? To základní zde máte, jinak si celý byt zařiďte úplně dle své představy, ať se vám tu spokojeně bydlí a klidně i dlouhé roky. Vstupní předsíň, toaleta zvlášť od koupelny, velká prostorná kuchyň, obývací pokoj a další dva pokoje. Vedle ložnice může vzniknout dětský pokoj, pokoj pro hosty nebo pracovna, za jejíž dveře můžete na konci dne odložit práci. Právě možnost mít společný obytný prostor a zároveň dost místa na vlastní zázemí dává této dispozici její hodnotu.\n\nVybavená kuchyň a nábytek pro pohodlné nastěhování:\n\nSoučástí kuchyňské li",
+  "disposition": "4+kk",
+  "fees_czk": 855,
+  "first_seen": "2026-12-08T23:40:41Z",
+  "floor_area_sqm": 80.0,
+  "floor_number": 1,
+  "furnished": "castecne",
+  "gone_at": "2026-12-24T11:30:30Z",
+  "id": 3488637004,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJB0hXfrvIlCTcY/f83b.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpvQvbDqiIlCTFW/658c.mpo?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LC4aFmktIlCTNP/b7bd.mpo?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJ33UB3nIlCTeX/74f7.mpo?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpCpx1yDT3IlCTel/24a4.mpo?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 39900,
+  "lat": 50.0992821048,
+  "locality": "Sokolovská, Karlín, Praha",
+  "lon": 14.4688838805,
+  "price_czk": 39900,
+  "price_czk_per_sqm": 528,
+  "seller_name": "Martin Kvěšek",
+  "source": "sreality",
+  "street": "Sokolovská",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJB0hXfrvIlCTcY/f83b.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 4+kk 80 m²",
+  "total_czk": 42255,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/4%2Bkk/x/3488637004"
  },
  "3489136716": {
   "address": {
@@ -135234,6 +135586,49 @@
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/3840741452"
  },
+ "3841871948": {
+  "address": {
+   "distance_m": 53,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (53 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Kolbenova 1021/9, Vysočany"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "vysocany",
+  "city_part": "",
+  "description": "Nabízíme k pronájmu světlý, plně zařízený byt 2+kk o výměře 51 m² s balkonem ve 3. patře domu v ulici Kolbenova, Praha 9. K nastěhování od 1. 1. 2027.\n\nKryté parkovací stání a sklepní kóje jsou již zahrnuty v ceně nájmu.\n\nDispozice bytu:\n• obývací pokoj s kuchyňským koutem (22,5 m²) a vstupem na balkon (2,5 m²)\n• samostatná ložnice s manželskou postelí (15,9 m²)\n• šatna s úložným systémem (3,1 m²)\n• koupelna s vanou (4,7 m²)\n• předsíň s vestavěnou skříní (5,3 m²)\n• sklepní kóje přímo na patře (3 m²)\n\nVybavení: kuchyňská linka se spotřebiči, pračka se sušičkou, elektrické žaluzie na dálkové ovládání a kompletní nábytek. Stačí se jen nastěhovat.\n\nLokalita: v blízkosti je stanice metra B Vysočanská a obchodní centrum Fénix s obchody, restauracemi a službami.\n\nFinanční podmínky:\n• nájemné: 29 000 Kč / měsíc\n• poplatky za služby: 5 600 Kč / měsíc\n• celkem měsíčně: 34 600 Kč\n• vratná kauce: 35 000 Kč\n• provize zprostředkovatele: : 29 000 Kč\n\nPro více informací nebo sjednání prohlídky nás kontaktujte na tel. [telefon skryt].\n\nVýměry jsou pouze orientační.",
+  "disposition": "2+kk",
+  "fees_czk": 5600,
+  "first_seen": "2026-12-23T19:06:37Z",
+  "floor_area_sqm": 55.0,
+  "floor_number": 3,
+  "furnished": "castecne",
+  "gone_at": "2026-12-24T11:30:30Z",
+  "id": 3841871948,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_C/nOyKxaW35pHThPZ09ItxIrP/5a07.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_C/kOeH76ZzJoCLGiXUs2ItxIrQ/2b1d.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_C/nOyKxaW35pD8iRgZoiItxIrM/fc48.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_C/kOeH76ZzJoCLGiXUuOItxIrI/a407.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_C/oO2AMzH38tBvY1DYdoItxIrP/7870.jpeg?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 29000,
+  "lat": 50.11065796629191,
+  "locality": "Kolbenova, Praha",
+  "lon": 14.517805931385409,
+  "price_czk": 29000,
+  "price_czk_per_sqm": 656,
+  "source": "sreality",
+  "street": "Kolbenova",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_C/nOyKxaW35pHThPZ09ItxIrP/5a07.jpeg?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 2+kk 55 m²",
+  "total_czk": 36100,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/2%2Bkk/x/3841871948"
+ },
  "384393292": {
   "address": {
    "note": "Sreality uvádí jen ulici, číslo domu neznámé",
@@ -145693,11 +146088,17 @@
   "city_part": "Žižkov",
   "description": "Pronájem hezkého, nového bytu 2+kk s komorou a terasou, o celkové ploše 72m², ve 2.NP. s výtahem. Byt se nachází v novém bytovém domě v ulici Na Rovnosti P-3.\nMěsíční nájemné činí 24.000,-Kč + služby 2.700,-Kč pro jednu osobu, pro dvě osoby jsou služby 4.670,-Kč. Služby obsahují: vytápění, vodné - stočné, ELEKTŘINU, odvoz odpadu, výtah. Služby jsou kompletní, nic se na vás nepřevádí. \nPři podpisu Nájemní smlouvy skládáte vratnou jistotu ve výši 35.000,-KČ + provizi ve výši 30.000,-Kč. \nK nastěhování od 4.1. 2027. Dohoda ohledně nastěhování je možná.\n \nByt je vybaven kuchyňskou linkou s varnou deskou, troubou, myčkou, digestoří a lednicí. \nK bytu si ještě můžete pronajmout garážové stání pod domem, za cenu 2.300,-Kč, včetně poplatků. \nDoporučuji prohlídku.",
   "disposition": "2+kk",
+  "episodes": [
+   {
+    "gone_at": "2026-12-13T13:25:19Z",
+    "returned_at": "2026-12-20T14:29:37Z"
+   }
+  ],
   "fees_czk": 2700,
   "first_seen": "2026-12-07T08:00:13Z",
   "floor_area_sqm": 72.0,
   "floor_number": 2,
-  "gone_at": "2026-12-13T13:25:19Z",
+  "gone_at": "2026-12-24T11:30:30Z",
   "id": 4058144844,
   "images": [
    "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCeXV2PrOIkCx5l/0147.jpeg?fl=res,800,800,1|shr,,20|jpg,80",
@@ -145713,7 +146114,6 @@
   "lon": 14.487368,
   "price_czk": 24000,
   "price_czk_per_sqm": 392,
-  "returned_at": "2026-12-20T14:29:37Z",
   "seller_name": "Petr Zima",
   "source": "sreality",
   "street": "Na rovnosti",
@@ -161004,6 +161404,50 @@
   "total_czk": 26725,
   "transaction_type": "pronajem",
   "url": "https://www.sreality.cz/detail/pronajem/byt/3%2B1/x/498434124"
+ },
+ "500588620": {
+  "address": {
+   "distance_m": 22,
+   "note": "nejbližší adresa k bodu, který Sreality uvádí — odhad (22 m od bodu)",
+   "precision": "estimate",
+   "source": "nominatim",
+   "text": "Sluneční náměstí 2540/5, Praha 13"
+  },
+  "address_exact": false,
+  "approx_location": false,
+  "area": "jinonice",
+  "city_part": "Stodůlky",
+  "description": "Nabízíme k dlouhodobému pronájmu prostorný, světlý a zařízený byt o dispozici 3+kk s balkonem, situovaný v žádané lokalitě Prahy 5 – Nové Butovice, v pěší dostupnosti stanice metra B.\n\nByt nabízí velmi praktické dispoziční řešení, které zajišťuje dostatek prostoru, soukromí i komfortu pro každodenní bydlení. \n\nDispozice zahrnuje:\n\nprostorný obývací pokoj s plně vybaveným kuchyňským koutem a jídelní částí\ndvě samostatné neprůchozí ložnice\nkoupelnu se sprchovým koutem, toaletou a bidetem\nprostornou halu a oddělenou vstupní předsíň.\n\nPříjemným benefitem je balkon.V domě je k dispozici výtah.\n\nLokalita:\n\nStanice metra B – Nové Butovice se nachází v pěší dostupnosti a umožňuje rychlé a pohodlné cestování bez nutnosti přestupu.\n\nOrientační doba jízdy metrem ze stanice Nové Butovice:\nAnděl – 9 minut\nMůstek a Václavské náměstí – 13 minut\nFlorenc – 16 minut\n\nNemovitost představuje ideální volbu pro rodinu či pár, spolubydlení.\n\nMěsíční náklady:\n\nNájemné: 28000 Kč/měsíc\nZálohy na služby: 4 000 Kč/měsíc\nElektřina: 1 210 Kč/měsíc\nVratná kauce: 40 000 Kč\nProvize RK: ve výši jednoho nájmu\n\nV případě zájmu o bližší informace či osobní prohlídku mě neváhejte kontaktovat. Ráda vám nemovitost osobně",
+  "disposition": "3+kk",
+  "fees_czk": 4000,
+  "first_seen": "2026-12-11T10:25:49Z",
+  "floor_area_sqm": 75.0,
+  "floor_number": 7,
+  "furnished": "ano",
+  "gone_at": "2026-12-24T11:30:30Z",
+  "id": 500588620,
+  "images": [
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpvQvbKRlImU4Qy/b737.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpDpcZLKrLImU4Qr/0d44.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LDjyILHaXImU4Qo/3786.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/nZuUdRfNJBwCAwHmyImU4Qj/b0cc.png?fl=res,800,800,1|shr,,20|jpg,80",
+   "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LC4aFmIZDImU4Qo/0b5d.png?fl=res,800,800,1|shr,,20|jpg,80"
+  ],
+  "is_new_building": false,
+  "last_price_czk": 28000,
+  "lat": 50.05003902051044,
+  "locality": "Sluneční náměstí, Stodůlky, Praha",
+  "lon": 14.341924696788414,
+  "price_czk": 28000,
+  "price_czk_per_sqm": 443,
+  "seller_name": "Andrea Hrnčířová",
+  "source": "sreality",
+  "street": "Sluneční náměstí",
+  "thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2vAwAnTpvQvbKRlImU4Qy/b737.png?fl=res,400,400,1|shr,,20|webp,60",
+  "title": "Pronájem bytu 3+kk 75 m²",
+  "total_czk": 33210,
+  "transaction_type": "pronajem",
+  "url": "https://www.sreality.cz/detail/pronajem/byt/3%2Bkk/x/500588620"
  },
  "501354572": {
   "address": {
